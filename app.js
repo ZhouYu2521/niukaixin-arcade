@@ -6,7 +6,9 @@ const screening = document.querySelector('.screening');
 const player = screening.querySelector('video');
 let timer;
 let drag;
-let visible = true;
+const previews = [...track.querySelectorAll('.preview')];
+let visible = false;
+let activePreview;
 let current = 0;
 
 function go(index) {
@@ -15,10 +17,35 @@ function go(index) {
   schedule();
 }
 function schedule() {
+  const next = visible && !document.hidden && !screening.open && !motion.matches ? previews[current] : null;
+  if (activePreview !== next) {
+    activePreview?.pause();
+    activePreview = next;
+    if (next) {
+      if (!next.hasAttribute('src')) next.src = next.dataset.src;
+      next.muted = true;
+      next.play().catch(() => {});
+    }
+  }
   clearTimeout(timer);
   if (!screening.open && visible && !document.hidden && !motion.matches && !drag && !track.parentElement.contains(document.activeElement)) {
-    timer = setTimeout(() => go(current + 1), 8500);
+    if (!activePreview || activePreview.paused || activePreview.readyState < 3) {
+      timer = setTimeout(() => go(current + 1), 8500);
+    }
   }
+}
+for (const video of previews) {
+  video.addEventListener('playing', () => {
+    video.classList.add('ready');
+    if (video === activePreview) schedule();
+  });
+  video.addEventListener('waiting', schedule);
+  video.addEventListener('error', () => { video.classList.remove('ready'); schedule(); });
+  video.addEventListener('ended', () => {
+    if (video !== activePreview) return;
+    if (drag || showcase.contains(document.activeElement)) video.play().catch(() => {});
+    else go(current + 1);
+  });
 }
 track.addEventListener('scroll', () => {
   current = Math.round(track.scrollLeft / track.clientWidth);
@@ -74,6 +101,7 @@ document.querySelectorAll('.watch').forEach(link => {
     document.querySelector('#screening-title').textContent = link.dataset.game + ' · 实机视频';
     player.src = link.href;
     screening.showModal();
+    schedule();
     player.play().catch(() => {});
   });
 });
