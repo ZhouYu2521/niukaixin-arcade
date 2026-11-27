@@ -1,0 +1,16 @@
+Included here: gentle-waves.bmp (GentleWaves), caustics.jpg (CausticsShallow).
+Retrieved unchanged from https://github.com/danielshervheim/unity-stylized-water
+The four-way texture motion in src/ocean-shore.js is adapted from WaterUtilities.cginc by Daniel Shervheim (2019), BSD-3-Clause; see LICENSE.txt.
+
+Upstream texture attribution follows:
+
+This demo scene uses the following freely available assets:
+
+CausticsShallow, CausticsDeep
+https://www.dualheights.se/caustics/
+
+LargeWaves, SmallWaves, Seafoam, SeaPattern
+https://simonschreibt.de/gat/stylized-vfx-in-rime-water-edition/
+
+GentleWaves
+http://glowfishinteractive.com/dissolving-the-world-part-1/
