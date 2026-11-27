@@ -1,0 +1,27 @@
+name: Set up game likes
+on:
+  push:
+    paths:
+      - .github/workflows/game-likes.yml
+  workflow_dispatch:
+permissions:
+  issues: write
+concurrency: setup-game-likes
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create the voting pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -eu
+          gh label create game-likes --description '游戏厅点赞' --color 994466 --force
+          for game in 霓虹斩击 赌狗训练师 开了个开; do
+            title="为《$game》点赞"
+            existing=$(gh issue list --label game-likes --state all --limit 100 --json title | jq --arg t "$title" 'any(.[]; .title == $t)')
+            if [ "$existing" = false ]; then
+              gh issue create --label game-likes --title "$title" --body "喜欢《$game》的话，点本条正文下方的笑脸并选择 👍。再次选择可以取消。返回游戏厅即可看到总数。"
+            fi
+          done
