@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #0b1010; color: #fff; font-family: "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif; }
+main { isolation: isolate; position: relative; display: grid; align-content: end; min-height: 100vh; min-height: 100svh; padding: clamp(24px, 5vw, 80px); overflow: hidden; }
+.landscape, .frame, main::before { position: absolute; inset: 0; }
+.landscape { z-index: -2; }
+.frame { background: center / cover no-repeat; opacity: 0; transition: opacity 1.3s ease; }
+.frame.active { opacity: 1; }
+.frame:nth-child(1) { background-image: url("./art/forest.webp"); }
+.frame:nth-child(2) { background-image: url("./art/orbit.webp"); }
+.frame:nth-child(3) { background-image: url("./art/city.webp"); }
+main::before { content: ""; z-index: -1; background: linear-gradient(180deg, #070c1255, transparent 32%, #080d10c9); }
+header { position: absolute; top: clamp(24px, 4vw, 64px); font-size: 12px; letter-spacing: .2em; font-weight: 700; }
+header span { margin-right: .65em; }
+section { padding-block: 0 min(6vh, 70px); }
+h1 { margin: 0; font-size: clamp(46px, 8vw, 124px); letter-spacing: -.045em; line-height: 1.12; }
+p { margin: 1em 0 0; font-size: clamp(15px, 1.4vw, 20px); letter-spacing: .12em; }
+@media (prefers-reduced-motion: reduce) { .frame { transition: none; } }
