@@ -3,19 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1010">
-  <title>牛开心游戏厅</title>
-  <link rel="preload" href="./art/forest.webp" as="image">
-  <link rel="stylesheet" href="./style.css">
-  <script src="./app.js" defer></script>
+  <meta name="theme-color" content="#070b15">
+  <title>牛开心游戏厅 · 霓虹斩击</title>
+  <link rel="stylesheet" href="./style.css?v=neon-library">
 </head>
 <body>
+  <header><strong>牛开心游戏厅</strong><a href="#library">游戏库 ↓</a></header>
   <main>
-    <div class="landscape" aria-hidden="true">
-      <div class="frame active"></div><div class="frame"></div><div class="frame"></div>
-    </div>
-    <header><span aria-hidden="true">✦</span> NIUKAIXIN INTERACTIVE</header>
-    <section><h1>牛开心游戏厅</h1><p><a class="game-link" href="./games/neon-slash/">游玩《霓虹斩击》 <span aria-hidden="true">↗</span></a></p></section>
+    <section class="feature" aria-labelledby="title">
+      <img class="fighter" src="./games/neon-slash/assets/share/ronin.png" alt="" fetchpriority="high">
+      <div class="copy">
+        <h1 id="title">霓虹斩击</h1>
+        <a class="play" href="./games/neon-slash/">开始游戏 <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <section class="library" id="library" aria-labelledby="library-title">
+      <h2 id="library-title">游戏库</h2>
+      <a class="poster" href="./games/neon-slash/" aria-label="游玩霓虹斩击">
+        <img src="./games/neon-slash/assets/share/ronin.png" loading="lazy" alt="">
+        <strong>霓虹斩击</strong>
+      </a>
+    </section>
   </main>
 </body>
 </html>

@@ -1,20 +1,20 @@
 * { box-sizing: border-box; }
-body { margin: 0; background: #0b1010; color: #fff; font-family: "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif; }
-main { isolation: isolate; position: relative; display: grid; align-content: end; min-height: 100vh; min-height: 100svh; padding: clamp(24px, 5vw, 80px); overflow: hidden; }
-.landscape, .frame, main::before { position: absolute; inset: 0; }
-.landscape { z-index: -2; }
-.frame { background: center / cover no-repeat; opacity: 0; transition: opacity 1.3s ease; }
-.frame.active { opacity: 1; }
-.frame:nth-child(1) { background-image: url("./art/forest.webp"); }
-.frame:nth-child(2) { background-image: url("./art/orbit.webp"); }
-.frame:nth-child(3) { background-image: url("./art/city.webp"); }
-main::before { content: ""; z-index: -1; background: linear-gradient(180deg, #070c1255, transparent 32%, #080d10c9); }
-header { position: absolute; top: clamp(24px, 4vw, 64px); font-size: 12px; letter-spacing: .2em; font-weight: 700; }
-header span { margin-right: .65em; }
-section { padding-block: 0 min(6vh, 70px); }
-h1 { margin: 0; font-size: clamp(46px, 8vw, 124px); letter-spacing: -.045em; line-height: 1.12; }
-p { margin: 1em 0 0; font-size: clamp(15px, 1.4vw, 20px); letter-spacing: .12em; }
-@media (prefers-reduced-motion: reduce) { .frame { transition: none; } }
-.game-link { display: inline-flex; align-items: center; gap: .7em; padding: .75em 1.2em; border-radius: 2em; background: #fff; color: #101217; font-weight: 650; letter-spacing: .02em; text-decoration: none; transition: background .2s; }
-.game-link:hover { background: #dff9ee; }
-.game-link:focus-visible { outline: 3px solid white; outline-offset: 5px; }
+body { margin: 0; color: white; background: #08090e; font-family: "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 3px solid #6fe6ff; outline-offset: 5px; }
+header { position: absolute; z-index: 1; top: 0; inset-inline: 0; padding: 24px 6vw; display: flex; justify-content: space-between; align-items: center; }
+header strong { font-size: 1.1rem; letter-spacing: .08em; }
+header a { padding: .48em 1em; border: 1px solid #ffffff70; border-radius: 2em; background: #080b1870; }
+.feature { isolation: isolate; position: relative; min-height: 92vh; min-height: 92svh; display: grid; align-items: end; padding: 8vh 6vw; overflow: hidden; background: linear-gradient(90deg,#030718c9,transparent 70%),linear-gradient(0deg,#070816a8,transparent 54%,#080d2399),url("./games/neon-slash/assets/share/chapter-1.png") center / cover; }
+.fighter { z-index: -1; position: absolute; right: 7%; bottom: 7%; width: min(53vw,69vh); filter: drop-shadow(0 15px 14px #03051d90); }
+h1 { margin: 0 0 .28em; font-size: clamp(54px,8vw,120px); line-height: 1.1; letter-spacing: -.06em; }
+.play { display: inline-flex; gap: 1em; padding: .85em 1.6em; border-radius: 2em; color: #0c1121; background: white; font-weight: 700; }
+.play:hover { background: #bff6ff; }
+.library { padding: 44px 6vw 72px; }
+h2 { margin: 0 0 20px; font-size: clamp(22px,3vw,34px); }
+.poster { display: grid; align-content: end; justify-items: center; position: relative; isolation: isolate; overflow: hidden; width: min(100%,360px); aspect-ratio: .785; border-radius: 18px; border: 1px solid #ffffffa0; background: linear-gradient(0deg,#030410 3%,transparent 60%),url("./games/neon-slash/assets/share/chapter-1.png") center / cover; }
+.poster img { position: absolute; z-index: -1; width: 94%; top: 11%; transition: transform .4s ease; }
+.poster:hover img { transform: translateY(-5px); }
+.poster strong { margin-bottom: 9%; font-size: clamp(32px,4vw,52px); }
+@media (max-width: 650px) { .fighter { width: min(82vw,55vh); right: 3%; bottom: 29%; } }
+@media (prefers-reduced-motion: no-preference) { .copy { animation: appear .55s ease-out both; } @keyframes appear { from { opacity: 0; transform: translateY(10px); } } }
