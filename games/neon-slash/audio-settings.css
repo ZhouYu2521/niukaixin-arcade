@@ -1,0 +1,17 @@
+.audio-dialog{width:min(400px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;padding:26px;border:1px solid #385064;border-radius:6px;background:#101b29;color:#e6f2f5;box-sizing:border-box;font-family:inherit;box-shadow:0 20px 80px #0008}
+.audio-dialog::backdrop{background:#030810b8}
+.audio-dialog header{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.audio-dialog h2{margin:0;font-size:22px;font-weight:650;letter-spacing:0}
+.audio-dialog .audio-close{width:40px;height:40px;padding:0;border:0;background:#1e3042;border-radius:3px;color:#d9edf0;font-size:24px;line-height:1}
+.audio-description{margin:8px 0 25px;font-size:14px;line-height:1.6;color:#b7cbd6}
+.audio-channel{display:block;margin:0 0 19px}
+.audio-channel>span{display:flex;align-items:center;justify-content:space-between;font-size:15px;line-height:1.5}
+.audio-channel output{font-size:14px;font-variant-numeric:tabular-nums;color:#aee8e6}
+.audio-channel input{display:block;width:100%;height:40px;margin:4px 0 0;accent-color:#aee8e6;cursor:pointer}
+.audio-mute-row{display:flex;align-items:center;gap:10px;min-height:44px;font-size:14px}
+.audio-mute-row input{width:18px;height:18px;accent-color:#aee8e6}
+.audio-dialog footer{display:block;margin-top:18px;font-size:13px;line-height:1.6}
+.audio-dialog .audio-reset{padding:10px 14px;background:#24394b;border:0;border-radius:3px;color:#e5f3f5;font-size:14px;min-height:42px}
+.audio-dialog #audio-save-note{margin:12px 0 0;color:#a9c1cf;font-size:12px}
+.audio-dialog :focus-visible{outline:2px solid #b5f1ec;outline-offset:4px}
+@media(max-width:600px){.topbar{gap:8px}.topbar nav{gap:3px}.topbar .brand{gap:5px;font-size:14px;letter-spacing:1px}.topbar .brand small{font-size:7px;letter-spacing:2px}.topbar .brand-mark{font-size:32px}.audio-dialog{padding:20px}.audio-dialog h2{font-size:20px}}

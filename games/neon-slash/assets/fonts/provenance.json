@@ -1,0 +1,17 @@
+{
+  "active": {
+    "family": "Oxanium",
+    "weight": 800,
+    "source": "https://github.com/google/fonts/tree/main/ofl/oxanium",
+    "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/oxanium/Oxanium%5Bwght%5D.ttf",
+    "license": "Oxanium-OFL.txt",
+    "usage": "用户要求的赛博朋克霓虹数字，替换第二版衬线外观。"
+  },
+  "previousRevision": {
+    "family": "Kreon",
+    "source": "https://github.com/google/fonts/tree/main/ofl/kreon",
+    "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/kreon/Kreon%5Bwght%5D.ttf",
+    "license": "Kreon-OFL.txt",
+    "usage": "近似参考片段的粗衬线数字外观；不把字体识别当作已证实的原作实现。"
+  }
+}

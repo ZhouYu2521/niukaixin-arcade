@@ -1,0 +1,19 @@
+{
+  "source": "用户提供的第一章 BGM",
+  "originalFile": "/Users/wenuts_tc/Downloads/霓虹放克.m4a",
+  "file": "chapter-one-neon-funk.m4a",
+  "name": "霓虹放克",
+  "chapters": [
+    1
+  ],
+  "scenes": [
+    "alley",
+    "commercial",
+    "crossroads",
+    "stronghold"
+  ],
+  "sha256": "1ff614f87437f284f877fc2c50341cea0c3e2e3a42d9fbef0f4f21c11e53e742",
+  "bytes": 2276284,
+  "processing": "原始 m4a 直接复制，无剪辑或转码；独立音量与循环播放",
+  "sourceUnchanged": true
+}

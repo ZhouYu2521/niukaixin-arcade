@@ -1,0 +1,9 @@
+{
+  "source": "motion-lab/ronin-four-cut-v2",
+  "frames": 38,
+  "duration": 3.08,
+  "style": "平滑曲线、柔边、淡蓝新生端→白色旧尾",
+  "actionReview": "motion-lab/ronin-four-cut-v2/audit/target-frame-review.json",
+  "effectsReview": "motion-lab/ronin-four-cut-v2/vfx/audit/target-effects-review.json",
+  "adaptation": "只重定向模块相对导入，不修改源姿势/骨长/曲线/帧时间。左右整机反射仅用于游戏朝向。停手0.16秒回待机，收势中接刀0.04秒过渡。"
+}

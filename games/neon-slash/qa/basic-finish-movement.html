@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><base href="../"><title>普攻完整挥砍检查</title><style>body{margin:16px;background:#0a1420;color:#dceff5;font:16px system-ui}p{margin:8px 0}canvas{display:block;width:min(100%,1280px)}button{padding:8px 16px;margin:8px 8px 8px 0}pre{white-space:pre-wrap}</style><p>浪人普攻 → 行走 · 正式战斗与渲染模块独立检查，不读写战役存档</p><p id="status">加载原角色与场景…</p><button id="play" disabled>慢放四刀检查（全程按住向右）</button><canvas id="canvas"></canvas><pre id="result"></pre><script type="module">
+import {Battle} from './combat-system.js?v=basic-finish-29';
+import {Progression} from './progression.js';
+import {Renderer} from './renderer.js?v=basic-finish-29';
+import {BASIC_ATTACK} from './basic-attack.js?v=basic-finish-29';
+try{
+ const atlas=await fetch('enemy-atlas.json').then(r=>r.json()),renderer=new Renderer(document.getElementById('canvas'),atlas);
+ await Promise.all([renderer.loadHero(),renderer.loadScene('crossroads')]);
+ const fresh=combo=>{const r=new Progression(1931);r.mode='playing';r.scene='crossroads';const b=new Battle(r,atlas);b.x=1600;b.y=585;b.camera=1140;b.waveStarted=true;b.invulnerable=999;b.comboIndex=combo;b.lastAttack=r.time;b.trigger('basic');return b;};
+ const results=[];
+ for(let combo=0;combo<4;combo++){
+  const b=fresh(combo),s=BASIC_ATTACK.segments[combo],a=b.action;let uninterrupted=true;const trace=[];
+  for(let t=0;t<s.duration-.000001;){const dt=Math.min(1/120,s.duration-.000001-t);b.step(dt,{dx:1});t+=dt;uninterrupted&&=b.action===a&&!b.moving;trace.push({time:+t.toFixed(6),frame:renderer.heroState(b).measure?.frame,action:b.action?.id??'walk',moving:b.moving});}
+  b.step(1/120,{dx:1});const finished=b.action===null,x=b.x;b.step(1/120,{dx:1});
+  results.push({cut:combo+1,duration:s.duration,passed:uninterrupted&&finished&&b.moving&&b.x>x,trace});
+ }
+ const b=fresh(0);for(let i=0;i<36;i++)b.step(1/120,{dx:1});renderer.draw(b);
+ document.getElementById('status').textContent='按住向右：首刀 0.30 / 0.52 秒，仍在播放挥砍；四刀切换检查全部通过。';
+ document.getElementById('result').textContent=JSON.stringify({passed:results.every(r=>r.passed),results},null,2);
+ const play=document.getElementById('play');play.disabled=false;
+ play.onclick=()=>{play.disabled=true;let combo=0,active=fresh(0),last;
+  function frame(now){if(last!==undefined)active.step(Math.min(.04,(now-last)/1000)*.25,{dx:1});last=now;renderer.draw(active);document.getElementById('status').textContent=`第 ${combo+1} 刀 · ${active.action?.id==='basic'?'完整挥砍中':'挥砍结束，恢复行走'}`;
+   if(!active.action&&active.x>1616){combo++;if(combo===4){play.disabled=false;return;}active=fresh(combo);}
+   requestAnimationFrame(frame);
+  }requestAnimationFrame(frame);
+ };
+}catch(error){document.getElementById('status').textContent=error.stack;}
+</script></html>

@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>移动边界只读排查</title><style>body{background:#101925;color:#dceef2;font:16px system-ui;padding:24px}pre{white-space:pre-wrap;line-height:1.8}</style><h1>移动边界只读排查</h1><p>只读取已保存的游戏进度，在独立内存副本中验证移动；不修改存档、不操作正在运行的战斗。</p><pre id="result">正在检查…</pre><script type="module">
+import {Battle} from '../combat-system.js?v=all-chapters-boundary-audit-1';
+import {getScene} from '../scene-levels.js';
+import {Progression} from '../progression.js';
+try{
+ const raw=localStorage.getItem('neon-slash-campaign-v1'),save=raw?JSON.parse(raw):null;
+ const output={version:'all-chapters-free-1',hasSave:!!save,chapterOne:[]};
+ for(const scene of ['alley','commercial','crossroads','stronghold']){
+  const checks=[];for(let wave=0;wave<6;wave++){const r=new Progression(1931);r.scene=scene;r.mode='playing';const b=new Battle(r);r.wave=wave;b.waveStarted=true;b.spawn('pipe',11000,585,{wait:99});b.stepEnemies=()=>{};const oldRight=wave*2044+1720;b.x=oldRight-12;b.step(.1,{dx:1});checks.push(b.x>oldRight&&b.limit===12000);}
+  output.chapterOne.push({scene,name:getScene(scene).name,sixWavesPassed:checks.every(Boolean),movementLimit:12000});
+ }
+ if(save){const b=Battle.restore(save,{});output.stored={scene:save.run?.scene,sceneName:getScene(save.run?.scene)?.name,wave:save.run?.wave,mode:save.run?.mode,x:save.stage?.x,y:save.stage?.y,camera:save.stage?.camera,clear:save.stage?.clear,reaction:save.stage?.reaction,deathSequence:save.stage?.deathSequence};output.restoreValid=!!b;
+  if(b){b.run.mode='playing';b.invulnerable=999;b.stepEnemies=()=>{};output.currentLimit=b.limit;output.probes=[];
+   for(const dx of [-1,1]){const c=Battle.restore(JSON.parse(JSON.stringify(save)),{});c.run.mode='playing';c.invulnerable=999;c.stepEnemies=()=>{};const start=c.x;for(let i=0;i<120;i++)c.step(1/60,{dx});output.probes.push({dx,start,end:c.x,mode:c.run.mode,reaction:c.reaction,deathSequence:c.deathSequence});}
+  }
+ }
+ document.getElementById('result').textContent=JSON.stringify(output,null,2);
+}catch(error){document.getElementById('result').textContent=error.stack;}
+</script></html>

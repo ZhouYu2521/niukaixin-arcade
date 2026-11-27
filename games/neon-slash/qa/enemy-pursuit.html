@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>远程追击回归检查</title><style>body{background:#101925;color:#dceef2;font:16px system-ui;margin:20px}canvas{display:block;width:min(100%,1280px);aspect-ratio:1280/724}pre{white-space:pre-wrap;line-height:1.6}</style><h1>拉远后重新追击检查</h1><p>独立场景副本：角色停在3500，敌人从2000追近。保持原速度，回到可见交战区域后恢复出招；不读写战役存档。</p><canvas id="canvas"></canvas><pre id="result">正在加载原角色与场景…</pre><script type="module">
+import {Battle} from '../combat-system.js?v=qa-pursuit-1';
+import {Progression} from '../progression.js';
+import {Renderer} from '../renderer.js';
+try{
+ const atlas=await fetch('../enemy-atlas.json').then(r=>r.json());
+ // Production asset paths are relative to the distribution root.
+ const base=document.createElement('base');base.href='../';document.head.prepend(base);
+ const renderer=new Renderer(document.getElementById('canvas'),atlas);await Promise.all([renderer.loadHero(),renderer.loadScene('alley'),renderer.loadActors(['gunner','drone','bomber'])]);
+ const results=[];let finalBattle;
+ for(const type of ['gunner','drone','bomber']){
+  const run=new Progression(1931);run.mode='playing';const b=new Battle(run,atlas);b.x=3500;b.camera=3040;b.y=585;b.waveStarted=true;b.invulnerable=999;const e=b.spawn(type,2000,585,{wait:0});const trace=[];
+  for(let i=0;i<1800;i++){b.step(1/60);if(i%120===119)trace.push({seconds:(i+1)/60,x:Math.round(e.x),screenX:Math.round(e.x-b.camera),state:e.tactical.state,attacks:e.attackN});}
+  const pass=e.attackN>0&&e.x>3000;results.push({type,passed:pass,finalX:Math.round(e.x),attacks:e.attackN,trace});if(type==='gunner')finalBattle=b;
+ }
+ renderer.draw(finalBattle);document.getElementById('result').textContent=JSON.stringify({passed:results.every(r=>r.passed),results},null,2);
+}catch(error){document.getElementById('result').textContent=error.stack;}
+</script></html>

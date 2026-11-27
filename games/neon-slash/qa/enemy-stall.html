@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><base href="../"><title>钢管怪避让检查</title><style>body{margin:16px;background:#0a1420;color:#dceff5;font:16px system-ui}p{margin:8px 0}canvas{display:block;width:min(100%,1280px)}pre{white-space:pre-wrap}</style><p>钢管怪受阻绕行复查 · 独立副本，不读写战役存档</p><p id="status">加载原场景和角色…</p><canvas id="canvas"></canvas><pre id="result"></pre><script type="module">
+import {Battle} from './combat-system.js?v=stall-28';
+import {Progression} from './progression.js';
+import {Renderer} from './renderer.js?v=no-zone-line-27';
+try{
+ const atlas=await fetch('enemy-atlas.json').then(r=>r.json()),run=new Progression(8);run.mode='playing';run.scene='crossroads';const b=new Battle(run,atlas);b.x=1600;b.y=585;b.camera=1000;b.waveStarted=true;b.invulnerable=999;
+ for(const type of ['pipe','shield','pipe','gunner'])b.spawn(type,1150+run.random()*750,520+run.random()*118,{hp:10000});
+ const renderer=new Renderer(document.getElementById('canvas'),atlas);await Promise.all([renderer.loadHero(),renderer.loadScene(run.scene),renderer.loadActors(['pipe','shield','gunner'])]);
+ const trace=[];
+ for(let frame=0;frame<2100;frame++){
+  b.step(1/60);
+  if(frame%60===59)trace.push({time:(frame+1)/60,enemies:b.enemies.map(e=>({id:e.id,type:e.type,x:+e.x.toFixed(2),y:+e.y.toFixed(2),state:e.tactical.state,attacks:e.attackN}))});
+ }
+ const pipes=b.enemies.filter(e=>e.type==='pipe');
+ const passed=pipes.every(e=>e.attackN>0);
+ renderer.draw(b);
+ document.getElementById('status').textContent=`${passed?'通过':'失败'}：原先停住的钢管怪已绕开友军，35秒内两只钢管怪分别出招 ${pipes.map(e=>e.attackN).join(' / ')} 次。`;
+ document.getElementById('result').textContent=JSON.stringify({passed,seconds:35,enemies:trace.at(-1).enemies,trace},null,2);
+}catch(error){document.getElementById('status').textContent=error.stack;}
+</script></html>

@@ -1,0 +1,218 @@
+{
+  "version": 4,
+  "snapshotDate": "2026-10-22",
+  "purpose": "Reuse existing Ronin motions and VFX in the opening; no motion-source edits.",
+  "sourceReviewStatus": "Skills retain their source draft-pose-review-pending / visual-review-in-progress status. Integration QA does not constitute source motion art approval.",
+  "files": {
+    "skill-library.js": {
+      "source": "motion-lab/dist/skill-library.js",
+      "sha256": "0df141361115e94a3cc18926fc9a7c596b4405f2da9414f520ab8a169db92616"
+    },
+    "weapon-depth.js": {
+      "source": "motion-lab/dist/weapon-depth.js",
+      "sha256": "409c5511d595d2125482dff2f58a323b0ccfc7385f0e0ecdfd6d46b01730c5df"
+    },
+    "skill-depth.js": {
+      "source": "motion-lab/dist/skill-depth.js",
+      "sha256": "f3b7c3d8a1381f81dda46c7ebe3070b9488bda344c6a295df3aa55a5af98d9e8"
+    },
+    "skill-pose-authoring.js": {
+      "source": "motion-lab/dist/skill-pose-authoring.js",
+      "sha256": "e87d768584f1166173c8afcc07a2498caa0c96182bfc4cf6c35d953d52cb1555"
+    },
+    "ludo-motion-library.js": {
+      "source": "motion-lab/dist/ludo-motion-library.js",
+      "sha256": "1edca54c87a70f8d6b1a943e6bbed0212ffd2fb70acec087265c1ef234313db3"
+    },
+    "original-rig-hulls.js": {
+      "source": "motion-lab/dist/original-rig-hulls.js",
+      "sha256": "fc88abcd549830a7fca85c0508a05629985d71439902a57306bbe609cccd26f7"
+    },
+    "original-rig-model.js": {
+      "source": "motion-lab/dist/original-rig-model.js",
+      "sha256": "7e6ef264e3d06a0674b7eaa6bf716aeb967403b8be563a344b2c73634e2404bc"
+    },
+    "original-rig-parts.js": {
+      "source": "motion-lab/dist/original-rig-parts.js",
+      "sha256": "a88649dae3f05d50b41dc0bfdb139210aed0a6aa363527a31d9ee613c2df670a"
+    },
+    "skill-effects.js": {
+      "source": "motion-lab/dist/skill-effects.js",
+      "sha256": "c9684b5af78cabd5ca445b27c8ad05fadb8b0cf4952080199393d1e93fc27946"
+    },
+    "fight-rig-model.js": {
+      "source": "motion-lab/dist/fight-rig-model.js",
+      "sha256": "3be023f6804a8e0fbdb84b0a74d55c11375476296eb0f3b655019ad15e45a3cf"
+    },
+    "wuxia-motion-library.js": {
+      "source": "motion-lab/dist/wuxia-motion-library.js",
+      "sha256": "b5186c5fd9ef76f2e8e3f10cdbaedd2bd8b6695bd715476165f6c5a1bf529f0d"
+    },
+    "wuxia-combo-frames.js": {
+      "source": "motion-lab/dist/wuxia-combo-frames.js",
+      "sha256": "4dedcfd160a8561b5b5955f3a7f102f2f5d89ecb9d8109a4808d878b0f3952e1"
+    },
+    "locomotion-clips.js": {
+      "source": "motion-lab/dist/locomotion-clips.js",
+      "sha256": "edb9bf8440df8669ed654439053230d6f34de3681a5c496e86bfa3f94c7b2079"
+    },
+    "combo-clips.js": {
+      "source": "motion-lab/dist/combo-clips.js",
+      "sha256": "71b03619b76a52460147f4990023560140dead522d34f9733224cc50a7af1790"
+    },
+    "standard-clips.js": {
+      "source": "motion-lab/dist/standard-clips.js",
+      "sha256": "f6e124c460828555a848d7dcea748018a18b72afd5bb3997cfb6103fe5260e57"
+    },
+    "reference-clips.js": {
+      "source": "motion-lab/dist/reference-clips.js",
+      "sha256": "c7d9ec7bac3a351a5d1643345bce8663e0af227f7ff4e57a20505f6d2825256d"
+    },
+    "weapon-clips.js": {
+      "source": "motion-lab/dist/weapon-clips.js",
+      "sha256": "312638ff6627c483b896871c8548dd415f480429b2f4f10ecea5e8e19825327e"
+    },
+    "combat-visuals.js": {
+      "source": "motion-lab/dist/combat-visuals.js",
+      "sha256": "1af750d3838561a73c936bf829db867cc0a6b7134d1640d86c1932e689fb8d70"
+    },
+    "combat-feedback.js": {
+      "source": "motion-lab/dist/combat-feedback.js",
+      "sha256": "8cd7adcea9de688a4ae61d2d3dea86d5b6f4f022aa125011215f10b7e2801a11"
+    },
+    "fight-rig-renderer.js": {
+      "source": "motion-lab/dist/fight-rig-renderer.js",
+      "sha256": "bbdc876ced105edeed222a78cd64a2248ae4da08c4b9f2cb3cd039251aeef136"
+    },
+    "original-rig-renderer.js": {
+      "source": "motion-lab/dist/original-rig-renderer.js",
+      "sha256": "76ed8b605ee687e96b531a510a90273c1590c811e60093d74bd30e87b34949f9"
+    },
+    "rig-layers.js": {
+      "source": "motion-lab/dist/rig-layers.js",
+      "sha256": "9528d6b206ff867ba2c6922390619fba9dce306eb1107ded1232abd4258b3b34"
+    }
+  },
+  "assets": [
+    {
+      "source": "motion-lab/dist/assets/original-rig-raw/head.png",
+      "destination": "assets/ronin-v4/raw/head.png",
+      "sha256": "f15dab98c03e38310960305b98136d5e981e62730aadeb751da7506fc92cf0b6"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig-raw/torso.png",
+      "destination": "assets/ronin-v4/raw/torso.png",
+      "sha256": "79d9108f1f4a2ee41200c7a7245bd4d23212f391e138920aff6062aaaea3e4f4"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig-raw/pelvis.png",
+      "destination": "assets/ronin-v4/raw/pelvis.png",
+      "sha256": "e59dedbfee2596db88e23993f0dff1ac9607425761dd18b77213f3e2ae5f6870"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig-raw/leftShoulder.png",
+      "destination": "assets/ronin-v4/raw/leftShoulder.png",
+      "sha256": "304e2af70fbc3541ad7356e02b523e40fde96dd01b21aa21293fbf4ff1e1333a"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig-raw/rightShoulder.png",
+      "destination": "assets/ronin-v4/raw/rightShoulder.png",
+      "sha256": "51a12d0aa166ef79965b0a3339cd9b132ee42477dd735c17ae412a6259db876d"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig-raw/leftUpperArm.png",
+      "destination": "assets/ronin-v4/raw/leftUpperArm.png",
+      "sha256": "de72e95d24c4b04b5f0d633a6564251744af78b7250364a54a064e1abfb7bb81"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig-raw/rightUpperArm.png",
+      "destination": "assets/ronin-v4/raw/rightUpperArm.png",
+      "sha256": "1fecacc0df3832fe1324adf99fbad12ce1588cc6b423152903cfccd1c8cd98c6"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig-raw/leftForearm.png",
+      "destination": "assets/ronin-v4/raw/leftForearm.png",
+      "sha256": "0b0a92df76d5989a6146b63629ec25402032904878f21d1b77333d1eb23339db"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig-raw/rightForearm.png",
+      "destination": "assets/ronin-v4/raw/rightForearm.png",
+      "sha256": "3e7836ff95ba651b357baae791f9b7ef4ed7f425f10a2d4b78f191e0eae9c9bd"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig-raw/leftHand.png",
+      "destination": "assets/ronin-v4/raw/leftHand.png",
+      "sha256": "cce3df472889feb8c7038b74a35cd447b4f1d7ace138ec5eac67d1020f29e674"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig-raw/rightHand.png",
+      "destination": "assets/ronin-v4/raw/rightHand.png",
+      "sha256": "a468c70bc1d5d8ca20d21a2cca4d894abc90a123bae496773c06c1f9a53f474e"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig-raw/sword.png",
+      "destination": "assets/ronin-v4/raw/sword.png",
+      "sha256": "2ea103833c46d2de9c28c48a70a221b82194a7b74250814195ea786cf34ed45f"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig-raw/leftThigh.png",
+      "destination": "assets/ronin-v4/raw/leftThigh.png",
+      "sha256": "8aca414c533c47865ce536e311dc312814a29060ecad3f379cdaa48bf1f74216"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig-raw/rightThigh.png",
+      "destination": "assets/ronin-v4/raw/rightThigh.png",
+      "sha256": "37b34a0609496a6d80ef0d130e3096affc9e546aa3eda3fd4bc9b277e87b395e"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig-raw/leftShin.png",
+      "destination": "assets/ronin-v4/raw/leftShin.png",
+      "sha256": "2e300da5f8d8a31514f1bd41b41e80cf62f65dfc2370ca184fb22dac8b463ee9"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig-raw/rightShin.png",
+      "destination": "assets/ronin-v4/raw/rightShin.png",
+      "sha256": "10c14a221627cc3d5c7c3f11f03e2e65d84e5f3be184194a305b1c7cb99c474c"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig-raw/leftFoot.png",
+      "destination": "assets/ronin-v4/raw/leftFoot.png",
+      "sha256": "18d3f96783db60016c722c5d9cf68adfbd291361d9ea35fd05b13dbfb73e7681"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig-raw/rightFoot.png",
+      "destination": "assets/ronin-v4/raw/rightFoot.png",
+      "sha256": "761f129759031e051d81e0eb5ef67dc0711084cffd3fd9d203ad234d0c87784f"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig/rightUpperArm.png",
+      "destination": "assets/ronin-v4/backings/rightUpperArm.png",
+      "sha256": "dc7812497d0ea6c02605a1a29af944484f683c64a999b67449675cb0753ef7a8"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig/rightForearm.png",
+      "destination": "assets/ronin-v4/backings/rightForearm.png",
+      "sha256": "4d0baf305999d236b118b04966b641e30f675e0256e1e8f4aeb1221fc9a58212"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig/leftThigh.png",
+      "destination": "assets/ronin-v4/backings/leftThigh.png",
+      "sha256": "44e7c2503159e9d95b935bd37660588223c99008df4ed7fc104c440242d7a82b"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig/rightThigh.png",
+      "destination": "assets/ronin-v4/backings/rightThigh.png",
+      "sha256": "076f02b6c38a54c234c2cc6b92d7f7f2b00a1abfad27c8d8973cbea0ee5435b0"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig/leftShin.png",
+      "destination": "assets/ronin-v4/backings/leftShin.png",
+      "sha256": "7ec0513529da66745b04a47c099c2c34528225d06348f1441b6c6f423dca0210"
+    },
+    {
+      "source": "motion-lab/dist/assets/original-rig/rightShin.png",
+      "destination": "assets/ronin-v4/backings/rightShin.png",
+      "sha256": "abb098b5608e3d0717789a319aeff5a421be7734687bee54ec6fd903d10b8a8a"
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "pack": {
+    "id": "dead-cells-v1",
+    "source": "本机Steam版死亡细胞 res.pak",
+    "sourceRoot": "art-direction/audio-references/dead-cells-reference-20261024/",
+    "audit": "art-direction/audio-references/dead-cells-reference-20261024/game-packaging-audit.json"
+  },
+  "recipes": {
+    "slash1": {
+      "sources": [
+        "sfx/weapon/weapon_katana_release1.wav"
+      ],
+      "lead": 0.058,
+      "gain": 0.67
+    },
+    "slash2": {
+      "sources": [
+        "sfx/weapon/weapon_katana_release2.wav"
+      ],
+      "lead": 0.058,
+      "gain": 0.7
+    },
+    "slash3": {
+      "sources": [
+        "sfx/weapon/weapon_katana_release3.wav"
+      ],
+      "lead": 0.058,
+      "gain": 0.7
+    },
+    "slash4": {
+      "sources": [
+        "sfx/weapon/weapon_broadsword_release3.wav"
+      ],
+      "lead": 0.058,
+      "gain": 0.76
+    },
+    "heavySwing": {
+      "sources": [
+        "sfx/weapon/weapon_broadsword_release1.wav",
+        "sfx/weapon/weapon_broadsword_release2.wav"
+      ],
+      "lead": 0.09,
+      "gain": 0.78
+    },
+    "hit": {
+      "sources": [
+        "sfx/weapon/weapon_katana_hit1.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.73
+    },
+    "heavyHit": {
+      "sources": [
+        "sfx/weapon/hit_broadsword.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.83
+    },
+    "armor": {
+      "sources": [
+        "sfx/weapon/weapon_shield_block.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.59
+    },
+    "guard": {
+      "sources": [
+        "sfx/weapon/weapon_shield_block.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.84
+    },
+    "counter": {
+      "sources": [
+        "sfx/weapon/hit_crit.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.86
+    },
+    "break": {
+      "sources": [
+        "sfx/weapon/glass_break.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.28
+    },
+    "hurt": {
+      "sources": [
+        "sfx/hero/hero_dmg1.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.73
+    },
+    "dash": {
+      "sources": [
+        "sfx/hero/purpleDLC_richterMode_dash.wav"
+      ],
+      "lead": 0.025,
+      "gain": 0.56
+    },
+    "jet": {
+      "sources": [
+        "sfx/hero/jump.wav",
+        "sfx/hero/jump2.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.38
+    },
+    "land": {
+      "sources": [
+        "sfx/hero/land.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.38
+    },
+    "step": {
+      "sources": [
+        "sfx/hero/armor_step1.wav",
+        "sfx/hero/armor_step2.wav",
+        "sfx/hero/armor_step3.wav",
+        "sfx/hero/armor_step4.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.18
+    },
+    "hover": {
+      "sources": [
+        "sfx/active/active_grenade_gravityloop.wav"
+      ],
+      "loop": true,
+      "gain": 0.13
+    },
+    "charge": {
+      "sources": [
+        "sfx/weapon/weapon_katana_charge1.wav",
+        "sfx/weapon/weapon_katana_charge2.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.36
+    },
+    "energy": {
+      "sources": [
+        "sfx/weapon/weapon_hyperlight_gun_shot.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.6
+    },
+    "thunder": {
+      "sources": [
+        "sfx/weapon/spell_thunder.wav"
+      ],
+      "lead": 0.06,
+      "gain": 0.7
+    },
+    "beam": {
+      "sources": [
+        "sfx/weapon/fire_spell2_loop.wav"
+      ],
+      "loop": true,
+      "gain": 0.24
+    },
+    "gun": {
+      "sources": [
+        "sfx/weapon/bow_shot1.wav",
+        "sfx/weapon/bow_shot2.wav",
+        "sfx/weapon/bow_shot3.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.36
+    },
+    "enemySwing": {
+      "sources": [
+        "sfx/weapon/weapon_saber_release1.wav",
+        "sfx/weapon/weapon_saber_release2.wav"
+      ],
+      "lead": 0.02,
+      "gain": 0.28
+    },
+    "explosion": {
+      "sources": [
+        "sfx/active/active_grenade_explo.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.62
+    },
+    "pickup": {
+      "sources": [
+        "sfx/ui/upgrade_invest.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.14
+    },
+    "level": {
+      "sources": [
+        "sfx/ui/upgrade_unlock.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.34
+    },
+    "confirm": {
+      "sources": [
+        "sfx/ui/menu_click1.wav",
+        "sfx/ui/menu_click4.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.22
+    },
+    "death": {
+      "sources": [
+        "sfx/hero/hero_die.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.55
+    },
+    "revive": {
+      "sources": [
+        "sfx/hero/homunculus_comeback.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.38
+    },
+    "clear": {
+      "sources": [
+        "sfx/gpfeedback/jingle_elite_win.wav"
+      ],
+      "lead": 0.003,
+      "gain": 0.33
+    }
+  }
+}

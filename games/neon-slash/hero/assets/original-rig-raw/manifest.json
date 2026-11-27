@@ -1,0 +1,369 @@
+{
+  "format": "neon-original-cutouts-unrepaired",
+  "version": 4,
+  "width": 1254,
+  "height": 1254,
+  "parts": [
+    {
+      "id": "head",
+      "label": "头盔",
+      "parent": "torso",
+      "pivot": [
+        535,
+        501
+      ],
+      "file": "parts/head.png",
+      "underlay": "underlays/head.png",
+      "original": "original-masks/head.png",
+      "x": 313,
+      "y": 139,
+      "width": 378,
+      "height": 415,
+      "localPivot": [
+        222,
+        362
+      ]
+    },
+    {
+      "id": "torso",
+      "label": "躯干",
+      "parent": null,
+      "pivot": [
+        490,
+        694
+      ],
+      "file": "parts/torso.png",
+      "underlay": "underlays/torso.png",
+      "original": "original-masks/torso.png",
+      "x": 258,
+      "y": 415,
+      "width": 437,
+      "height": 399,
+      "localPivot": [
+        232,
+        279
+      ]
+    },
+    {
+      "id": "pelvis",
+      "label": "骨盆装甲",
+      "parent": "torso",
+      "pivot": [
+        493,
+        738
+      ],
+      "file": "parts/pelvis.png",
+      "underlay": "underlays/pelvis.png",
+      "original": "original-masks/pelvis.png",
+      "x": 360,
+      "y": 656,
+      "width": 275,
+      "height": 238,
+      "localPivot": [
+        133,
+        82
+      ]
+    },
+    {
+      "id": "leftShoulder",
+      "label": "前侧肩甲",
+      "parent": "leftUpperArm",
+      "pivot": [
+        335,
+        531
+      ],
+      "file": "parts/leftShoulder.png",
+      "underlay": "underlays/leftShoulder.png",
+      "original": "original-masks/leftShoulder.png",
+      "x": 129,
+      "y": 388,
+      "width": 285,
+      "height": 239,
+      "localPivot": [
+        206,
+        143
+      ]
+    },
+    {
+      "id": "rightShoulder",
+      "label": "后侧肩甲",
+      "parent": "rightUpperArm",
+      "pivot": [
+        639,
+        556
+      ],
+      "file": "parts/rightShoulder.png",
+      "underlay": "underlays/rightShoulder.png",
+      "original": "original-masks/rightShoulder.png",
+      "x": 560,
+      "y": 485,
+      "width": 174,
+      "height": 166,
+      "localPivot": [
+        79,
+        71
+      ]
+    },
+    {
+      "id": "leftUpperArm",
+      "label": "前侧上臂",
+      "parent": "torso",
+      "pivot": [
+        317,
+        562
+      ],
+      "file": "parts/leftUpperArm.png",
+      "underlay": "underlays/leftUpperArm.png",
+      "original": "original-masks/leftUpperArm.png",
+      "x": 172,
+      "y": 505,
+      "width": 205,
+      "height": 227,
+      "localPivot": [
+        145,
+        57
+      ]
+    },
+    {
+      "id": "rightUpperArm",
+      "label": "后侧上臂",
+      "parent": "torso",
+      "pivot": [
+        638,
+        586
+      ],
+      "file": "parts/rightUpperArm.png",
+      "underlay": "underlays/rightUpperArm.png",
+      "original": "original-masks/rightUpperArm.png",
+      "x": 585,
+      "y": 533,
+      "width": 137,
+      "height": 218,
+      "localPivot": [
+        53,
+        53
+      ]
+    },
+    {
+      "id": "leftForearm",
+      "label": "前侧前臂",
+      "parent": "leftUpperArm",
+      "pivot": [
+        226,
+        678
+      ],
+      "file": "parts/leftForearm.png",
+      "underlay": "underlays/leftForearm.png",
+      "original": "original-masks/leftForearm.png",
+      "x": 116,
+      "y": 606,
+      "width": 359,
+      "height": 243,
+      "localPivot": [
+        110,
+        72
+      ]
+    },
+    {
+      "id": "rightForearm",
+      "label": "后侧前臂",
+      "parent": "rightUpperArm",
+      "pivot": [
+        757,
+        755
+      ],
+      "file": "parts/rightForearm.png",
+      "underlay": "underlays/rightForearm.png",
+      "original": "original-masks/rightForearm.png",
+      "x": 615,
+      "y": 642,
+      "width": 225,
+      "height": 210,
+      "localPivot": [
+        142,
+        113
+      ]
+    },
+    {
+      "id": "leftHand",
+      "label": "空手拳头",
+      "parent": "leftForearm",
+      "pivot": [
+        341,
+        758
+      ],
+      "file": "parts/leftHand.png",
+      "underlay": "underlays/leftHand.png",
+      "original": "original-masks/leftHand.png",
+      "x": 276,
+      "y": 689,
+      "width": 185,
+      "height": 151,
+      "localPivot": [
+        65,
+        69
+      ]
+    },
+    {
+      "id": "rightHand",
+      "label": "持刀手",
+      "parent": "rightForearm",
+      "pivot": [
+        724,
+        735
+      ],
+      "file": "parts/rightHand.png",
+      "underlay": "underlays/rightHand.png",
+      "original": "original-masks/rightHand.png",
+      "x": 645,
+      "y": 659,
+      "width": 149,
+      "height": 146,
+      "localPivot": [
+        79,
+        76
+      ]
+    },
+    {
+      "id": "sword",
+      "label": "霓虹刀",
+      "parent": "rightHand",
+      "pivot": [
+        725,
+        730
+      ],
+      "file": "parts/sword.png",
+      "underlay": "underlays/sword.png",
+      "original": "original-masks/sword.png",
+      "x": 604,
+      "y": 39,
+      "width": 596,
+      "height": 824,
+      "localPivot": [
+        121,
+        691
+      ]
+    },
+    {
+      "id": "leftThigh",
+      "label": "前侧大腿",
+      "parent": "pelvis",
+      "pivot": [
+        427,
+        806
+      ],
+      "file": "parts/leftThigh.png",
+      "underlay": "underlays/leftThigh.png",
+      "original": "original-masks/leftThigh.png",
+      "x": 211,
+      "y": 734,
+      "width": 283,
+      "height": 297,
+      "localPivot": [
+        216,
+        72
+      ]
+    },
+    {
+      "id": "rightThigh",
+      "label": "后侧大腿",
+      "parent": "pelvis",
+      "pivot": [
+        573,
+        807
+      ],
+      "file": "parts/rightThigh.png",
+      "underlay": "underlays/rightThigh.png",
+      "original": "original-masks/rightThigh.png",
+      "x": 502,
+      "y": 695,
+      "width": 351,
+      "height": 326,
+      "localPivot": [
+        71,
+        112
+      ]
+    },
+    {
+      "id": "leftShin",
+      "label": "前侧小腿",
+      "parent": "leftThigh",
+      "pivot": [
+        274,
+        971
+      ],
+      "file": "parts/leftShin.png",
+      "underlay": "underlays/leftShin.png",
+      "original": "original-masks/leftShin.png",
+      "x": 53,
+      "y": 819,
+      "width": 331,
+      "height": 342,
+      "localPivot": [
+        221,
+        152
+      ]
+    },
+    {
+      "id": "rightShin",
+      "label": "后侧小腿",
+      "parent": "rightThigh",
+      "pivot": [
+        678,
+        928
+      ],
+      "file": "parts/rightShin.png",
+      "underlay": "underlays/rightShin.png",
+      "original": "original-masks/rightShin.png",
+      "x": 581,
+      "y": 860,
+      "width": 275,
+      "height": 284,
+      "localPivot": [
+        97,
+        68
+      ]
+    },
+    {
+      "id": "leftFoot",
+      "label": "前侧脚部",
+      "parent": "leftShin",
+      "pivot": [
+        180,
+        1084
+      ],
+      "file": "parts/leftFoot.png",
+      "underlay": "underlays/leftFoot.png",
+      "original": "original-masks/leftFoot.png",
+      "x": 7,
+      "y": 1011,
+      "width": 247,
+      "height": 228,
+      "localPivot": [
+        173,
+        73
+      ]
+    },
+    {
+      "id": "rightFoot",
+      "label": "后侧脚部",
+      "parent": "rightShin",
+      "pivot": [
+        770,
+        1081
+      ],
+      "file": "parts/rightFoot.png",
+      "underlay": "underlays/rightFoot.png",
+      "original": "original-masks/rightFoot.png",
+      "x": 611,
+      "y": 989,
+      "width": 386,
+      "height": 214,
+      "localPivot": [
+        159,
+        92
+      ]
+    }
+  ],
+  "policy": "Original unpainted cutout pixels, aligned to the current rig texture canvases. No repair, added armor, or joint backing."
+}

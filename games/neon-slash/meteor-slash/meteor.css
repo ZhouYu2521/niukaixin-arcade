@@ -1,0 +1,21 @@
+.meteor-loader{position:fixed!important;inset:0!important;z-index:2147483000!important;background:#05091b!important;padding:0!important;display:grid!important;place-items:center!important;overflow:hidden;touch-action:none;isolation:isolate;overscroll-behavior:none}
+.meteor-loader[hidden]{display:none!important}
+.meteor-stage{position:relative;width:min(100vw,177.7778dvh);height:min(100dvh,56.25vw);overflow:hidden;background:#080d25;touch-action:none}
+.meteor-stage canvas{display:block!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:fill!important;touch-action:none;cursor:none;outline:none!important}
+.meteor-track{position:absolute;bottom:max(27px,4.3%);left:8%;right:8%;height:7px;background:#050c24e8;box-shadow:0 0 0 2px #080c20,0 0 0 3px #5d86ac66;transform:skewX(-22deg);pointer-events:none}
+.meteor-track i{display:block;width:0;height:100%;background:#7fefff;box-shadow:0 0 12px #48d9fa55;transition:width .16s linear;position:relative}
+.meteor-track i::after{content:"";position:absolute;right:0;top:-3px;width:3px;height:13px;background:#e7fcff;box-shadow:0 0 10px #b7f5ff}
+.meteor-loader.is-error .meteor-track i{background:#f25294}
+.meteor-retry{position:absolute;right:3%;bottom:2.5%;width:44px;height:44px;border:1px solid #f2529480!important;border-radius:50%;background:#111830e8!important;cursor:pointer;display:grid;place-items:center;padding:12px!important;color:#fac5dc!important}
+.meteor-retry[hidden]{display:none!important}.meteor-retry svg{width:100%;height:100%}
+body.meteor-loading{overflow:hidden}
+body.meteor-standalone{margin:0;background:#05091b;overflow:hidden}
+@media(max-height:450px){.meteor-track{height:5px;bottom:max(27px,6%)}}
+@media(prefers-reduced-motion:reduce){.meteor-track i{transition:none}}
+
+.meteor-loader,.meteor-loader *{cursor:none!important}
+body.meteor-loading{cursor:none}
+
+.meteor-caption{position:absolute;left:8%;right:8%;bottom:max(6px,calc(4.3% - 22px));margin:0!important;color:#bed9ec;font:12px/16px "PingFang SC","Microsoft YaHei",sans-serif!important;letter-spacing:2px;text-align:center;pointer-events:none}
+
+.meteor-score{position:absolute;z-index:1;top:4%;left:4%;display:flex;flex-direction:column;gap:2px;pointer-events:none;text-shadow:0 2px 5px #03081c;color:#e1faff;font-family:"PingFang SC","Microsoft YaHei",sans-serif}.meteor-score span{font-size:10px;letter-spacing:3px;color:#a0cddd}.meteor-score strong{font:600 clamp(22px,3vw,38px)/1.05 "Arial",sans-serif;font-variant-numeric:tabular-nums;letter-spacing:1px}

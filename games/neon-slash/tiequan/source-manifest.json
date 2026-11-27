@@ -1,0 +1,64 @@
+{
+  "version": "rocket18-campaign1",
+  "packagedAt": "2026-10-23T11:36:46.991Z",
+  "sourceHashes": {
+    "boss-tiequan/action-suite-v7/data.mjs": "2a888b6fbe3180b84a22bbde504fea0c5a473b5cc2580d5b7b8f8a42477d46a0",
+    "boss-tiequan/walk-roblox-v6/data.mjs": "0472a77a1716a7ba8b4f410947c3e3a07b576d47767da17e1a16bb4a1aa19e74",
+    "boss-tiequan/runtime/rig.mjs": "e4c988196b6a7e67e589ae131afc7577b7e5419b4fea1f03eff3286904a60c2c",
+    "boss-tiequan/test-arena/motion.mjs": "12520e8ab7104b5cd9ab35479e3cbbf22692defb38639e10d56bf3dcad66a740",
+    "boss-tiequan/test-arena/engine.mjs": "6d3a480dec51658c9ecea04c54022dc278fd0a4bfa45fd0f357bebe2665f7fd6",
+    "boss-tiequan/test-arena/effects.mjs": "63ab3fb8770b826a3f8a7f35694a140b3cb11cfe355512494576d680254737eb",
+    "boss-tiequan/test-arena/ground-shake.mjs": "79607721fc7a77f696c6cf2ad148d59aa21b0a2302f56e069d4f1f89c75c5caf",
+    "boss-tiequan/assets/parts/torso.png": "c175e1381d6eae9ebb31770ce5edac447e429594a927f12fca86566e2d8358a0",
+    "boss-tiequan/assets/parts/pelvis.png": "395c7a8f2ae56d5e958d6662bad6ada6ad60f2519b7bc7d156bc55d5c5f107c7",
+    "boss-tiequan/assets/parts/thighL.png": "c925ab78edba0cfdfc7d2a7687bab625032dea8da3124a645c1f9fedccc6dea5",
+    "boss-tiequan/assets/parts/shinL.png": "01a124dfbff019b4d7b2683b58a059eda37cacdc357763da9056ea1b3de2e474",
+    "boss-tiequan/assets/parts/footL.png": "4935d1c051e583858db72346bb36b474f62f21f3d59b91c6d6d8aa6fe164a11a",
+    "boss-tiequan/assets/parts/thighR.png": "731943cd1675be2a94227678988d6a15251d0bfefef95ade1710148b1e611b65",
+    "boss-tiequan/assets/parts/shinR.png": "d1b1a2ac275263ed37cceb82066cfdde27158f1b7fae63fd99fc1c6a75b3d543",
+    "boss-tiequan/assets/parts/footR.png": "1224b36533efc6e8dc06ec54f7d77c029ab6191db3bb31f4cefc368a020c98b2",
+    "boss-tiequan/assets/parts/shoulderL.png": "6c6394aa8d6ee4cdaf4c969f89ecb3d49382a9182458b55d0d22f5e3c37d63dc",
+    "boss-tiequan/assets/parts/gauntletL.png": "14765b0b83ea0d76cdd049c6ab6b00b8b12b7f40c626ffb90cb1fd5ee0f07c6b",
+    "boss-tiequan/assets/parts/head.png": "9f0a01142e1b26fb3be0611d00fd5272549889d8e714631e8d9dff4631f5dbd7",
+    "boss-tiequan/assets/parts/shoulderR.png": "f66821c1e7c9a94f38c3e8c9b34ebc40a88ffac75cf3497e436aa4d50b1ab9ee",
+    "boss-tiequan/assets/parts/upperArmR.png": "58fd2af1390fa150dc1b79a98273893b22f3ee2e74a07d9ab7ac82e45d8291ce",
+    "boss-tiequan/assets/parts/forearmR.png": "b04214019087954e0a516946f1c0433f6db16de7ef33991948d5d99f1f2360a4",
+    "boss-tiequan/assets/parts/gauntletR.png": "428a6620ee680b4d375a7893e8a5d0e7750d6062c018f33e5e0cec414631fc01",
+    "boss-tiequan/assets/parts/chain.png": "628eb42fdf9b976f59901d06ff01c5d87fa8aedc9761a9796d21f1217efa125e",
+    "boss-tiequan/assets/repair/torso-backing.png": "09b0b1255d624b743d45a17f0a1633c67a2a96dfe9a994e857827488fe9490a2",
+    "boss-tiequan/assets/repair/shoulderL-backing.png": "37fa9693eda212bcc0d5ba950698cf7bf43e993dee29202a30210508488b59af",
+    "boss-tiequan/assets/repair/upperArmR-backing.png": "554f914d236d1801151db48e1c10b96a0889de1d10eb090b72e1b895ce289842",
+    "boss-tiequan/assets/repair/forearmR-backing.png": "d1c9c1ef6d3692fc9233c4a48f9fc91b3788e6ff11a55350fc5467e20a76946d",
+    "boss-tiequan/assets/repair/thighL-backing.png": "a5d43007e3370c5ddb3cd3980153deeae69a46617d65be584e0ff534ca960a03",
+    "boss-tiequan/assets/repair/thighR-backing.png": "fed39040bd1b1def2b4513f0eb37899882babc9c3f624c3f4b5062dc23b2948f",
+    "boss-tiequan/assets/repair/footR-backing.png": "5c6572891d4881fbf6347b0281af53ec5229700a5f9ce468b8674370da4fdf81"
+  },
+  "skills": {
+    "charge": {
+      "duration": 2.4,
+      "damage": 34,
+      "cooldown": 5.5
+    },
+    "meteor": {
+      "duration": 4.4,
+      "damage": 48,
+      "cooldown": 8
+    },
+    "rocket": {
+      "duration": 3.4,
+      "damage": 28,
+      "cooldown": 6.5
+    },
+    "waves": {
+      "duration": 6,
+      "damage": 22,
+      "cooldown": 9
+    },
+    "attack": {
+      "duration": 1,
+      "damage": 15,
+      "cooldown": 1.5
+    }
+  },
+  "note": "沿用测试场原时序/伤害/特效；仅坐标原点、战区边界及正式战役生命周期适配。源动作美术状态不变。"
+}

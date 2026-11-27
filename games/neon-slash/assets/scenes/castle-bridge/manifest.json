@@ -1,0 +1,83 @@
+{
+  "canvas": [
+    12288,
+    724
+  ],
+  "source": "output/imagegen/chapter-03-inner-city-v1/04-castle-bridge",
+  "origin": [
+    0,
+    0
+  ],
+  "groundBaseline": 480,
+  "rawPreserved": true,
+  "floorGapPixels": 0,
+  "foregroundBefore650": 0,
+  "seams": [
+    1954,
+    3896,
+    5838,
+    7780,
+    9722
+  ],
+  "bossArea": {
+    "x": 9710,
+    "width": 2578,
+    "cameraScreens": 2.003,
+    "clearFloor": true,
+    "foreground": false,
+    "gate": "静态关闭；紫色封锁熄灭与开门逻辑待游戏接入"
+  },
+  "extras": {
+    "landmark": "landmark.png",
+    "landmarkSpec": {
+      "source": "../source/oni-tower-cutout.png",
+      "initialHeight": 300,
+      "finalHeight": 900,
+      "bottom": 475,
+      "rightInset": 18,
+      "description": "赤鬼高塔始终置于镜头右侧，随推进逐渐变大；同属远景逻辑层",
+      "initialBottom": 350
+    },
+    "open": "midground-open.png"
+  },
+  "files": {
+    "background": {
+      "source": "output/imagegen/chapter-03-inner-city-v1/04-castle-bridge/03-background-base.png",
+      "sha256": "46bdd87e1c144a25b08f1bc954fa4b4ccecefa6fbd65b30a614887065c215f77",
+      "file": "background.png"
+    },
+    "foreground": {
+      "source": "output/imagegen/chapter-03-inner-city-v1/04-castle-bridge/01-foreground.png",
+      "sha256": "828fcc6719cba850cc0a514ecb9db0d942d3b0f5260f766c9f26db3c173bf932",
+      "file": "foreground.png"
+    },
+    "midground": {
+      "source": "output/game-ready-chapters-03-04-v1/castle-bridge/midground.png",
+      "sha256": "25ae0222f864d88178e2363ad0c25e812e1511298eac098d77cc30ca08430d51",
+      "file": "midground.png"
+    },
+    "landmark": {
+      "source": "output/imagegen/chapter-03-inner-city-v1/source/oni-tower-cutout.png",
+      "sha256": "e67365362167caef54f477c4d511381cb6780888d24559dc2aa59007681ed02e",
+      "file": "landmark.png"
+    },
+    "open": {
+      "source": "output/game-ready-chapters-03-04-v1/castle-bridge/midground-open.png",
+      "sha256": "b3356e1672a414f789d65057166db9be312581bb5e44e3e1fa7ed64e99047c7b",
+      "file": "midground-open.png"
+    }
+  },
+  "review": "代码与像素检查不代替美术审阅",
+  "mainArtAbove480Unchanged": true,
+  "visualReview": {
+    "date": "2026-10-22",
+    "seamsViewed": 5,
+    "originalsKept": true,
+    "checks": [
+      "逐处查看五个原图/运行素材接缝对照",
+      "主体设备与建筑保持原始位置和像素",
+      "统一连续铺装消除原斜向地砖断线"
+    ],
+    "status": "运行版复核完成，用户美术审阅另行确认"
+  }
+}

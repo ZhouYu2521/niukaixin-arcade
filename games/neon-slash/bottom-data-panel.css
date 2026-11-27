@@ -1,0 +1,28 @@
+/* The play column owns the entire row; supporting run data follows below it. */
+.shell{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+.shell>.play-column{width:100%;min-width:0}
+.shell>.play-column>.game{width:100%;min-width:0}
+.shell>.data-panel{
+ display:grid;grid-template-columns:minmax(200px,.9fr) minmax(0,1.7fr) minmax(0,1fr);
+ grid-template-areas:"heading heading heading" "pilot stats stats" "modules route log" "bottom bottom bottom";
+ gap:22px 24px;width:100%;min-width:0;padding:22px 24px 0;align-self:stretch;
+}
+.data-panel>.panel-heading{grid-area:heading;margin:0}
+.data-panel>.pilot{grid-area:pilot;margin:0;align-self:center}
+.data-panel>.stat-grid{grid-area:stats;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 24px;border:0;padding:0;align-content:center}
+.data-panel>.modules-section{grid-area:modules}
+.data-panel>.campaign-section{grid-area:route}
+.data-panel>.log-section{grid-area:log;display:block}
+.data-panel>.panel-section{min-width:0;padding:18px 0 0}
+.data-panel>.panel-bottom{grid-area:bottom;margin:0 -24px;padding:14px 24px}
+@media(max-width:900px){
+ .shell>.data-panel{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"heading heading" "pilot stats" "modules route" "log log" "bottom bottom";gap:20px 22px;padding:20px 20px 0}
+ .data-panel>.stat-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 18px}
+ .data-panel>.panel-heading{margin:0}
+ .data-panel>.panel-bottom{margin:0 -20px;padding:14px 20px}
+}
+@media(max-width:600px){
+ .shell>.data-panel{grid-template-columns:minmax(0,1fr);grid-template-areas:"heading" "pilot" "stats" "modules" "route" "log" "bottom";gap:18px;padding:18px 16px 0}
+ .data-panel>.stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .data-panel>.panel-bottom{margin:0 -16px;padding:14px 16px}
+}

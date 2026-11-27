@@ -1,0 +1,33 @@
+{
+  "canvas": [
+    12288,
+    724
+  ],
+  "revision": "v3-seam-fix",
+  "files": {
+    "foreground": {
+      "source": "output/imagegen/chapter-02-warm-industry-v3-seam-fix/02-assembly/01-foreground.png",
+      "sha256": "46a4ec3d4ccf0ac3ee6d49ccf0a80d4539c3472eadc800d6039ed843b376828c",
+      "canvas": [
+        12288,
+        724
+      ]
+    },
+    "midground": {
+      "source": "output/imagegen/chapter-02-warm-industry-v3-seam-fix/02-assembly/02-midground.png",
+      "sha256": "421aa0217c7b4aa4ab37b2eeb3e092ffb8c7fdd5aa3b6fb34bd4f47e34c65fa9",
+      "canvas": [
+        12288,
+        724
+      ]
+    },
+    "background": {
+      "source": "output/imagegen/chapter-02-warm-industry-v3-seam-fix/02-assembly/03-background-filled.png",
+      "sha256": "1cd45ffbf8ab981144b9951ff374a15c026100f18531ec197b9b0d741b659997",
+      "canvas": [
+        12288,
+        724
+      ]
+    }
+  }
+}

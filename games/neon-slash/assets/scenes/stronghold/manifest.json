@@ -1,0 +1,29 @@
+{
+  "scene": "④ 铁拳的街头据点",
+  "source": "output/imagegen/iron-fist-stronghold-ultra-v1",
+  "canvas": {
+    "width": 12288,
+    "height": 724
+  },
+  "alignment": "原始画布、比例、原点和透明留白完整保留",
+  "files": {
+    "foreground": {
+      "file": "foreground.png",
+      "width": 12288,
+      "height": 724,
+      "sha256": "adbd69a367763b41e589b0ca86c30e61b1d19ae2f2a44d74db9cd04af3f9fd7b"
+    },
+    "midground": {
+      "file": "midground.png",
+      "width": 12288,
+      "height": 724,
+      "sha256": "81da64067eb366f8aeca082f4920fcdb8bf9ce5ce81dfca5e8ca79d445c70a92"
+    },
+    "background": {
+      "file": "background.png",
+      "width": 12288,
+      "height": 724,
+      "sha256": "28022520f61a7180df09afeb969059e017d8f1d8ec0973268a29d25fd6121ad7"
+    }
+  }
+}

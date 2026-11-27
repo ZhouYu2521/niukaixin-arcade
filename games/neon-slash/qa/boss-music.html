@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>Boss 音乐时机检查</title><style>body{font:16px/1.7 Arial,sans-serif;background:#101b29;color:#edf7fa;padding:30px;max-width:800px;margin:auto}button{padding:14px;margin:0 10px 12px 0;font:inherit}pre{white-space:pre-wrap;background:#1c2c3d;padding:20px}</style></head><body><h1>Boss 出场结束后的音乐</h1><p>使用真实铁拳入场状态；本页不读写战役存档。</p><button id="start">试听出场期间</button><button id="finish">完成出场</button><button id="defeat">击败 Boss</button><button id="stop">停止试听</button><pre id="status"></pre><audio id="music" loop preload="none"></audio><script type="module">
+import {Battle} from '../combat-system.js';
+import {Progression} from '../progression.js';
+import {stepEnemyEntrance} from '../enemy-entrances.js';
+import {MusicAudio,BGM_TRACK,BOSS_BGM_TRACK} from '../music-audio.js?v=boss-bgm-after-entry-1';
+const run=new Progression(57);run.scene='stronghold';run.mode='playing';const battle=new Battle(run);run.wave=5;battle.x=10900;battle.camera=10400;
+const boss=battle.spawnReinforcement('tiequan',11400,590,{boss:true,hp:1350}),audio=document.getElementById('music'),music=new MusicAudio({createAudio:()=>audio});let steps=0,premature=false;
+function render(){document.getElementById('status').textContent=JSON.stringify({phase:boss.entry?.phase??(boss.hp>0?'出场完成':'Boss已击败'),track:music.track?.name,file:audio.getAttribute('src'),currentTime:audio.currentTime,duration:Number.isFinite(audio.duration)?audio.duration:null,paused:audio.paused,readyState:audio.readyState,error:audio.error?.message??null,steps,premature},null,2);}
+function sync(){music.setBattle(battle);render();}
+document.getElementById('start').onclick=async()=>{sync();music.setActive(true);await music.unlock();render();};
+document.getElementById('finish').onclick=()=>{while(boss.entry&&steps<10000){if(music.track===BOSS_BGM_TRACK)premature=true;stepEnemyEntrance(battle,boss,1/60);steps++;sync();}render();};
+document.getElementById('defeat').onclick=()=>{boss.hp=0;sync();};
+document.getElementById('stop').onclick=()=>music.setActive(false);
+window.addEventListener('pagehide',()=>music.setActive(false));setInterval(render,250);sync();
+</script></body></html>

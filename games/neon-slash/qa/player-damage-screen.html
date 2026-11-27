@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><base href="../"><title>受伤屏幕红闪检查</title><style>body{margin:16px;background:#0a1420;color:#dceff5;font:16px system-ui}p{margin:8px 0}button{padding:8px 16px;margin:8px 8px 8px 0}.compare{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:1500px}canvas{display:block;width:100%}h3{font-size:16px;font-weight:500}</style><p>玩家实际受伤：轻微屏幕红闪，0.18 秒淡出</p><p id="status">加载原场景与角色…</p><button id="play" disabled>播放受伤红闪</button><button id="freeze" disabled>定格受伤瞬间</button><div class="compare"><section><h3>正常画面</h3><canvas id="normal"></canvas></section><section><h3>实际受伤后</h3><canvas id="hurt"></canvas></section></div><p>独立副本，不读写战役存档。</p><details><summary>检查数据</summary><pre id="result"></pre></details><script type="module">
+import {Battle} from './combat-system.js?v=hurt-screen-32';
+import {Progression} from './progression.js';
+import {Renderer} from './renderer.js?v=hurt-screen-32';
+import {playerDamageScreenAlpha} from './player-hit-feedback.js?v=hurt-screen-32';
+try{
+ const atlas=await fetch('enemy-atlas.json').then(r=>r.json()),normal=new Renderer(document.getElementById('normal'),atlas),hurt=new Renderer(document.getElementById('hurt'),atlas);await Promise.all([normal.loadHero(),normal.loadScene('crossroads'),hurt.loadHero(),hurt.loadScene('crossroads')]);
+ function fresh(){const r=new Progression(81);r.mode='playing';r.scene='crossroads';const b=new Battle(r,atlas);b.x=1600;b.camera=1140;b.waveStarted=true;b.invulnerable=0;return b;}
+ const control=fresh();normal.draw(control);let b,generation=0;
+ function reset(){b=fresh();b.hurt(20,b.x+100);hurt.draw(b);document.getElementById('status').textContent='实际扣血 20：低浓度泛红 + 边缘红晕；不叠加浓度、不拉长到慢动作时长。';}
+ reset();const probe=fresh();probe.hurt(20,probe.x+100);const values=[{seconds:0,alpha:playerDamageScreenAlpha(probe)}];probe.step(.09);values.push({seconds:.09,alpha:playerDamageScreenAlpha(probe)});probe.step(.09);values.push({seconds:.18,alpha:playerDamageScreenAlpha(probe)});document.getElementById('result').textContent=JSON.stringify({passed:values[0].alpha===1&&Math.abs(values[1].alpha-.25)<1e-8&&values[2].alpha===0,values},null,2);
+ const play=document.getElementById('play'),freeze=document.getElementById('freeze');play.disabled=freeze.disabled=false;
+ freeze.onclick=()=>{generation++;reset();};play.onclick=()=>{generation++;const id=generation;reset();let last,elapsed=0;function frame(now){if(id!==generation)return;const dt=last===undefined?0:Math.min(.04,(now-last)/1000);last=now;elapsed+=dt;b.step(dt);hurt.draw(b);document.getElementById('status').textContent=`受伤后 ${elapsed.toFixed(2)} 秒 · ${playerDamageScreenAlpha(b)>0?'轻微红闪':'红闪已结束'}`;if(elapsed<.4)requestAnimationFrame(frame);}requestAnimationFrame(frame);};
+}catch(error){document.getElementById('status').textContent=error.stack;}
+</script></html>

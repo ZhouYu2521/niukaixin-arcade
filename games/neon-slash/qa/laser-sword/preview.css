@@ -1,0 +1,9 @@
+.weapon-loadout{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:0 0 18px;font-size:13px;color:#b0c6d1}
+.weapon-loadout>span{margin-right:4px}
+.weapon-options{display:flex;gap:6px}
+.weapon-options button{min-height:44px;padding:8px 18px;border:1px solid #385264;border-radius:4px;background:#101c29;color:#b0c6d1;font:inherit;cursor:pointer}
+.weapon-options button[aria-pressed="true"]{background:#213742;border-color:#9beae9;color:#e1ffff}
+.weapon-options button:focus-visible{outline:2px solid #a5ffff;outline-offset:3px}
+.weapon-options button:disabled{opacity:.45;cursor:default}
+.weapon-loadout small{font-size:12px;color:#8ca6b5}
+@media(max-width:600px){.weapon-loadout{gap:8px}.weapon-options{flex:1}.weapon-options button{flex:1;padding:8px 14px}.weapon-loadout small{flex-basis:100%}}

@@ -1,0 +1,54 @@
+{
+  "canvas": [
+    12288,
+    724
+  ],
+  "source": "output/imagegen/chapter-03-inner-city-v1/02-blockade-convoy",
+  "origin": [
+    0,
+    0
+  ],
+  "groundBaseline": 480,
+  "rawPreserved": true,
+  "floorGapPixels": 0,
+  "foregroundBefore650": 0,
+  "seams": [
+    2056,
+    4100,
+    6144,
+    8188,
+    10232
+  ],
+  "bossArea": null,
+  "extras": {},
+  "files": {
+    "background": {
+      "source": "output/imagegen/chapter-03-inner-city-v1/02-blockade-convoy/03-background-filled.png",
+      "sha256": "b59ea04e60207b4e96e1273cf414f826cc7c75b3b9d4c6c2b714d3cc6e54778a",
+      "file": "background.png"
+    },
+    "foreground": {
+      "source": "output/imagegen/chapter-03-inner-city-v1/02-blockade-convoy/01-foreground.png",
+      "sha256": "00c51c2e6a7b3441c55f6d95388b62342d9d896a71b056c62b40f22455e3afd8",
+      "file": "foreground.png"
+    },
+    "midground": {
+      "source": "output/game-ready-chapters-03-04-v1/blockade-convoy/midground.png",
+      "sha256": "db9bc7dd7fbbddea7959151c2ad3fc04c5fdf44d2075ed91a303ccb9e756140b",
+      "file": "midground.png"
+    }
+  },
+  "review": "代码与像素检查不代替美术审阅",
+  "mainArtAbove480Unchanged": true,
+  "visualReview": {
+    "date": "2026-10-22",
+    "seamsViewed": 5,
+    "originalsKept": true,
+    "checks": [
+      "逐处查看五个原图/运行素材接缝对照",
+      "主体设备与建筑保持原始位置和像素",
+      "统一连续铺装消除原斜向地砖断线"
+    ],
+    "status": "运行版复核完成，用户美术审阅另行确认"
+  }
+}

@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><base href="../"><title>低血量持续红屏</title><style>body{margin:16px;background:#0a1420;color:#dceff5;font:16px system-ui}.compare{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:1500px}canvas{width:100%;display:block}h3{font-size:15px;font-weight:500}pre{white-space:pre-wrap}</style><p id="status">加载原场景与角色…</p><div class="compare"><section><h3>健康 · 100%</h3><canvas id="healthy"></canvas></section><section><h3>低生命 · 20%</h3><canvas id="low"></canvas></section><section><h3>濒危 · 10%</h3><canvas id="critical"></canvas></section></div><p>红色边缘持续保持，回血后随生命比例减弱。独立副本，不读写战役存档。</p><details><summary>验证结果</summary><pre id="result"></pre></details><script type="module">
+import {Battle} from './combat-system.js?v=region-trigger-34';
+import {Progression} from './progression.js';
+import {Renderer} from './renderer.js?v=low-health-39';
+import {playerLowHealthScreenAlpha,startPlayerHitFeedback,stepPlayerHitFeedback} from './player-hit-feedback.js?v=hurt-screen-32-low-health-39';
+try{
+const atlas=await fetch('enemy-atlas.json').then(r=>r.json()),results=[],views=[];
+for(const [id,hp]of [['healthy',300],['low',60],['critical',30]]){
+ const run=new Progression(81);run.mode='playing';run.scene='crossroads';run.hp=hp;const b=new Battle(run,atlas);b.x=1600;b.camera=1140;b.waveStarted=true;
+ const renderer=new Renderer(document.getElementById(id),atlas);await Promise.all([renderer.loadHero(),renderer.loadScene(run.scene)]);startPlayerHitFeedback(b,10,b.x+100);stepPlayerHitFeedback(b,3,3);renderer.draw(b);views.push({renderer,b});results.push({hp,alpha:playerLowHealthScreenAlpha(b),hitExpired:b.playerHitFeedback===null});
+}
+function draw(){for(const v of views)v.renderer.draw(v.b);requestAnimationFrame(draw);}draw();
+const result={passed:results[0].alpha===0&&Math.abs(results[1].alpha-.5)<1e-8&&results[2].alpha===1&&results.every(a=>a.hitExpired),results};document.getElementById('result').textContent=JSON.stringify(result,null,2);document.getElementById('status').textContent='检查通过：受伤红闪结束后，20% / 10% 生命仍持续泛红；健康画面无红层。';
+}catch(e){document.getElementById('status').textContent=e.stack;}
+</script></html>

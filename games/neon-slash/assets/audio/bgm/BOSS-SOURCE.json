@@ -1,0 +1,12 @@
+{
+  "source": "用户提供的 Boss 战 BGM",
+  "name": "街头机甲对决",
+  "originalFile": "/Users/wenuts_tc/Downloads/街头机甲对决.m4a",
+  "file": "boss-street-mecha-duel.m4a",
+  "bytes": 2643764,
+  "sha256": "d5a65ad84a9aab958f059f384594cfed7c53eea82617a8fee0054ca46ef09e6a",
+  "processing": "原始 m4a 直接复制，独立音量通道循环播放",
+  "trigger": "存活 Boss 的 entry 已结束，且当前没有入场过场",
+  "end": "Boss 击败后恢复当前章节音乐",
+  "sourceUnchanged": true
+}

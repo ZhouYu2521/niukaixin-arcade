@@ -1,0 +1,20 @@
+{
+  "id": "laser-sword",
+  "name": "激光剑",
+  "category": "游戏道具 / 武器",
+  "status": "独立素材与持握预览；未接入正式游戏",
+  "asset": "laser-sword.png",
+  "canvas": [
+    596,
+    824
+  ],
+  "grip": [
+    121,
+    691
+  ],
+  "tip": [
+    586,
+    9
+  ],
+  "integration": "拾取、背包、装备与属性规则待用户后续确认"
+}

@@ -1,0 +1,86 @@
+{
+  "canvas": [
+    12288,
+    724
+  ],
+  "source": "output/imagegen/chapter-04-final-oni-v1/02-elevator-hangar",
+  "origin": [
+    0,
+    0
+  ],
+  "groundBaseline": 480,
+  "rawPreserved": true,
+  "floorGapPixels": 0,
+  "foregroundBefore650": 0,
+  "seams": [
+    2056,
+    4100,
+    6144,
+    8188,
+    10232
+  ],
+  "bossArea": null,
+  "extras": {
+    "cargo": "cargo.png",
+    "cargoSpec": {
+      "source": "source/freight-cabin.png",
+      "section": "freight-shaft",
+      "x": 4837,
+      "width": 570,
+      "height": 350,
+      "minY": 25,
+      "maxY": 160,
+      "periodSeconds": 8,
+      "logicalLayer": "中景子素材，位于导轨与后护栏之后，检修地面之前",
+      "canvas": [
+        12288,
+        724
+      ],
+      "staticY": 92,
+      "renderOrder": [
+        "远景",
+        "货舱子素材",
+        "中景底板（含导轨／护栏／完整地面）",
+        "角色",
+        "前景"
+      ],
+      "formula": "y=minY+(maxY-minY)*(0.5-0.5*cos(2*pi*t/periodSeconds))",
+      "gameIntegration": "查看器已实现循环；游戏运行时运动及清场升降转场待接入"
+    }
+  },
+  "files": {
+    "background": {
+      "source": "output/imagegen/chapter-04-final-oni-v1/02-elevator-hangar/03-background-filled.png",
+      "sha256": "e4708e7adc42ced8d71c9d9e2cc1c6bb379d01ecd31361d73fd4192ef7677174",
+      "file": "background.png"
+    },
+    "foreground": {
+      "source": "output/imagegen/chapter-04-final-oni-v1/02-elevator-hangar/01-foreground.png",
+      "sha256": "4ae2efc34826edbe52372fc2eef7e277f1532af0867e4321e5ea0dcf3045bf4c",
+      "file": "foreground.png"
+    },
+    "midground": {
+      "source": "output/game-ready-chapters-03-04-v1/elevator-hangar/midground.png",
+      "sha256": "182bcb6bf755eafbd97bd06e5b79245622ecfb19dd4ad99e7e2ce4b48f4b70c7",
+      "file": "midground.png"
+    },
+    "cargo": {
+      "source": "output/imagegen/chapter-04-final-oni-v1/02-elevator-hangar/source/freight-cabin.png",
+      "sha256": "d1e50d0a8bfdbf4b6b62ddf8b565bac2051c497a642cbaf525d9db7f1e7db3e3",
+      "file": "cargo.png"
+    }
+  },
+  "review": "代码与像素检查不代替美术审阅",
+  "mainArtAbove480Unchanged": true,
+  "visualReview": {
+    "date": "2026-10-22",
+    "seamsViewed": 5,
+    "originalsKept": true,
+    "checks": [
+      "逐处查看五个原图/运行素材接缝对照",
+      "主体设备与建筑保持原始位置和像素",
+      "统一连续铺装消除原斜向地砖断线"
+    ],
+    "status": "运行版复核完成，用户美术审阅另行确认"
+  }
+}

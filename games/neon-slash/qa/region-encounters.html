@@ -1,0 +1,16 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><base href="../"><title>区域独立激活检查</title><style>body{margin:16px;background:#0a1420;color:#dceff5;font:16px system-ui}p{margin:8px 0}canvas{display:block;width:min(100%,1280px)}button{padding:8px 16px;margin:8px 8px 8px 0}pre{white-space:pre-wrap}</style><p>走入新区域立即激活敌军，前一区域不必清空</p><p id="status">加载正式场景与角色…</p><canvas id="canvas"></canvas><p>独立副本，不读写战役存档。</p><details><summary>区域与读档检查</summary><pre id="result"></pre></details><script type="module">
+import {Battle} from './combat-system.js?v=region-trigger-34';
+import {Progression} from './progression.js';
+import {Renderer} from './renderer.js?v=region-trigger-34';
+import {encounterActors} from './enemy-encounters.js';
+try{
+ const atlas=await fetch('enemy-atlas.json').then(r=>r.json()),run=new Progression(81);run.scene='commercial';run.mode='playing';const b=new Battle(run,atlas);b.invulnerable=999;
+ const renderer=new Renderer(document.getElementById('canvas'),atlas);await Promise.all([renderer.loadHero(),renderer.loadScene(run.scene),renderer.loadActors(encounterActors(1))]);
+ for(let i=0;i<900;i++)b.step(1/60);const firstIds=b.enemies.map(e=>e.id),before=b.enemies.length;b.enemies[0].hp=129;
+ b.x=3000;b.camera=2540;b.step(1/60);const after=b.enemies.length,activation=b.regionEncounters.activated.slice(),firstAlive=b.enemies.filter(e=>firstIds.includes(e.id)&&e.hp>0).length;
+ for(let i=0;i<480;i++)b.step(1/60);renderer.clock=run.time;renderer.draw(b);
+ const snapshot=JSON.parse(JSON.stringify(b.save())),copy=Battle.restore(snapshot,atlas);copy.run.mode='playing';for(const x of [360,3000,360,3000]){copy.x=x;copy.camera=Math.max(0,x-460);copy.step(1/60);}
+ const result={passed:before===4&&after===8&&firstAlive===4&&activation[0]&&activation[1]&&!activation[2]&&copy.enemies.length===after&&b.enemies.find(e=>e.id===firstIds[0]).hp===129,before,after,firstRegionStillAlive:firstAlive,firstEnemyHp:b.enemies[0].hp,activated:activation,cleared:b.regionEncounters.cleared,afterRestoreAndRoundTrips:copy.enemies.length,regions:b.enemies.map(e=>({id:e.id,type:e.type,region:e.encounterWave,hp:e.hp,entry:e.entry?.phase??null}))};
+ document.getElementById('result').textContent=JSON.stringify(result,null,2);document.getElementById('status').textContent=`第一片区域仍有 ${firstAlive} 只存活，进入第二片区域即新增 ${after-before} 只，共 ${after} 只；读档与往返未重复刷怪。`;
+}catch(error){document.getElementById('status').textContent=error.stack;}
+</script></html>

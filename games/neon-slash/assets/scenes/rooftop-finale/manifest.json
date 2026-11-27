@@ -1,0 +1,94 @@
+{
+  "canvas": [
+    12288,
+    724
+  ],
+  "source": "output/imagegen/chapter-04-final-oni-v1/04-rooftop-finale",
+  "origin": [
+    0,
+    0
+  ],
+  "groundBaseline": 480,
+  "rawPreserved": true,
+  "floorGapPixels": 0,
+  "foregroundBefore650": 0,
+  "seams": [
+    1954,
+    3896,
+    5838,
+    7780,
+    9722
+  ],
+  "bossArea": {
+    "x": 9710,
+    "width": 2578,
+    "cameraScreens": 2.003,
+    "clearFloor": true,
+    "foreground": false
+  },
+  "extras": {
+    "phases": {
+      "phase-2": "midground-phase-2.png",
+      "phase-3": "midground-phase-3.png",
+      "victory": "midground-victory.png"
+    },
+    "victoryBackground": "background-victory.png"
+  },
+  "files": {
+    "background": {
+      "source": "output/imagegen/chapter-04-final-oni-v1/04-rooftop-finale/03-background-filled.png",
+      "sha256": "5b62010af831e555bf023a77773412109817885b925254a5ffb8dba0d1ddd94b",
+      "file": "background.png"
+    },
+    "foreground": {
+      "source": "output/imagegen/chapter-04-final-oni-v1/04-rooftop-finale/01-foreground.png",
+      "sha256": "cffc929da78c674115cad913f98fa0ff46a35f12efa9bffcf24283019de144f5",
+      "file": "foreground.png"
+    },
+    "midground": {
+      "source": "output/game-ready-chapters-03-04-v1/rooftop-finale/midground.png",
+      "sha256": "a8e3def606899688eb7b8586004995904cbc04743e3af4ee920996f67bfd4b8a",
+      "file": "midground.png"
+    },
+    "phase-2": {
+      "source": "output/game-ready-chapters-03-04-v1/rooftop-finale/midground-phase-2.png",
+      "sha256": "7ec410b64c23625179d51c8ce1e58046520c1142c55658635cb5a66fce0193f8",
+      "file": "midground-phase-2.png"
+    },
+    "phase-3": {
+      "source": "output/game-ready-chapters-03-04-v1/rooftop-finale/midground-phase-3.png",
+      "sha256": "6a5086073c1201f7deb3f9902f70ddfb4f4439adfd98c7bdb0f15063ab700da6",
+      "file": "midground-phase-3.png"
+    },
+    "victory": {
+      "source": "output/game-ready-chapters-03-04-v1/rooftop-finale/midground-victory.png",
+      "sha256": "029f9dc893919391d79f4ffb6f4c2a02421a52a320b270ac2ca4a0c9e82f3784",
+      "file": "midground-victory.png"
+    },
+    "background-victory": {
+      "source": "output/imagegen/chapter-04-final-oni-v1/04-rooftop-finale/03-background-victory.png",
+      "sha256": "f10d23c9210e6046ad7df8337526e5ea3bde2f9c471cab9dfe489f200b79d010",
+      "file": "background-victory.png"
+    }
+  },
+  "review": "代码与像素检查不代替美术审阅",
+  "mainArtAbove480Unchanged": true,
+  "visualReview": {
+    "date": "2026-10-22",
+    "seamsViewed": 5,
+    "originalsKept": true,
+    "checks": [
+      "逐处查看五个原图/运行素材接缝对照",
+      "主体设备与建筑保持原始位置和像素",
+      "统一连续铺装消除原斜向地砖断线"
+    ],
+    "status": "运行版复核完成，用户美术审阅另行确认"
+  },
+  "phaseFloorLuminance": {
+    "midground.png": 103.31,
+    "midground-phase-2.png": 102.97,
+    "midground-phase-3.png": 103.19,
+    "midground-victory.png": 103.42
+  },
+  "phaseCracksPersist": true
+}

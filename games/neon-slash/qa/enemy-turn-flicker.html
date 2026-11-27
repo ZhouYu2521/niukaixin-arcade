@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><base href="../"><title>小怪朝向稳定性检查</title><style>body{margin:16px;background:#091321;color:#cfecf5;font:15px system-ui}canvas{display:block;width:min(100%,1280px)}pre{white-space:pre-wrap}button{padding:8px 20px;margin:8px 0}</style><p id="status">加载现有角色与场景…</p><canvas id="canvas"></canvas><button id="replay">重播</button><details><summary>转向检查结果</summary><pre id="result"></pre></details><script type="module">
+import {Battle} from './combat-system.js?v=turn-flicker-35';
+import {Progression} from './progression.js';
+import {Renderer} from './renderer.js?v=region-trigger-34-boss-hd-1';
+import {tacticalState} from './enemy-tactics.js';
+try{
+const atlas=await fetch('enemy-atlas.json').then(r=>r.json()),r=new Progression(57);r.scene='stronghold';r.mode='playing';let b=new Battle(r,atlas);b.waveStarted=true;b.x=600;b.camera=140;b.y=585;b.invulnerable=999;
+const renderer=new Renderer(document.getElementById('canvas'),atlas);await Promise.all([renderer.loadHero(),renderer.loadScene(r.scene),renderer.loadActors(['pipe'])]);
+const results=[];for(const fps of [30,60,120])for(const side of [-1,1]){
+ const run=new Progression(57);run.mode='playing';const c=new Battle(run,atlas);c.waveStarted=true;c.x=600;c.y=585;const e=c.spawn('pipe',600+side*150,585,{wait:99,facing:-side});Object.assign(tacticalState(e),{reposition:.65,repositionX:e.x+side*10,repositionY:e.y+40});c.stepEnemies(1/fps);results.push({fps,side,facing:e.facing,expected:-side,moved:e.y>585,passed:e.facing===-side&&e.y>585});
+}
+let elapsed=0,flips=0,lastFacing=-1,e;
+function reset(){b.enemies=[];b.nextEnemy=0;b.mobDirector=null;b.x=600;b.y=585;elapsed=0;flips=0;lastFacing=-1;e=b.spawn('pipe',750,585,{wait:99,facing:-1});Object.assign(tacticalState(e),{reposition:.65,repositionX:760,repositionY:625});}
+reset();document.getElementById('replay').onclick=reset;
+function frame(){if(elapsed<1.8){b.stepEnemies(1/60);elapsed+=1/60;if(e.facing!==lastFacing){flips++;lastFacing=e.facing;}}renderer.clock=elapsed;renderer.draw(b);document.getElementById('status').textContent=`纵向让位中保留朝向：${results.every(a=>a.passed)?'通过':'失败'}；连续运行翻面 ${flips} 次。`;document.getElementById('result').textContent=JSON.stringify({passed:results.every(a=>a.passed)&&flips===0,elapsed,flips,cases:results},null,2);requestAnimationFrame(frame);}frame();
+}catch(e){document.getElementById('status').textContent=e.stack;}
+</script></html>

@@ -1,0 +1,33 @@
+{
+  "canvas": [
+    12288,
+    724
+  ],
+  "revision": "v3-seam-fix",
+  "files": {
+    "foreground": {
+      "source": "output/imagegen/chapter-02-warm-industry-v3-seam-fix/04-saw-workshop/01-foreground.png",
+      "sha256": "e61a17a5c8bb3a8c5690a2037f4fcce0342f17fed1587b517d4f5b47620f16d6",
+      "canvas": [
+        12288,
+        724
+      ]
+    },
+    "midground": {
+      "source": "output/imagegen/chapter-02-warm-industry-v3-seam-fix/04-saw-workshop/02-midground.png",
+      "sha256": "87c0d0eb55ffccd4fd7bd5e0e1ab84849f0b9f5c20cdcf8197fbf5767e133c51",
+      "canvas": [
+        12288,
+        724
+      ]
+    },
+    "background": {
+      "source": "output/imagegen/chapter-02-warm-industry-v3-seam-fix/04-saw-workshop/03-background-filled.png",
+      "sha256": "040442b7011715815d5ddd56e09fc2a477d881aa9aa3278298263bbe66650167",
+      "canvas": [
+        12288,
+        724
+      ]
+    }
+  }
+}

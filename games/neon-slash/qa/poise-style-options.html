@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>破韧显示 · 四套方案</title>
+<style>body{margin:0;background:#07101d;color:#dbf5ff;font:14px system-ui}main{max-width:1080px;margin:auto;padding:16px}nav{display:flex;gap:16px;align-items:center;margin:0 0 12px}button{background:#142d44;border:1px solid #4eabb6;color:#dbf5ff;padding:7px 18px;border-radius:5px}input{flex:1;accent-color:#7bf2ff}canvas{width:100%;display:block}p{color:#8da9bc}</style>
+<main><nav><button id="pause">暂停</button><label>恢复进度</label><input id="time" type="range" min="0" max="9.99" step=".01" value="0"><span id="clock">0.0s</span></nav><canvas width="1080" height="960"></canvas><p>独立方案预览；不读取存档，不改变游戏。四套同时展示同一个 10 秒状态周期。</p></main>
+<script type="module">
+import {drawComparison} from './poise-style-options.js';
+const atlas=await(await fetch('../enemy-atlas.json')).json(),pages={};
+for(const page of atlas.pipe.clips.walk.pages){const im=new Image();im.src='../'+page;await im.decode();pages[page]=im;}
+const c=document.querySelector('canvas').getContext('2d'),slider=document.querySelector('#time'),clock=document.querySelector('#clock'),pause=document.querySelector('#pause');let time=0,running=true,last=performance.now();
+pause.onclick=()=>{running=!running;pause.textContent=running?'暂停':'播放'};slider.oninput=()=>{time=+slider.value;running=false;pause.textContent='播放'};
+function frame(now){if(running)time=(time+Math.min(.05,(now-last)/1000))%10;last=now;slider.value=time;clock.textContent=time.toFixed(1)+'s';drawComparison(c,{atlas,pages},time);requestAnimationFrame(frame)}requestAnimationFrame(frame);
+</script></html>

@@ -1,0 +1,29 @@
+{
+  "scene": "日式未来商业街",
+  "source": "output/imagegen/japanese-commercial-ultra-v1",
+  "canvas": {
+    "width": 12288,
+    "height": 724
+  },
+  "alignment": "原始画布、原点、比例与透明留白完整保留",
+  "files": {
+    "foreground": {
+      "file": "foreground.png",
+      "width": 12288,
+      "height": 724,
+      "sha256": "640513522ecd75f5512a6b8000358357e080e4dd53f3daced84648d2935463a3"
+    },
+    "midground": {
+      "file": "midground.png",
+      "width": 12288,
+      "height": 724,
+      "sha256": "c77a2b169cc8513a38cca3411d4790e43cf13eb036db5c8b39f85ab36c2a9955"
+    },
+    "background": {
+      "file": "background.png",
+      "width": 12288,
+      "height": 724,
+      "sha256": "aed80a8ab5782f8ae8d51e9fe716659b259c949000b0acef6fd61a93846bc940"
+    }
+  }
+}

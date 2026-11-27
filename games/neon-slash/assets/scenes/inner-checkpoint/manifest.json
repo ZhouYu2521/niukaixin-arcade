@@ -1,0 +1,54 @@
+{
+  "canvas": [
+    12288,
+    724
+  ],
+  "source": "output/imagegen/chapter-03-inner-city-v1/03-inner-checkpoint",
+  "origin": [
+    0,
+    0
+  ],
+  "groundBaseline": 480,
+  "rawPreserved": true,
+  "floorGapPixels": 0,
+  "foregroundBefore650": 0,
+  "seams": [
+    2056,
+    4100,
+    6144,
+    8188,
+    10232
+  ],
+  "bossArea": null,
+  "extras": {},
+  "files": {
+    "background": {
+      "source": "output/imagegen/chapter-03-inner-city-v1/03-inner-checkpoint/03-background-filled.png",
+      "sha256": "d24774b8eb15ac402e8cb5beabb66ee218039bd4ef03a3e99378ac6faf6d73ea",
+      "file": "background.png"
+    },
+    "foreground": {
+      "source": "output/imagegen/chapter-03-inner-city-v1/03-inner-checkpoint/01-foreground.png",
+      "sha256": "cd7cf584ed2eb5a65aeb482d047283503ffbc2ea2285a407c3557e494cecb6ec",
+      "file": "foreground.png"
+    },
+    "midground": {
+      "source": "output/game-ready-chapters-03-04-v1/inner-checkpoint/midground.png",
+      "sha256": "38a9bf620db9135547c4f9ffab9d6ea754b594a2e58a00b9829b361a8c15ffdb",
+      "file": "midground.png"
+    }
+  },
+  "review": "代码与像素检查不代替美术审阅",
+  "mainArtAbove480Unchanged": true,
+  "visualReview": {
+    "date": "2026-10-22",
+    "seamsViewed": 5,
+    "originalsKept": true,
+    "checks": [
+      "逐处查看五个原图/运行素材接缝对照",
+      "主体设备与建筑保持原始位置和像素",
+      "统一连续铺装消除原斜向地砖断线"
+    ],
+    "status": "运行版复核完成，用户美术审阅另行确认"
+  }
+}

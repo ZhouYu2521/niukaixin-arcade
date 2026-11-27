@@ -1,0 +1,6 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><base href="../"><title>封锁线移除检查</title><style>body{margin:0;background:#0a1420;color:#dceff5;font:16px system-ui}p{margin:16px}canvas{width:min(100%,1280px);display:block}</style><p id="result">正在加载场景…</p><canvas id="canvas"></canvas><script type="module">
+import {Battle} from './combat-system.js?v=corner-hit-1-no-zone-line-27';
+import {Progression} from './progression.js';
+import {Renderer} from './renderer.js?v=no-zone-line-27';
+try{const atlas=await fetch('enemy-atlas.json').then(r=>r.json()),run=new Progression(1931);run.scene='crossroads';run.mode='playing';const b=new Battle(run,atlas),renderer=new Renderer(document.getElementById('canvas'),atlas);b.x=11860;b.y=585;b.camera=11008;b.waveStarted=true;b.clear=false;await Promise.all([renderer.loadHero(),renderer.loadScene(run.scene)]);renderer.draw(b);document.getElementById('result').textContent='地图末端实景：粉红封锁虚线已移除，原场景保留。独立检查，不读写战役存档。';}catch(error){document.getElementById('result').textContent=error.stack;}
+</script></html>

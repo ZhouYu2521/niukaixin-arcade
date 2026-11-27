@@ -1,0 +1,29 @@
+{
+  "scene": "③ 十字路口 · 敌军封锁区",
+  "source": "output/imagegen/crossroads-blockade-ultra-v1",
+  "canvas": {
+    "width": 12288,
+    "height": 724
+  },
+  "alignment": "原始画布、原点、比例与透明留白完整保留",
+  "files": {
+    "foreground": {
+      "file": "foreground.png",
+      "width": 12288,
+      "height": 724,
+      "sha256": "22ab90fa820cd36f7108ca44ca7185c17795e52b3236c99317d7f601eeb37c9e"
+    },
+    "midground": {
+      "file": "midground.png",
+      "width": 12288,
+      "height": 724,
+      "sha256": "b8af96a63853ae22fdb60391b57e1629fc0b57a7c422de67dce7e495e7d68949"
+    },
+    "background": {
+      "file": "background.png",
+      "width": 12288,
+      "height": 724,
+      "sha256": "0a0d0ddb851ccc0c6cd670da27ca0ce21dc1c84e1407f67ba6b1b328a9fcc99c"
+    }
+  }
+}

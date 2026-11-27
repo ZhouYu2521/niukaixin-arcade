@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><base href="../"><title>格挡与技能优先输入检查</title><style>body{margin:16px;background:#0a1420;color:#dceff5;font:16px system-ui}p{margin:8px 0}canvas{display:block;width:min(100%,1280px)}button{padding:8px 16px;margin:8px 8px 8px 0}pre{white-space:pre-wrap}</style><p>普攻缓存 → 格挡／技能优先 · 独立检查，不读写战役存档</p><p id="status">加载中…</p><button id="parry" disabled>四刀缓存 → 格挡</button><button id="heavy" disabled>四刀缓存 → 重击</button><button id="skill" disabled>四刀缓存 → 光炮</button><canvas id="canvas"></canvas><details><summary>检查结果</summary><pre id="result"></pre></details><script type="module">
+import {Battle} from './combat-system.js?v=skill-priority-31';
+import {Progression} from './progression.js';
+import {Renderer} from './renderer.js?v=attack-pacing-30';
+import {BASIC_ATTACK} from './basic-attack.js?v=basic-finish-29';
+import {ACTIVE} from './data.js';
+try{
+ const atlas=await fetch('enemy-atlas.json').then(r=>r.json()),renderer=new Renderer(document.getElementById('canvas'),atlas);await Promise.all([renderer.loadHero(),renderer.loadScene('crossroads')]);
+ function run(id,draw=false){const r=new Progression(81);r.mode='playing';r.scene='crossroads';r.actives[id]=1;const b=new Battle(r,atlas);b.x=1600;b.camera=1140;b.waveStarted=true;b.invulnerable=999;let cuts=0;const original=b.strike.bind(b);b.strike=(...args)=>{if(b.action?.id==='basic')cuts++;return original(...args);};
+  for(let i=0;i<4;i++)b.trigger('basic');const a=b.action;b.stepAction(.15,{});const accepted=b.trigger(id),queued=a.queuedCount,pending=a.pendingAction?.id;b.stepAction(BASIC_ATTACK.segments[0].duration-.15,{});const started=b.action?.id;
+  if(draw){b.stepAction(.08,{});renderer.draw(b);document.getElementById('status').textContent=`已缓存四刀后改用${id==='shieldParry'?'格挡':id==='heavyStrike'?'重击':'光炮'}：只完成当前一刀，剩余普攻缓存 ${queued}，立即衔接${id==='shieldParry'?'架刀':'技能'}。`;}
+  if(id==='chargedSlash')b.releaseCharge();for(let i=0;i<1500&&b.action;i++)b.stepAction(1/120,{});
+  return {id,accepted,oldQueued:queued,pending,started,basicHits:cuts,ended:!b.action,passed:accepted&&queued===0&&started===id&&cuts===1&&!b.action};
+ }
+ const results=['shieldParry','heavyStrike','dash',...ACTIVE.map(s=>s.id)].map(id=>run(id));document.getElementById('result').textContent=JSON.stringify({passed:results.every(r=>r.passed),results},null,2);run('shieldParry',true);
+ for(const [button,id]of [['parry','shieldParry'],['heavy','heavyStrike'],['skill','lightCannon']]){const el=document.getElementById(button);el.disabled=false;el.onclick=()=>run(id,true);}
+}catch(error){document.getElementById('status').textContent=error.stack;}
+</script></html>

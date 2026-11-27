@@ -1,0 +1,16 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><base href="../"><title>远处怪物屏外重入检查</title><style>body{margin:16px;background:#0a1420;color:#dceff5;font:16px system-ui}p{margin:8px 0}canvas{display:block;width:min(100%,1280px)}button{padding:8px 16px;margin:8px 8px 8px 0}pre{white-space:pre-wrap}</style><p>远处同一只怪 → 屏外重定位 → 正常步行入屏</p><p id="status">加载中…</p><button id="start" disabled>重入瞬间</button><button id="end" disabled>重入后五秒</button><button id="play" disabled>播放走入屏幕</button><canvas id="canvas"></canvas><p>独立副本，不读写战役存档。</p><details><summary>重入轨迹</summary><pre id="result"></pre></details><script type="module">
+import {Battle} from './combat-system.js?v=offscreen-reentry-33';
+import {Progression} from './progression.js';
+import {Renderer} from './renderer.js?v=hurt-screen-32';
+import {enemyViewRadius} from './enemy-offscreen-reentry.js?v=offscreen-reentry-33';
+try{
+ const atlas=await fetch('enemy-atlas.json').then(r=>r.json()),renderer=new Renderer(document.getElementById('canvas'),atlas);await Promise.all([renderer.loadHero(),renderer.loadScene('crossroads'),renderer.loadActors(['pipe'])]);
+ function fresh(){const r=new Progression(81);r.mode='playing';r.scene='crossroads';const b=new Battle(r,atlas);b.x=5000;b.camera=4540;b.waveStarted=true;b.invulnerable=999;const e=b.spawn('pipe',1500,585,{wait:0});e.hp=129;e.toughness=0;e.toughnessRecovery=10;return {b,e};}
+ const trial=fresh(),trace=[];for(let f=0;f<900;f++){trial.b.step(1/60);if(f===0||f%60===59)trace.push({seconds:(f+1)/60,x:+trial.e.x.toFixed(2),y:+trial.e.y.toFixed(2),screenX:+(trial.e.x-trial.b.camera).toFixed(2),hp:trial.e.hp,returns:trial.e.offscreenReentries,attacks:trial.e.attackN});}
+ const first=trace[0],radius=enemyViewRadius(trial.b,trial.e);document.getElementById('result').textContent=JSON.stringify({passed:first.x+radius<4540&&first.hp===129&&trial.e.hp===129&&trial.e.offscreenReentries===1&&trial.e.attackN>0,oldX:1500,playerX:5000,trace},null,2);
+ let generation=0;
+ function snapshot(seconds){generation++;const {b,e}=fresh();for(let i=0;i<Math.max(1,seconds*60);i++)b.step(1/60);renderer.draw(b);document.getElementById('status').textContent=`同一只钢管怪：原位置 1500，现位置 ${e.x.toFixed(0)}；玩家 5000，重入 ${e.offscreenReentries} 次，生命仍为 ${e.hp}。${seconds?'已经正常走入画面。':'整只角色仍在左侧屏外。'}`;}
+ for(const id of ['start','end','play'])document.getElementById(id).disabled=false;
+ document.getElementById('start').onclick=()=>snapshot(0);document.getElementById('end').onclick=()=>snapshot(5);document.getElementById('play').onclick=()=>{generation++;const id=generation,{b,e}=fresh();let last,elapsed=0;function frame(now){if(generation!==id)return;const dt=last===undefined?0:Math.min(.05,(now-last)/1000);last=now;elapsed+=dt;b.step(dt);renderer.draw(b);document.getElementById('status').textContent=`重入后 ${elapsed.toFixed(1)} 秒，位置 ${e.x.toFixed(0)}，生命 ${e.hp}；${e.attackN?'已恢复攻击':'正常步行靠近中'}`;if(elapsed<10)requestAnimationFrame(frame);}requestAnimationFrame(frame);};snapshot(5);
+}catch(error){document.getElementById('status').textContent=error.stack;}
+</script></html>
