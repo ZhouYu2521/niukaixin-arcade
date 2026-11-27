@@ -122,7 +122,7 @@ document.querySelectorAll('[data-move]').forEach(button=>{button.onpointerdown=e
 document.querySelectorAll('.touch-attacks [data-action]').forEach(button=>{button.onpointerdown=e=>{e.preventDefault();button.setPointerCapture(e.pointerId);if(battle)performAction(button.dataset.action);if(button.dataset.action==='basic')keys.add('j');};button.onpointerup=button.onpointercancel=button.onlostpointercapture=()=>keys.delete('j');});
 $('touch-interact').onpointerdown=e=>{e.preventDefault();if(battle?.run.mode==='playing')interactScenery();};
 $('touch-jump').onpointerdown=e=>{e.preventDefault();e.currentTarget.setPointerCapture(e.pointerId);keys.add(' ');};$('touch-jump').onpointerup=$('touch-jump').onpointercancel=$('touch-jump').onlostpointercapture=()=>keys.delete(' ');
-$('new-game').onclick=startNew;$('continue-game').onclick=continueRun;$('watch-opening').onclick=()=>watchOpening(false);$('skip-opening').onclick=closeOpening;$('resume').onclick=pause;$('pause-button').onclick=pause;
+$('new-game').onclick=()=>watchOpening(true);$('continue-game').onclick=continueRun;$('watch-opening').onclick=()=>watchOpening(false);$('skip-opening').onclick=closeOpening;$('resume').onclick=pause;$('pause-button').onclick=pause;
 $('to-title').onclick=()=>{combatAudio.stopAll();save();battle.run.mode='title';$('continue-game').hidden=!readSave();updateHUD(true);};
 $('revive').onclick=()=>{if(battle.revive()){clearInput();save();updateHUD(true);$('canvas').focus({preventScroll:true});}};
 $('restart').onclick=$('play-again').onclick=startNew;
@@ -182,6 +182,13 @@ async function initialize(){try{
  const iconPaths=[...new Set(Object.values(icons))],reportHero=()=>loadingGame.setProgress(.04+.24*(heroDone+iconDone)/(heroTotal+iconPaths.length));
  await Promise.all([renderer.loadHero((a,b)=>{heroDone=a;heroTotal=b;reportHero();}),Promise.all(iconPaths.map(async p=>{await preloadImage(p);iconDone++;reportHero();}))]);
  await loadStage({initial:true});
+ const entryURL = new URL(location.href);
+ const fromArcade = entryURL.searchParams.get('intro') === '1';
+ if (fromArcade) {
+   entryURL.searchParams.delete('intro');
+   history.replaceState(history.state, '', entryURL);
+ }
+ if (ready && ((!saved && !saveReadFailed) || fromArcade)) watchOpening(!saved && !saveReadFailed);
  requestAnimationFrame(frame);
  }catch(e){console.error(e);loadingGame.fail(()=>location.reload());}}
 initialize();
