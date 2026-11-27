@@ -18,7 +18,7 @@ jobs:
         run: |
           set -eu
           gh label create game-likes --description '游戏厅点赞' --color 994466 --force
-          for game in 霓虹斩击 赌狗训练师 开了个开; do
+          for game in 霓虹斩击 赌狗训练师 开了个开 城市黑洞; do
             title="为《$game》点赞"
             existing=$(gh issue list --label game-likes --state all --limit 100 --json title | jq --arg t "$title" 'any(.[]; .title == $t)')
             if [ "$existing" = false ]; then
