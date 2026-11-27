@@ -56,3 +56,7 @@ h2 { margin: 0 0 20px; font-size: clamp(22px,3vw,34px); }
 @media (max-width: 650px) { .pack-fox { width: 76vw; right: 10%; top: 32%; } }
 .screening:has(video[src*="/kailegekai.mp4"]) { width: min(94vw, 45vh); }
 .screening video[src*="/kailegekai.mp4"] { aspect-ratio: 9/16; }
+.game-actions { display: flex; align-items: center; justify-content: space-between; gap: .75rem; max-width: 360px; }
+.like-link { display: inline-flex; align-items: center; gap: .42em; padding: .45em .8em; border: 1px solid #ffffff45; border-radius: 2em; font-size: .9rem; }
+.like-link:hover { border-color: #ff98b6; color: #ffb6cb; }
+.like-link output { font: inherit; font-variant-numeric: tabular-nums; }
