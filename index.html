@@ -5,16 +5,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#070b15">
   <title>牛开心游戏厅 · 游戏库</title>
-  <link rel="stylesheet" href="./style.css?v=trainer-library">
+  <link rel="stylesheet" href="./style.css?v=featured-slider">
+  <script defer src="./app.js?v=featured-slider"></script>
 </head>
 <body>
   <header><strong>牛开心游戏厅</strong><a href="#library">游戏库 ↓</a></header>
   <main>
-    <section class="feature" aria-labelledby="title">
-      <img class="fighter" src="./games/neon-slash/assets/share/ronin.png" alt="" fetchpriority="high">
+    <section class="showcase" aria-label="精选游戏">
+      <div class="slides">
+      <article class="feature" aria-labelledby="title">
+      <img draggable="false" class="fighter" src="./games/neon-slash/assets/share/ronin.png" alt="" fetchpriority="high">
       <div class="copy">
         <h1 id="title">霓虹斩击</h1>
         <a class="play" href="./games/neon-slash/?intro=1">开始游戏 <span aria-hidden="true">↗</span></a>
+      </div>
+      </article>
+      <article class="feature trainer-feature" aria-labelledby="trainer-title">
+        <div class="copy"><h2 id="trainer-title">赌狗训练师</h2>
+          <a class="play" href="./games/trainer/">开始游戏 <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      </div>
+      <div class="controls" hidden>
+        <button class="prev" aria-label="上一款游戏">‹</button>
+        <button class="dot" aria-label="展示霓虹斩击" aria-pressed="true"></button>
+        <button class="dot" aria-label="展示赌狗训练师" aria-pressed="false"></button>
+        <button class="next" aria-label="下一款游戏">›</button>
       </div>
     </section>
     <section class="library" id="library" aria-labelledby="library-title">

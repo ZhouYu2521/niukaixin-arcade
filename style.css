@@ -21,3 +21,16 @@ h2 { margin: 0 0 20px; font-size: clamp(22px,3vw,34px); }
 .posters { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,240px),360px)); gap: clamp(16px,3vw,48px); }
 .poster.trainer { background: linear-gradient(0deg,#10142c80,transparent 58%),url("./games/trainer/ui/camp.webp") 47% center / cover; }
 .poster.trainer img { width: 88%; top: auto; bottom: 10%; }
+.showcase { position: relative; }
+.slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+.slides::-webkit-scrollbar { display: none; }
+.slides .feature { flex: 0 0 100%; scroll-snap-align: start; user-select: none; }
+.slides.dragging { scroll-snap-type: none; cursor: grabbing; }
+.trainer-feature { background-image: linear-gradient(90deg,#191529bd,transparent 70%),linear-gradient(0deg,#1011249e,transparent 55%,#11152d77),url("./games/trainer/ui/camp.webp"); }
+.feature h2 { margin: 0 0 .28em; font-size: clamp(54px,8vw,120px); line-height: 1.1; letter-spacing: -.06em; }
+.controls:not([hidden]) { position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); display: flex; align-items: center; padding: 0 4px; border-radius: 30px; background: #080b1666; }
+.controls button { appearance: none; border: 0; background: none; color: white; width: 40px; height: 38px; font: 30px/1 sans-serif; cursor: pointer; }
+.controls .dot { width: 26px; }
+.dot::before { content: ""; display: inline-block; width: 8px; height: 8px; border: 1px solid white; border-radius: 50%; vertical-align: middle; }
+.dot[aria-pressed=true]::before { background: white; }
+.copy { padding-bottom: 18px; }
