@@ -1,0 +1,304 @@
+/* The reference frame is drawn at display size so its highlights stay one pixel wide. */
+:root{
+ --ui-rim:url('ui/reference-card-rim.png') 6 stretch;
+ --ui-well:url('ui/reference-card-well.png') 7 stretch;
+ --ui-paper:#f8f8fb;--ui-title:#197f99;--ui-ink:#515668;
+ --ui-key:#65788a;--ui-key-edge:#414756;--ui-key-light:#b0bfcd;--ui-key-base:#475669;
+ --ui-primary:#c63c66;--ui-primary-light:#fa96b1;--ui-primary-base:#90314e;
+}
+dialog.menu-panel,#fate-stand:has(.prep-layout),dialog.favorite-picker,#upgrade-tooltip,
+#panel.core-select,#panel.recruit-branch,
+#viewport~#panel:not(.store,.fate-panel,.stone-pick,.absorb-dialog){
+ border:6px solid transparent;border-image:var(--ui-rim);border-radius:0;outline:0;
+ background:var(--ui-paper);box-shadow:2px 3px #293848;color:var(--ui-ink)
+}
+dialog.menu-panel,#fate-stand:has(.prep-layout),#panel.core-select{padding:3px}
+dialog.menu-panel header,#fate-stand:has(.prep-layout)>header,#panel.core-select header,
+#viewport~#panel:not(.store,.fate-panel,.stone-pick,.absorb-dialog)>header,.favorite-picker h3{
+ background:var(--ui-title);color:white;text-shadow:1px 2px #34526a;
+ border:0;border-bottom:2px solid #345a70;box-shadow:inset 0 2px #77cedd;
+ padding:5px 10px
+}
+.menu-panel header h2,#fate-stand:has(.prep-layout)>header h2,#panel.core-select h1,
+#viewport~#panel:not(.store,.fate-panel,.stone-pick,.absorb-dialog) h1{
+ margin:0;font-size:clamp(17px,2vw,21px);line-height:1.35;letter-spacing:0;text-shadow:1px 2px #34526a
+}
+.menu-panel :is(#content,#details),.prep-layout .prep-favorites,.prep-layout .prep-dock,
+#panel .roster-entry,#panel .result-totals,#panel.core-select .core-offers{
+ border:5px solid transparent;border-image:var(--ui-well);background:#f8f8fb;box-shadow:none
+}
+dialog.menu-panel form,#fate-stand:has(.prep-layout) .fate-footer{
+ display:flex;justify-content:center;gap:16px;padding:9px 6% 5px
+}
+dialog.menu-panel form button,#fate-stand .fate-footer button{flex:1 1 0;max-width:210px}
+.menu-panel #back,#viewport~#panel #close{
+ background:var(--ui-primary);color:white;border:2px solid #563a4c;border-radius:4px;
+ box-shadow:inset 1px 2px var(--ui-primary-light),inset -1px -3px var(--ui-primary-base);
+ width:34px;height:31px;margin:0;padding:0;text-align:center;text-shadow:1px 2px #85374e
+}
+.menu-panel :is(button,select),#fate-stand .fate-footer button,#panel .battle-choice{border-radius:4px}
+.menu-panel .settings-list{padding:6px 8px;overflow-y:auto;scrollbar-gutter:auto}
+.settings-list .setting,.menu-panel #details>p,.achievement-list article{
+ background:white;border:1px solid #afb0bd;box-shadow:inset 1px 1px #dcdce5;
+ margin:0 0 4px;padding:6px 9px
+}
+.menu-panel #details>p+p{border-top:1px solid #afb0bd}
+.menu-panel .setting{min-height:39px;font-size:15px;line-height:1.3}
+.menu-panel .setting select,.menu-panel #fullscreen,.menu-panel #details select,.menu-panel #content>label select{
+ min-height:29px;border:2px solid #808c9c;background:#ecf0f5;color:#46576b;
+ box-shadow:inset 1px 1px white,inset 0 -2px #c4cbd5;text-shadow:0 1px white;font-size:14px
+}
+.menu-panel .settings-list summary{padding:5px 8px}
+.achievement-list article{position:relative;padding:7px 9px}
+.achievement-list small{color:#376578;font-variant-numeric:tabular-nums}
+.achievement-list article p{font-weight:500;font-size:14px}
+#fate-stand .prep-layout :is(.prep-favorites,.prep-dock){padding:7px 9px}
+#fate-stand .prep-layout h3,.favorite-picker h3{line-height:1.35}
+#fate-stand .prep-stones .stand-info{border-left:0;border-block:1px solid #b5baca;background:#edf1f5}
+#upgrade-tooltip .name{padding:2px 7px;color:white;background:var(--ui-title);text-shadow:1px 2px #34526a}
+#upgrade-text .upgrade-hints{border:5px solid transparent;border-image:var(--ui-rim);background:var(--ui-paper);box-shadow:2px 3px #2a3f4e}
+#viewport~#panel:not(.store,.stone-pick,.fate-panel,.absorb-dialog,.recruit-branch,.core-select) #panel-body{
+ padding:10px clamp(9px,3vw,18px);line-height:1.45
+}
+#panel .battle-choice{background:var(--ui-key);border-color:var(--ui-key-edge);box-shadow:inset 1px 2px var(--ui-key-light),inset -1px -3px var(--ui-key-base)}
+#panel .battle-choice.primary-choice{background:var(--ui-primary);box-shadow:inset 1px 2px var(--ui-primary-light),inset -1px -3px var(--ui-primary-base)}
+#panel .result-totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(86px,1fr));padding:4px;margin-bottom:8px}
+#panel:has(.results-actions) .result-totals .line{display:grid;gap:3px;justify-content:center;text-align:center;border:0;background:none;padding:3px;margin:0;font-size:14px}
+#panel:has(.results-actions) .result-totals .line+.line{border-left:1px solid #c2c9d1}
+.result-totals b{font-size:22px}
+#panel .results-actions{row-gap:9px;column-gap:16px;padding-inline:5%;margin-bottom:4px}
+#panel.recruit-branch{width:min(440px,95vw);padding:3px}
+#panel.recruit-branch header{margin:0;justify-content:flex-start}
+#panel.recruit-branch h1{padding:0;box-shadow:none;background:none;border:0}
+#panel.recruit-branch .recruit-branch-heading{margin:5px 0;color:#536176;text-shadow:0 1px white}
+#panel.recruit-branch .recruit-branch-cards{gap:clamp(10px,3vw,20px);padding:5px 9px 12px}
+#panel.recruit-branch .recruit-branch-surface{padding:9px 8px 13px;filter:none}
+#panel.recruit-branch .recruit-branch-frame{clip-path:none;border:5px solid transparent;border-image:var(--ui-rim);background:var(--ui-paper)}
+.recruit-branch-frame::before{display:none}
+#panel .recruit-branch-frame::after{inset:0;border:0;background:none;clip-path:none}
+#panel .recruit-branch-art{border:5px solid transparent;border-image:var(--ui-well);background:#dde9ec}
+#panel .recruit-branch-pick strong{padding:3px 1px;background:#287b90;color:white;text-shadow:1px 2px #365568;font-size:clamp(15px,2vw,20px)}
+#panel .recruit-branch-pointed .recruit-branch-pick strong{background:var(--ui-primary)}
+#panel .recruit-branch-icons{padding-top:7px}
+@media(pointer:coarse){.menu-panel #back,#viewport~#panel #close{width:40px;height:38px}}
+@media(max-width:650px) and (orientation:portrait){
+ #panel.store .shop-shelf .stock-face{border:4px solid transparent;border-image:var(--ui-rim);background:#f5f5fa;box-shadow:none}
+ #panel.store .shop-shelf [aria-pressed=true] .stock-name{background:var(--ui-primary)}
+ #panel.store .shop-info{border:4px solid transparent;border-image:var(--ui-well);background:#fafafe}
+}
+/* Side keys keep their hit rectangles while the keycap, glyph and label move together. */
+#keys .side-key-face{
+ --button-scale:inherit;position:absolute;inset:2px;pointer-events:none;
+ transform:scale(var(--button-scale));display:flex;flex-direction:column;align-items:center;justify-content:center;
+ border:2px solid #37495b;border-radius:4px;background:#e3e9ef;
+ box-shadow:inset 1px 2px #fff,inset -2px -4px #a6b3c3,2px 3px #233b4b;
+ color:#3d5063;text-shadow:1px 1px #fff;font:750 17px/1.2 system-ui
+}
+#keys button .side-key-face img{width:33px;height:33px;transform:none;clip-path:none;image-rendering:pixelated}
+#keys .side-key-face small{position:absolute;right:3px;top:3px;min-width:16px;padding:1px 2px;background:#255b70;color:#fff;font:700 13px/1.1 system-ui;text-shadow:1px 1px #273847}
+#keys button:disabled .side-key-face{opacity:.65}
+.field-guide{background:#f2f5f8;border:4px solid transparent;border-image:var(--ui-rim);box-shadow:1px 2px #384757;color:#475465;text-shadow:0 1px white}
+.field-guide button{flex:none;border:2px solid #613b50;border-radius:3px;background:var(--ui-primary);box-shadow:inset 1px 1px var(--ui-primary-light),inset 0 -2px var(--ui-primary-base);text-shadow:1px 1px #763947;padding:4px 7px}
+@media(max-width:650px) and (orientation:portrait){
+ #keys :is(#battle,#shop){background:transparent;border:0;box-shadow:none}
+ #keys :is(#battle,#shop)::before{content:none}
+ #keys :is(#battle,#shop) .side-key-face{inset:0;flex-direction:row;gap:3px;font-size:14px}
+ #keys :is(#battle,#shop) .side-key-face img{width:23px;height:23px}
+ #keys .side-key-face small{top:0;right:0;font-size:10px;min-width:10px}
+}
+/* A single tray holds the three difficulties, their records and the saved run. */
+#levels:not([hidden]){
+ position:absolute;top:50%;left:50%;translate:-50% -50%;width:min(620px,72%);
+ display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;padding:4px;
+ border:6px solid transparent;border-image:var(--ui-rim);background:var(--ui-paper);
+ color:var(--ui-ink);box-shadow:2px 3px #243a48
+}
+#levels #heading{
+ position:static;grid-column:1/-1;grid-row:1;align-self:stretch;width:auto;height:auto;
+ text-align:left;background:var(--ui-title);padding:6px 62px 6px 10px;color:white;
+ font:750 clamp(17px,2vw,23px)/1.35 system-ui;text-shadow:1px 2px #35536b;
+ box-shadow:inset 0 2px #79d3df,inset 0 -2px #365b70
+}
+#selector #levels #records{position:relative;grid-column:2;grid-row:1;inset:auto;align-self:center;justify-self:end;width:32px;height:29px;margin-right:5px}
+#levels #choices{position:static;grid-column:1/-1;grid-row:2;gap:clamp(8px,2vw,18px);padding:9px 4% 11px;border:5px solid transparent;border-image:var(--ui-well);background:#eff1f5}
+#levels #choices button{height:clamp(108px,19dvh,159px)}
+#levels #choices .rank-face{inset:0 0 28px;background:#fff;border:4px solid transparent;border-image:var(--ui-well);box-shadow:none}
+#levels .rank-face img{width:clamp(40px,6vw,70px);height:auto}
+#levels #choices strong{
+ inset:auto 0 0;height:29px;padding:0;letter-spacing:0;color:white;
+ background:var(--ui-key);border:2px solid var(--ui-key-edge);border-radius:3px;
+ font:750 clamp(14px,1.8vw,18px)/1.1 system-ui;text-shadow:1px 2px #445468;
+ box-shadow:inset 1px 1px var(--ui-key-light),inset 0 -2px var(--ui-key-base)
+}
+#levels #choices .chosen strong{background:var(--ui-primary);box-shadow:inset 1px 1px var(--ui-primary-light),inset 0 -2px var(--ui-primary-base)}
+#levels #choices .chosen .rank-face{outline:2px solid #c5476c;outline-offset:-3px}
+#levels #choices button:disabled .rank-face{background:#e5e8ed}
+#levels #choices small{position:absolute;top:auto;bottom:31px;left:0;width:100%;color:#556271;font:600 clamp(10px,1.2vw,13px)/1.2 system-ui;text-shadow:0 1px white}
+#levels .run-options{position:static;grid-column:1/-1;grid-row:3;display:flex;justify-content:center;gap:12px}
+#levels .run-options button>span{font:700 14px/1.3 system-ui;border-radius:3px;padding:5px 9px}
+#selector #levels #save{position:relative;inset:auto;grid-column:1/-1;width:88%;height:38px;justify-self:center;margin:4px 0}
+#levels #save span{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--ui-key);color:white;border:2px solid var(--ui-key-edge);border-radius:4px;box-shadow:inset 1px 1px var(--ui-key-light),inset 0 -3px var(--ui-key-base);text-shadow:1px 2px #405168;font-size:15px}
+#levels #save :is(b,em){position:static}
+#levels #save:disabled span{background:#e4e7ee;color:#737d8c;border-color:#b6bdc8;text-shadow:0 1px white;box-shadow:inset 1px 1px white}
+@media(max-width:650px){#levels:not([hidden]){width:94%}}
+@media(max-height:480px) and (orientation:landscape){
+ #levels:not([hidden]){gap:2px}
+ #levels #choices{padding-block:5px}
+ #levels #choices button{height:87px}
+ #selector #levels #save{height:30px;margin:2px 0}
+}
+#panel:is(.fate-panel,.stone-pick){
+ border:6px solid transparent;border-image:var(--ui-rim);outline:0;box-shadow:2px 3px #2e414f;background:var(--ui-paper);padding:3px
+}
+#panel:is(.fate-panel,.stone-pick)>header{
+ display:flex;align-items:center;justify-content:space-between;width:auto;aspect-ratio:auto;margin:0;
+ padding:5px 10px;border:0;border-bottom:2px solid #345b70;background:var(--ui-title);box-shadow:inset 0 2px #77cedd
+}
+#panel:is(.fate-panel,.stone-pick)>header h1{font-size:clamp(17px,2vw,21px);text-shadow:1px 2px #345268}
+#panel.fate-panel #panel-body,#panel.stone-pick #panel-body{
+ margin-top:4px;border:5px solid transparent;border-image:var(--ui-well);background:#eff1f5;padding:10px
+}
+#panel.fate-panel .fate-intro{color:#535d70;text-shadow:0 1px white}
+#panel.stone-pick #panel-body{gap:3%;padding:clamp(8px,1.6vw,20px) 4%}
+#selector:not(.difficulty){background-image:url('ui/select/sea.webp')}
+#maps:not([hidden]){
+ position:absolute;left:50%;top:50%;translate:-50% -50%;width:min(720px,76%);
+ display:grid;grid-template-columns:1fr auto;gap:5px;padding:4px;
+ border:6px solid transparent;border-image:var(--ui-rim);background:var(--ui-paper);box-shadow:2px 3px #243a48
+}
+#maps h1.sr{
+ position:static;clip-path:none;overflow:visible;width:auto;height:auto;grid-column:1/-1;
+ text-align:left;background:var(--ui-title);padding:5px 10px;color:white;font:750 clamp(17px,2vw,23px)/1.35 system-ui;
+ text-shadow:1px 2px #35536b;box-shadow:inset 0 2px #79d3df,inset 0 -2px #365b70
+}
+#maps #cards{position:static;grid-column:1/-1;inset:auto;gap:clamp(6px,1.8vw,18px);padding:10px 4%;border:5px solid transparent;border-image:var(--ui-well);background:#edf0f5}
+#maps .map-card{height:clamp(105px,23vh,180px)}
+#maps .map-card>span{background:var(--ui-paper);border:4px solid transparent;border-image:var(--ui-rim)}
+#maps .map-card .scenery{inset:0 0 auto;width:100%;height:calc(100% - 29px)}
+#maps .map-card strong{inset:auto 0 0;height:29px;background:var(--ui-key);color:#fff;font:750 clamp(12px,1.6vw,17px)/1 system-ui;letter-spacing:0;text-shadow:1px 2px #435264;box-shadow:inset 0 1px #aebecb,inset 0 -3px var(--ui-key-base)}
+#maps .map-card.chosen strong{background:var(--ui-primary);box-shadow:inset 0 1px var(--ui-primary-light),inset 0 -3px var(--ui-primary-base)}
+#maps .map-card.chosen span::after{inset:0 0 29px}
+#maps .map-card:disabled span::after{content:'';position:absolute;inset:0 0 29px;background:url('original/src/sprites/icons/stoneicon/000lock.png') center/26px auto no-repeat;image-rendering:pixelated}
+#maps #page{position:relative;grid-column:2;grid-row:3;inset:auto;width:38px;height:32px;margin-right:6px}
+#maps #pages{position:relative;grid-row:3;grid-column:1/-1;inset:auto;align-self:center;justify-self:center;width:42px;height:7px;border-radius:1px;padding:1px;background:#8993a3;pointer-events:none}
+#maps #pages i{background:#ba3d65;border-radius:0}
+@media(max-width:650px){#maps:not([hidden]){width:94%}}
+@media(max-height:480px) and (orientation:landscape){#maps .map-card{height:105px}}
+#selector #levels #records{width:76px}
+#levels #records span,#selector #maps #page span{
+ display:grid;place-items:center;background:var(--ui-key);color:white;border:2px solid var(--ui-key-edge);border-radius:3px;
+ box-shadow:inset 1px 1px var(--ui-key-light),inset 0 -2px var(--ui-key-base);text-shadow:1px 1px #39495b;font:750 13px/1.1 system-ui
+}
+#maps #page{width:76px}
+#selector #maps #page span{display:flex;align-items:center;justify-content:center;gap:5px}
+#maps #page span::after,#selector #return span::before{
+ content:"";width:7px;height:11px;background:#fff;clip-path:polygon(0 0,30% 0,30% 18%,58% 18%,58% 36%,85% 36%,85% 45%,100% 45%,100% 55%,85% 55%,85% 64%,58% 64%,58% 82%,30% 82%,30% 100%,0 100%)
+}
+#maps[data-page="1"] #page span::after{order:-1;rotate:180deg}
+#selector #return{width:70px;height:34px;left:3%;top:3%}
+#selector #return span{display:flex;align-items:center;justify-content:center;gap:5px;background:var(--ui-key);border:2px solid var(--ui-key-edge);border-radius:3px;color:white;font:700 14px/1 system-ui;text-shadow:1px 1px #39495b;box-shadow:inset 1px 1px var(--ui-key-light),inset 0 -3px var(--ui-key-base)}
+#selector #return span::before{rotate:180deg}
+#maps #pages{width:auto;height:auto;padding:0;background:transparent;color:#646d81;font:700 13px/1.2 system-ui;font-variant-numeric:tabular-nums}
+@media(pointer:coarse){#maps #page,#selector #return{min-height:44px}}
+/* The counter painting supplies the enclosure; the merchandise and tools are live controls. */
+#panel.store .shop-tools .tool{display:grid;place-items:center;align-self:center;justify-self:center;width:78%;height:82%;border:2px solid var(--ui-key-edge);border-radius:4px;background:#e0e7ed;box-shadow:inset 1px 2px #fff,inset -1px -3px #9aaabb,1px 2px #344858}
+#panel.store .tool>img{width:66%;height:66%;object-fit:contain;image-rendering:pixelated}
+#panel.store .tool.close{background:var(--ui-primary);box-shadow:inset 1px 2px var(--ui-primary-light),inset -1px -3px var(--ui-primary-base),1px 2px #344858}
+#panel.store .tool.close .report-cross{width:43%;height:auto;aspect-ratio:1}
+#panel.store .bag-badge{inset:auto 1px 2px auto;min-width:1.2em;width:auto;padding:1px 2px;font-size:clamp(10px,1.25cqw,15px)}
+#panel.store .shop-shelf .stock-face{border:4px solid transparent;border-image:var(--ui-rim);background:#eef1f6}
+#panel.store .shop-shelf .stock-name{top:54%;left:0;right:0;background:#46566d;font-weight:700;line-height:1.35}
+#panel.store .shop-shelf .slot-label{color:#44566a;text-shadow:0 1px white}
+#panel.store .shop-shelf .slot-label.short{color:#a33555}
+#panel.store .shop-shelf .slot-label.free{color:#326849}
+#panel.store .shop-shelf .stock[aria-pressed=true] .stock-name{background:var(--ui-primary)}
+#panel.store .shop-shelf .stock[data-slot-outline] .stock-face::before{inset:-3px;border-color:#bd4268}
+@media(max-width:650px) and (orientation:portrait){
+ #panel.store .shop-tools .tool{width:44px;height:44px}
+ #panel.store .shop-tools .close{display:none}
+}
+
+/* The inspection drawer and the floating stat sheet use the same ink and wells. */
+#pokemon-info::before,#pokemon-summary,.signature-preview,.info-trait-detail,.bag-hint,.owned-info-sheet::before{
+ border:5px solid transparent;border-image:var(--ui-rim);border-radius:0;outline:none;
+ background:var(--ui-paper);box-shadow:2px 3px #344454;color:var(--ui-ink);text-shadow:0 1px #dedee7
+}
+#pokemon-info h2,#pokemon-summary header,.signature-preview>small,.bag-hint b{
+ background:var(--ui-title);color:white;box-shadow:inset 0 2px #73cbd7,inset 0 -3px #345c70;text-shadow:1px 2px #305269
+}
+#pokemon-info h2{left:2.4%;right:2.4%;top:1.1%;height:6.6%;padding:0 10px;font-size:30px}
+#pokemon-info .info-level{color:#43566a;text-shadow:1px 2px #d6d9e2;font-size:32px}
+#pokemon-info .info-slots li,#pokemon-info .info-moves article,#pokemon-info .info-trait-strip,.signature-preview section{
+ border:5px solid transparent;border-image:var(--ui-well);background:#f9f9fc;box-shadow:none;color:var(--ui-ink);text-shadow:0 1px #dedee7
+}
+#pokemon-info .info-slots li{font-size:23px}
+#pokemon-info .info-slots li[data-available=false]{color:#758092;background:#e9ecf2}
+#pokemon-info .info-slots li[data-available=false]::before{content:'';position:absolute;left:6%;width:15%;height:56%;background:url('original/src/sprites/icons/imprinticons/00locked.png') center/contain no-repeat;image-rendering:pixelated}
+#pokemon-info .info-moves article{border-image:var(--ui-rim);box-shadow:2px 3px #344454}
+#pokemon-info .info-moves article::after{content:none}
+#pokemon-info .info-moves article header{background:var(--ui-title);padding:2px 6px;color:#fff;text-shadow:1px 1px #34526a}
+#pokemon-info .info-moves header :is(small,span){color:white;background:none}
+#pokemon-summary{padding:5px 8px 8px}
+#pokemon-summary header,.bag-hint b{padding:4px 8px}
+#pokemon-summary :is(dt,.summary-combat small,.stat-unit){color:#58677a}
+#pokemon-summary :is(dd,.summary-combat b){color:#365767}
+#pokemon-summary dd.stat-raised{color:#28734b}
+#pokemon-summary dd.stat-reduced{color:#a63455}
+.signature-preview>small{left:7px;right:7px;padding:2px 9px;font-size:20px}
+.bag-hint{padding:4px}
+.bag-hint span{padding:5px 8px}
+.owned-info-sheet::before{border-width:3px}
+.owned-info-name{background:var(--ui-title);padding:1px 3px;text-shadow:1px 1px #365668}
+.owned-info-body{color:#48566a;text-shadow:0 1px #dee0e5}
+.owned-info-body .info-number{color:#8f3f62}
+.owned-info-body .effect-term{color:color-mix(in srgb,var(--term-color) 45%,#263547)}
+/* Let locked slots, traits and enemy summaries determine the drawer's height. */
+#pokemon-info:not([hidden]){
+ display:grid;width:350px;height:auto;padding:10px;gap:6px;align-items:center;
+ grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:
+ "name name name" "evo evo evo" "level growth lock" "hp hp hp" "capacity capacity capacity" "slots slots slots" "traits traits traits"
+}
+#pokemon-info :is(h2,.info-level,.info-hp,.info-evolution,.info-capacity,.info-slots,.info-protection,.absorb-growth-info,.info-trait){
+ position:relative;inset:auto;margin:0
+}
+#pokemon-info h2{grid-area:name;height:47px;font-size:25px}
+#pokemon-info h2 img{width:42px;height:42px}
+#pokemon-info .info-evolution{grid-area:evo;height:auto}
+#pokemon-info .info-level{grid-area:level;font-size:25px}
+#pokemon-info .info-protection{grid-area:lock;width:34px;height:34px}
+#pokemon-info .absorb-growth-info{grid-area:growth;width:29px;height:27px}
+#pokemon-info .info-hp{grid-area:hp;width:auto;height:auto;font-size:19px}
+#pokemon-info .info-capacity{grid-area:capacity;text-align:left}
+#pokemon-info .info-slots{grid-area:slots;gap:3px;grid-auto-rows:auto;grid-template-rows:none}
+#pokemon-info .info-slots li{min-height:51px;padding:5px 7px 5px 57px;font-size:19px}
+#pokemon-info .info-slots li img,#pokemon-info .info-slots li[data-available=false]::before{width:30px;height:30px;left:10px}
+#pokemon-info .info-trait{grid-area:traits}
+#pokemon-info .info-trait-strip{height:58px;padding:3px}
+#pokemon-info .info-trait-strip button{flex-basis:40px;width:40px;height:40px}
+#pokemon-info .info-slots[hidden]{display:none}
+@media(max-width:650px) and (orientation:portrait){
+ #pokemon-info.locked.visible{transform:scale(calc(var(--inverse-fit) * .62));transform-origin:top left}
+}
+#panel #panel-body:has(.door-choice){display:grid;gap:8px;padding:12px 6%}
+#panel .door-choice{
+ display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;margin:0;padding:0;
+ border:4px solid transparent;border-image:var(--ui-rim);border-radius:0;background:var(--ui-paper);
+ box-shadow:1px 2px #405164;color:#4f596b;text-shadow:0 1px #d6dce4;text-align:left
+}
+#panel .door-choice strong{padding:6px 9px;background:var(--ui-title);color:#fff;text-shadow:1px 2px #35556a}
+#panel .door-choice span{padding-right:8px;font-size:14px}
+#panel .door-choice:enabled:is(:hover,:focus-visible){background:#fff3f7;outline-color:#b53b61}
+#panel .door-choice:is(:hover,:focus-visible) strong{background:var(--ui-primary)}
+.level-records{display:grid;grid-template-columns:minmax(85px,1fr) auto;margin:0;align-items:stretch}
+.level-records :is(dt,dd){margin:0;border-bottom:1px solid #bcc4cf;display:flex;align-items:center;padding:5px 8px}
+.level-records dt{gap:7px;color:#41576b;font-weight:750}
+.level-records dt img{width:28px;height:28px;image-rendering:pixelated}
+.level-records dd{justify-content:flex-end;font-size:14px;font-variant-numeric:tabular-nums}
+.level-records :nth-last-child(-n+2){border-bottom:0}
+.ranking-season{display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:700}
+#details .ranking-rows{margin:4px 0;padding:0 3px 0 3em}
+.ranking-rows li{padding:5px 7px;border-bottom:1px solid #b8c0cc;font-variant-numeric:tabular-nums}
+.ranking-rows li::marker{color:#226b80;font-weight:700}
+.ranking-rows li span{overflow-wrap:anywhere}
+.ranking-rows li b{float:right;margin-left:8px;color:#36596b}
+#details:has(.ranking-season)>p:empty,#details .ranking-rows:empty{display:none}

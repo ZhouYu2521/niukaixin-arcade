@@ -1,0 +1,655 @@
+{
+ "frames": [
+  {
+   "filename": "cabinet-aura 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 1",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 2",
+   "frame": {
+    "x": 256,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 3",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 4",
+   "frame": {
+    "x": 512,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 5",
+   "frame": {
+    "x": 640,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 6",
+   "frame": {
+    "x": 768,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 7",
+   "frame": {
+    "x": 0,
+    "y": 169,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 8",
+   "frame": {
+    "x": 128,
+    "y": 169,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 9",
+   "frame": {
+    "x": 256,
+    "y": 169,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 10",
+   "frame": {
+    "x": 384,
+    "y": 169,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 11",
+   "frame": {
+    "x": 512,
+    "y": 169,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 12",
+   "frame": {
+    "x": 640,
+    "y": 169,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 13",
+   "frame": {
+    "x": 768,
+    "y": 169,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 14",
+   "frame": {
+    "x": 0,
+    "y": 338,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 15",
+   "frame": {
+    "x": 128,
+    "y": 338,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 16",
+   "frame": {
+    "x": 256,
+    "y": 338,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 17",
+   "frame": {
+    "x": 384,
+    "y": 338,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 18",
+   "frame": {
+    "x": 512,
+    "y": 338,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 19",
+   "frame": {
+    "x": 640,
+    "y": 338,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 20",
+   "frame": {
+    "x": 768,
+    "y": 338,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 21",
+   "frame": {
+    "x": 0,
+    "y": 507,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 22",
+   "frame": {
+    "x": 128,
+    "y": 507,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 23",
+   "frame": {
+    "x": 256,
+    "y": 507,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 24",
+   "frame": {
+    "x": 384,
+    "y": 507,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 25",
+   "frame": {
+    "x": 512,
+    "y": 507,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 26",
+   "frame": {
+    "x": 640,
+    "y": 507,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  },
+  {
+   "filename": "cabinet-aura 27",
+   "frame": {
+    "x": 768,
+    "y": 507,
+    "w": 128,
+    "h": 169
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 169
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 169
+   },
+   "duration": 71
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "cabinet-aura.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 896,
+   "h": 676
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "cabinet-aura",
+    "from": 0,
+    "to": 27,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "forest-scene/cabinet-aura",
+   "name": "Cabinet aura",
+   "fps": 14,
+   "loop": true,
+   "frames": 28,
+   "frameSize": [
+    128,
+    169
+   ],
+   "pivot": [
+    0,
+    0
+   ],
+   "columns": 7
+  }
+ }
+}

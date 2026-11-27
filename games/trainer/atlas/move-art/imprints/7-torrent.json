@@ -1,0 +1,369 @@
+{
+ "frames": [
+  {
+   "filename": "7-torrent 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 56
+   },
+   "duration": 42
+  },
+  {
+   "filename": "7-torrent 1",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 56
+   },
+   "duration": 42
+  },
+  {
+   "filename": "7-torrent 2",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 56
+   },
+   "duration": 42
+  },
+  {
+   "filename": "7-torrent 3",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 56
+   },
+   "duration": 42
+  },
+  {
+   "filename": "7-torrent 4",
+   "frame": {
+    "x": 0,
+    "y": 56,
+    "w": 64,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 56
+   },
+   "duration": 42
+  },
+  {
+   "filename": "7-torrent 5",
+   "frame": {
+    "x": 64,
+    "y": 56,
+    "w": 64,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 56
+   },
+   "duration": 42
+  },
+  {
+   "filename": "7-torrent 6",
+   "frame": {
+    "x": 128,
+    "y": 56,
+    "w": 64,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 56
+   },
+   "duration": 42
+  },
+  {
+   "filename": "7-torrent 7",
+   "frame": {
+    "x": 192,
+    "y": 56,
+    "w": 64,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 56
+   },
+   "duration": 42
+  },
+  {
+   "filename": "7-torrent 8",
+   "frame": {
+    "x": 0,
+    "y": 112,
+    "w": 64,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 56
+   },
+   "duration": 42
+  },
+  {
+   "filename": "7-torrent 9",
+   "frame": {
+    "x": 64,
+    "y": 112,
+    "w": 64,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 56
+   },
+   "duration": 42
+  },
+  {
+   "filename": "7-torrent 10",
+   "frame": {
+    "x": 128,
+    "y": 112,
+    "w": 64,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 56
+   },
+   "duration": 42
+  },
+  {
+   "filename": "7-torrent 11",
+   "frame": {
+    "x": 192,
+    "y": 112,
+    "w": 64,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 56
+   },
+   "duration": 42
+  },
+  {
+   "filename": "7-torrent 12",
+   "frame": {
+    "x": 0,
+    "y": 168,
+    "w": 64,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 56
+   },
+   "duration": 42
+  },
+  {
+   "filename": "7-torrent 13",
+   "frame": {
+    "x": 64,
+    "y": 168,
+    "w": 64,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 56
+   },
+   "duration": 42
+  },
+  {
+   "filename": "7-torrent 14",
+   "frame": {
+    "x": 128,
+    "y": 168,
+    "w": 64,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 56
+   },
+   "duration": 42
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "7-torrent.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 256,
+   "h": 224
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "7-torrent",
+    "from": 0,
+    "to": 14,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "kanto-early/7-torrent",
+   "name": "7-torrent",
+   "fps": 24,
+   "loop": false,
+   "frames": 15,
+   "frameSize": [
+    64,
+    56
+   ],
+   "pivot": [
+    32,
+    28
+   ],
+   "columns": 4
+  }
+ }
+}

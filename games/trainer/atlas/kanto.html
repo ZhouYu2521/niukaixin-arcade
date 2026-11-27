@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>关都招式图鉴 · 赌狗训练师</title><script defer src="button-audio.js"></script>
+<link rel="stylesheet" href="style.css?v=prism-1"><link rel="stylesheet" href="grades.css?v=ditto-special-1"><link rel="stylesheet" href="move-preview.css?v=branch-panel-1"><link rel="stylesheet" href="button-motion.css"><link rel="stylesheet" href="builds.css?v=grade-filter-1"><link rel="stylesheet" href="dex-navigation.css"><script defer src="dex-navigation.js?v=unified-1"></script>
+<link rel="stylesheet" href="interface-relief.css?v=detail-2"></head><body>
+<header class="dex-header" data-dex-page="moves"></header>
+<section class="kitbook">
+<div class="book-toolbar"><h1 id="book-title">关都招式图鉴</h1><nav class="move-views" aria-label="切换招式视图"><a id="flow-view" href="kanto.html?view=builds">流派</a><a id="skill-view" href="kanto.html">招式</a><a id="basic-view" href="kanto.html?view=basic">普攻</a><a id="boost-view" href="kanto.html?view=boosts">能力变化</a><a id="ailment-view" href="kanto.html?view=ailments">异常状态</a></nav></div>
+<div id="theater-home">
+<section id="theater" aria-labelledby="move-title">
+<div class="screen"><div id="stage" role="img" aria-label="招式特效预览"></div>
+<div class="preview-scenes" role="group" aria-label="预览场景"><button type="button" id="motion-scene" aria-pressed="true">招式演出</button><button type="button" id="aim-scene" aria-pressed="false">距离与索敌</button></div><div class="transport"><button id="play" type="button">播放</button><input id="time" type="range" min="0" max="1000" value="0" aria-label="招式播放进度"><output id="clock">0.0 秒</output></div></div>
+<div class="move-notes"><div class="eyebrow"><span class="lamp"></span><span id="preview-label">技能演示</span></div>
+<p id="performer"></p><h2 id="move-title"></h2><div id="facts"></div><p id="description"></p>
+<dl class="move-aim" id="move-aim" hidden><dt>距离</dt><dd id="move-distance"></dd><dt>索敌</dt><dd id="move-target"></dd></dl>
+<details class="aim-guide"><summary>距离与索敌怎么算？</summary><p>距离以战场逻辑单位计。贴身招式要碰到目标；伸展和远射按双方脚下的位置判定。施放距离决定能否出手，命中范围决定还会打到谁。</p><p>普通普攻跟随全队当前目标。最先发现敌人的队员锁定离自己最近的有效敌人，目标失效后再选。普通普攻的目标在射程外时先接近，再出手。</p><p>新流派约定：单体主动未指定优先项时，先打射程内的队伍目标，否则选最近的有效敌人。同优先级先选近者。“只选”表示没有合格对象就保留招式；有后备目标的招式按各自说明执行。</p><p>“建议”表示本流派的设计值，仍待实战调试。</p></details><p id="example" hidden></p><p id="outcome" hidden aria-label="演示结果"></p>
+<div class="paging"><button id="prev" aria-label="上一个招式">◀ 上一个</button><button id="next" aria-label="下一个招式">下一个 ▶</button></div></div>
+</section></div>
+<section class="move-library" aria-labelledby="move-list-title"><div class="list-head"><h2 id="move-list-title">角色招式</h2><p id="found" role="status"></p></div>
+<p class="intro" id="move-intro">选择特性、技能或普攻即可播放，拖动进度条可回看。血条使用演示数值。</p>
+<div class="list-tools"><label class="search"><input type="search" id="kitquery" placeholder="搜索宝可梦、招式、距离、范围或效果" aria-label="搜索宝可梦、招式、距离、范围或效果"></label>
+<div class="filters" id="skill-filters"><button id="full" aria-pressed="true">全部</button><button id="basic" aria-pressed="false">仅普攻</button></div>
+<label class="basic-mode" id="basic-mode-filter" hidden>攻击方式 <select id="basic-mode" aria-label="攻击方式"><option value="">全部</option><option value="body">贴身</option><option value="dash">突进</option><option value="reach">伸展</option><option value="projectile">远程</option><option value="self">自身</option><option value="copy">变身</option></select></label></div>
+<div id="kitrows"></div>
+<footer>角色动画取自 PMD SpriteCollab，见<a href="move-art/credits.txt">素材署名</a>。</footer></section>
+<div id="branch-library" class="move-library" hidden>
+    <div class="build-picker-bar"><button type="button" id="build-picker" aria-expanded="false" aria-controls="build-library">选择宝可梦</button></div>
+    <section id="build-library" class="build-library" aria-labelledby="build-list-title">
+      <div class="build-controls">
+        <div class="build-list-heading"><h2 id="build-list-title">宝可梦</h2><p id="build-count" role="status"></p></div>
+        <label class="search"><input id="build-search" type="search" placeholder="搜名称、编号或招式" aria-label="搜索宝可梦、流派或招式"></label>
+        <div class="build-filters">
+          <label class="build-filter">进度 <select id="build-status" aria-label="按流派设计进度筛选"><option value="">全部</option><option value="ready">已设计</option><option value="pending">待设计</option></select></label>
+          <label class="build-filter">定位 <select id="build-role" aria-label="按流派定位筛选"><option value="">全部</option></select></label>
+          <label class="build-filter">品质 <select id="build-grade" aria-label="按招募品质筛选"><option value="">全部</option></select></label>
+        </div>
+      </div>
+      <div class="build-list" id="build-list"></div>
+    </section>
+    <div class="build-workspace" id="build-workspace">
+      <section class="build-panel" aria-labelledby="build-species">
+        <div class="build-identity" id="build-identity"></div>
+        <div class="build-switch" id="build-switch" aria-label="切换流派"></div>
+        <div class="build-detail" id="build-detail"></div>
+        <p class="branch-caption" id="branch-caption">血条使用演示数值。</p>
+      </section>
+    </div>
+</div>
+</section>
+<script src="data.js"></script><script src="base-profiles.js"></script><script src="grades.js"></script><script src="move-anchors.js"></script><script src="move-frames.js"></script><script src="review-roster.js"></script><script src="review-scores.js"></script><script src="kanto-kits.js"></script><script src="review-aim.js"></script><script src="review-native-basic.js"></script><script src="review-native-skill.js"></script><script src="charmeleon-art.js"></script><script src="blastoise-art.js"></script><script src="kakuna-art.js"></script><script src="beedrill-art.js"></script><script src="pidgeotto-art.js"></script><script src="pidgeot-art.js"></script><script src="raticate-art.js"></script><script src="fearow-art.js"></script><script src="arbok-art.js"></script><script src="pikachu-art.js"></script><script src="sandslash-art.js"></script><script src="raichu-art.js"></script><script src="nidorina-art.js"></script><script src="nidorino-art.js"></script><script src="nidoqueen-art.js"></script><script src="clefairy-art.js"></script><script src="jigglypuff-art.js"></script><script src="clefable-art.js"></script><script src="ninetales-art.js"></script><script src="wigglytuff-art.js"></script><script src="gloom-art.js"></script><script src="golbat-art.js"></script><script src="vileplume-art.js"></script><script src="venomoth-art.js"></script><script src="parasect-art.js"></script><script src="persian-art.js"></script><script src="dugtrio-art.js"></script><script src="primeape-art.js"></script><script src="golduck-art.js"></script><script src="poliwhirl-art.js"></script><script src="arcanine-art.js"></script><script src="kadabra-art.js"></script><script src="poliwrath-art.js"></script><script src="alakazam-art.js"></script><script src="machoke-art.js"></script><script src="victreebel-art.js"></script><script src="weepinbell-art.js"></script><script src="machamp-art.js"></script><script src="golem-art.js"></script><script src="tentacruel-art.js"></script><script src="rapidash-art.js"></script><script src="graveler-art.js"></script><script src="slowbro-art.js"></script><script src="dodrio-art.js"></script><script src="magneton-art.js"></script><script src="cloyster-art.js"></script><script src="dewgong-art.js"></script><script src="muk-art.js"></script><script src="hypno-art.js"></script><script src="gengar-art.js"></script><script src="ponyta-art.js"></script><script src="haunter-art.js"></script><script src="kingler-art.js"></script><script src="ivysaur-art.js"></script><script src="electrode-art.js"></script><script src="exeggutor-art.js"></script><script src="hitmonlee-art.js"></script><script src="hitmonchan-art.js"></script><script src="marowak-art.js"></script><script src="chansey-art.js"></script><script src="weezing-art.js"></script><script src="kangaskhan-art.js"></script><script src="rhydon-art.js"></script><script src="tangela-art.js"></script><script src="starmie-art.js"></script><script src="seaking-art.js"></script><script src="mrmime-art.js"></script><script src="seadra-art.js"></script><script src="scyther-art.js"></script><script src="tauros-art.js"></script><script src="lapras-art.js"></script><script src="mewtwo-pressure-motion.js"></script><script src="mewtwo-art.js"></script><script src="snorlax-art.js"></script><script src="kabutops-art.js"></script><script src="jolteon-art.js"></script><script src="jynx-art.js"></script><script src="magmar-art.js"></script><script src="gyarados-art.js"></script><script src="flareon-art.js"></script><script src="articuno-art.js"></script><script src="aerodactyl-art.js"></script><script src="electabuzz-art.js"></script><script src="pinsir-art.js"></script><script src="ditto-art.js"></script><script src="vaporeon-art.js"></script><script src="omastar-art.js"></script><script src="zapdos-art.js"></script><script src="moltres-art.js"></script><script src="dragonair-art.js"></script><script src="mew-art.js"></script><script src="butterfree-art.js"></script><script src="nidoking-art.js"></script><script src="metapod-art.js"></script><script src="wartortle-art.js"></script><script src="charizard-art.js"></script><script src="baby-field-art.js"></script><script src="baby-contact-art.js"></script><script src="imprint-sheet-index.js"></script><script src="move-film.js"></script><script src="review-layers.js"></script><script src="review-films.js"></script><script src="poison-visual.js"></script><script src="ability-boosts.js"></script><script src="ailment-visual.js"></script><script src="boost-preview.js"></script><script src="review-stage.js"></script><script src="review-dex.js"></script>
+</body></html>

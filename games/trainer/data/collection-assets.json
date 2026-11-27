@@ -1,0 +1,4484 @@
+[
+  {
+    "path": "src/sprites/background/menu/collection.png",
+    "width": 268,
+    "height": 154,
+    "sha256": "b953d53541200f6edece64a4668fd585cde6ac4383ff7b81bb92603550a3a7e1"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_arrow.png",
+    "width": 20,
+    "height": 10,
+    "sha256": "479da296fb852d93022ab96beba1ff9caf0530802a7063862efe8566de85a6bb"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_class_archer.png",
+    "width": 24,
+    "height": 28,
+    "sha256": "04819eeaed8a84ab472264639a6b9c980ce2de5d3877e1c9550959eaba38f711"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_class_archer_dark.png",
+    "width": 24,
+    "height": 26,
+    "sha256": "082cf317794b789a69ba8ab4afa49eba4a0cd76988663f4a94def055cde3db9e"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_class_duelist.png",
+    "width": 24,
+    "height": 28,
+    "sha256": "5210cc755c8431b7069fcd43947f6e115c7a6d81ad5e2d0163ae95bfab55e457"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_class_duelist_dark.png",
+    "width": 24,
+    "height": 26,
+    "sha256": "9690e3c71175c43e58073ff994eea3edc531dce287cd6555c36518c8b77f2970"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_class_horse.png",
+    "width": 24,
+    "height": 28,
+    "sha256": "2346711cdc6962698616a01f1e4d1ffb277047219d6ffa486dd8940e6b045774"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_class_horse_dark.png",
+    "width": 24,
+    "height": 26,
+    "sha256": "c916b82e4730eacbeeb97ff5fb487658405710f043205275bfdc656e21a85bb2"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_class_joker.png",
+    "width": 24,
+    "height": 28,
+    "sha256": "880124db0d2fe3279bf1940b6319f5a9199ac60db3edd6807a98816e4891afe9"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_class_joker_dark.png",
+    "width": 24,
+    "height": 26,
+    "sha256": "baa992cd6ad356735dcea1218cd1b74d697d62ac47a4db002412aaf5c1706513"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_class_mage.png",
+    "width": 24,
+    "height": 28,
+    "sha256": "d6df8412ba73d8394878ad107d63e83e5af42718913d3cec44c4f2eab0cfa704"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_class_mage_dark.png",
+    "width": 24,
+    "height": 26,
+    "sha256": "19377e8b7d2d3bed6cb7274d8c3a9a02c7c7504b70c7d523b22fc6a13b0a0b11"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_class_spear.png",
+    "width": 24,
+    "height": 28,
+    "sha256": "bffba5435dc14ad68fb64d5a3e55b07f7fe6134d7fa60b58e123f255c2417428"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_class_spear_dark.png",
+    "width": 24,
+    "height": 26,
+    "sha256": "c19a7157244f80e2859e55090ab50e93c27dfcb642c4307e045bacb6df077b9e"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_class_warrior.png",
+    "width": 24,
+    "height": 28,
+    "sha256": "cedf4df0c7c9ed7783b97d829fbd3af275ea9db49a5a2c1644aa73a63b0a8d21"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_class_warrior_dark.png",
+    "width": 24,
+    "height": 26,
+    "sha256": "de983c2056c540bfaefeea6cf0d2ed3fbc03978230cbb6e7f914eb4689e85ca2"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_cores.png",
+    "width": 40,
+    "height": 32,
+    "sha256": "90fca70f3d2500c981d841d556c2e5cc525be0f87a2e39621e0496e283b1cb5d"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_cores_dark.png",
+    "width": 40,
+    "height": 32,
+    "sha256": "f6d46168c62da5b7b012fc34ad14a199855b8392c361c9c0f8248e6db0173136"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_corner.png",
+    "width": 4,
+    "height": 4,
+    "sha256": "985efe450297ef204ea8f6b1a25cfd74da59dcc74ef1516a0453d3ca26bddf49"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_endless.png",
+    "width": 40,
+    "height": 32,
+    "sha256": "7bb78e3028cc6ffb1cf0f9cb76ca5adb39dc37f6a2acbac295cfa55073efc91f"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_endless_dark.png",
+    "width": 40,
+    "height": 32,
+    "sha256": "ee8bb2c5d51430b772db32b1e167a86e085b6272cdc23242d3da65a1bae07e43"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_enemies.png",
+    "width": 40,
+    "height": 32,
+    "sha256": "0bae52e60089c803d1c82d344d9364501b0fa717a52092546e454a749b4f87b4"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_enemies_dark.png",
+    "width": 40,
+    "height": 32,
+    "sha256": "6ccd1102f7be0fe8ee6cb9eb3bcab48d6b8cd431570c9df6cef70e3808333830"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_items.png",
+    "width": 40,
+    "height": 32,
+    "sha256": "d902cebb57117d156af3b02e7e5d5da5bf3b953b53f3f93f392ba344a77d2b00"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_items_dark.png",
+    "width": 40,
+    "height": 32,
+    "sha256": "287f3493852476f0ee76498acedc69f60aa0180fb54219072d3a806647dc86c4"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_node.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "335013a77e7aeb4ef4ac2eea69a6dc017fa6eb61a79cd529b03f542f787e9c93"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_options.png",
+    "width": 40,
+    "height": 32,
+    "sha256": "56ae6ce3f1b56f2945f9f297b3a645df6ebbc16cea7a38d1fba7e7c38909bb9e"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_options_dark.png",
+    "width": 40,
+    "height": 32,
+    "sha256": "56e84a0653eef3b36070e67456dd0bf1f2622e49f3084ac56f79c23d96d5a203"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_plate.png",
+    "width": 46,
+    "height": 12,
+    "sha256": "f91d3551566609cf6e134ca7df142837cb352a534f5f40f3b5399327cc3b8d41"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_slot.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "1252e1cc8145f13c89fde0f857b37306723763dcade8c8021be3f20fd7c36d5b"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_slot_hover.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c41648967fc7b25ad82aea391342b94128d71075ec5fcfbc94e9f65db3e91094"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_slot_selected.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "44de33c2536c8ccf407418bbcb9b0bed103f899fdd9e0d51e4bcfd9da443e9fb"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_stage1.png",
+    "width": 24,
+    "height": 28,
+    "sha256": "3b076d183f65e5c81a41d2dcc395e91db7cea715fc14640ee49af51a9ca3d817"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_stage1_dark.png",
+    "width": 24,
+    "height": 26,
+    "sha256": "9dbafb78fa7c5ffda335c7da7b75ab884f90469824d9f5b79d5e50765c4d47b6"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_stage2.png",
+    "width": 24,
+    "height": 28,
+    "sha256": "7705734c8e8d23d4c2a30b3fe3597114ce24392d2a6f2372c7c80f9337f1b318"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_stage2_dark.png",
+    "width": 24,
+    "height": 26,
+    "sha256": "377ba9a897b66fceeab10f15dce39f7cc4d310ea129c17da1e2bbde097e6d628"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_stage3.png",
+    "width": 24,
+    "height": 28,
+    "sha256": "1cfb06f131e2c07ca3c30358c106597490ae22cf5f198a3f5fcbe3ea290dbdc1"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_stage3_dark.png",
+    "width": 24,
+    "height": 26,
+    "sha256": "e61ff3064b3b04c7b5131c249b41925d18f117e695a2539b1e8bf50fb43a13dd"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_stage4.png",
+    "width": 24,
+    "height": 28,
+    "sha256": "282416834b3fd1695a870fff34efa89894dc43b1dc5529721f073d93f345f170"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_stage4_dark.png",
+    "width": 24,
+    "height": 26,
+    "sha256": "ae6a638f632bb0cb5ce87cbb8d0551ec2c99955c5a4156c29d64ff47800485c6"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_stage5.png",
+    "width": 24,
+    "height": 28,
+    "sha256": "e157515de6b172ff5fcdbc3cfb90e715b147ed0a66815fd68c5efe9bebca2bfe"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_stage5_dark.png",
+    "width": 24,
+    "height": 26,
+    "sha256": "0ab6f85800fba960b7b972110852f7c173eab733f72e9bc4aa0be01b6f286a2b"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_stage6.png",
+    "width": 24,
+    "height": 28,
+    "sha256": "d1be74ce4bc092d641d137139f1ec78127d5ec09e147dcb4829154e1f315ea5b"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_stage6_dark.png",
+    "width": 24,
+    "height": 26,
+    "sha256": "80a37fcf0f49f708a5de28c8cfc61353756140c4b7aaca9bfa6d8c76ddd371c9"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_stones.png",
+    "width": 40,
+    "height": 32,
+    "sha256": "e46acce0e7271f424e3bfaa41ed45c96e919aa03c8f411b3a7bae3a47d245f36"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_stones_dark.png",
+    "width": 40,
+    "height": 32,
+    "sha256": "6d0a1e9881f31838b041b6f86a0f67256a6b0677a7b980a5807eda22ff6a3be4"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_tribes.png",
+    "width": 24,
+    "height": 28,
+    "sha256": "f548c5570556257ac58b6eade5ef6cfb6e2e442c9c13c12cf8c9fbf1d8d91977"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_tribes_dark.png",
+    "width": 24,
+    "height": 26,
+    "sha256": "2ea171803894e7375fd01b69dec3aa0a61682259f838fcbee76f2fa54b6f7dca"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_units.png",
+    "width": 40,
+    "height": 32,
+    "sha256": "b13af428efd76ad3436c54c8517df1a85f12ad77fdc379b246659e498e9938f1"
+  },
+  {
+    "path": "src/sprites/background/menu/collection_units_dark.png",
+    "width": 40,
+    "height": 32,
+    "sha256": "e8d07ef4815ba1d5c9dceca933520b7dd053dcba0caa6756982e4e8f9218801a"
+  },
+  {
+    "path": "src/sprites/background/menu/optionpaperbackground.png",
+    "width": 640,
+    "height": 360,
+    "sha256": "e340de47e966e8eae0b3e34c12cac332c74d77962afe3c8db58ce9da3f9e6c4d"
+  },
+  {
+    "path": "src/sprites/background/menu/optionwindow.png",
+    "width": 640,
+    "height": 360,
+    "sha256": "02a9ec9afd010ddccd58b44f287a966d03a05f8ab316432db2c0b2cb0be1d781"
+  },
+  {
+    "path": "src/sprites/background/menu/optionwindow_topbar.png",
+    "width": 640,
+    "height": 360,
+    "sha256": "b5097adc180c6a755ae38ecf2508b809c9b0c91eace10c9b0451564d9af4fd31"
+  },
+  {
+    "path": "src/sprites/background/menu/optionwindowrope.png",
+    "width": 640,
+    "height": 360,
+    "sha256": "89b65ed86169a9bfa93fe0749f4f3ce6fbf21d6a9e31e485a50ecfb0ffff2358"
+  },
+  {
+    "path": "src/sprites/enemy/Demon/01Imp.png",
+    "width": 192,
+    "height": 160,
+    "sha256": "6da3e9742eadf62ad234ac9ae0d0d4278d63e79a1dcfb0db738bde2fef4c7391"
+  },
+  {
+    "path": "src/sprites/enemy/Demon/02Ember Imp.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "fbd9a28f82f7fab39a60f83930683bfa9db8b10eb508ca4050f7d044b6f3aa56"
+  },
+  {
+    "path": "src/sprites/enemy/Demon/03Rascal Imp.png",
+    "width": 288,
+    "height": 192,
+    "sha256": "9adac2d229ca3e406de3ba34ab522b1b65dea04cd9111ff70aa3d2c250e80e90"
+  },
+  {
+    "path": "src/sprites/enemy/Demon/04Succubus.png",
+    "width": 288,
+    "height": 224,
+    "sha256": "8bdd8632c998497342341a3d67b9879ab040c8e8a1529bf68583092b7c020bbe"
+  },
+  {
+    "path": "src/sprites/enemy/Demon/05ClawedDemon.png",
+    "width": 192,
+    "height": 224,
+    "sha256": "61d56a2ea2ee8c31fc2dc3bd908d9fc5c01782ee2e7bf91f35359a5afe3877dc"
+  },
+  {
+    "path": "src/sprites/enemy/Demon/06HighDemon.png",
+    "width": 320,
+    "height": 240,
+    "sha256": "0aa55e23f8a6c4407bf8bdddb2e40806bf8e745483d717ddde03382727eef98f"
+  },
+  {
+    "path": "src/sprites/enemy/Demon/07HellWarden.png",
+    "width": 256,
+    "height": 256,
+    "sha256": "6c69f815cd3a7268ca58b748f55e6a9f2714a17e46c44827ace757534b44b785"
+  },
+  {
+    "path": "src/sprites/enemy/Demon/08Hell Witch.png",
+    "width": 288,
+    "height": 256,
+    "sha256": "d439deeb717c041ddaeee5e91182039acba4666331ce546beb839e334b520f73"
+  },
+  {
+    "path": "src/sprites/enemy/Demon/09Hell Enforcer.png",
+    "width": 352,
+    "height": 256,
+    "sha256": "6c42a7013338d16be86ada406064fce5a49ea979cf68bf8cbfa5dbc884fe046f"
+  },
+  {
+    "path": "src/sprites/enemy/Demon/10Demon Lord.png",
+    "width": 400,
+    "height": 320,
+    "sha256": "507111f0dff4be74e171dd4fec5cf792cb41d23ef910b4a331022d16276536a8"
+  },
+  {
+    "path": "src/sprites/enemy/Demon/boss/01DarkLord.png",
+    "width": 800,
+    "height": 224,
+    "sha256": "e5783734d8731c5ef1b5253b8d6f3cac9757f6aa0706a3983dbb09465816a82e"
+  },
+  {
+    "path": "src/sprites/enemy/Demon/boss/02Skeleton Dragon.png",
+    "width": 1344,
+    "height": 224,
+    "sha256": "7d5a387601150ff464c2537929c1f97fe1b07a865d7d3ea74afe10bd756a1234"
+  },
+  {
+    "path": "src/sprites/enemy/Demon/boss/03Doom Dragon.png",
+    "width": 1024,
+    "height": 224,
+    "sha256": "baee71e3bff5882eadcb7e8ef1a75d737ef77866ad75eee887976fc217d83ef3"
+  },
+  {
+    "path": "src/sprites/enemy/Eyes/01EyeCrawler.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "91d057ea7b4f895c13214ac4da03eedd01c9501506206e91e6b5d6d5cefed692"
+  },
+  {
+    "path": "src/sprites/enemy/Eyes/02EyeBat.png",
+    "width": 128,
+    "height": 96,
+    "sha256": "cc7ba67783b756307e501e9115e6245ad07c5103902268bb96487260ab873e01"
+  },
+  {
+    "path": "src/sprites/enemy/Eyes/03Observer.png",
+    "width": 256,
+    "height": 192,
+    "sha256": "5d28ec258d157fe6f0e4a33f3860fa1631e6907f68d84cde15d47e62a745380f"
+  },
+  {
+    "path": "src/sprites/enemy/Eyes/04Gazer.png",
+    "width": 256,
+    "height": 192,
+    "sha256": "6ec2b294a14b7f2cdab97dc4b4a4ecd6f5c237102eb4ea10f9152570231facd0"
+  },
+  {
+    "path": "src/sprites/enemy/Eyes/05StingerBat.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "de82f7db4de4e69bb228b50e51d2ce1b3ac4b7ce51cf7302400a021552db876f"
+  },
+  {
+    "path": "src/sprites/enemy/Eyes/06Deceiver.png",
+    "width": 256,
+    "height": 192,
+    "sha256": "470493e3dba97867c565f24bb423c8418c05a237ba01576ff649217ed4d2ba12"
+  },
+  {
+    "path": "src/sprites/enemy/Eyes/07EyeMatron.png",
+    "width": 288,
+    "height": 160,
+    "sha256": "30f04e695f6f34e15e9a42f3838aff54cf7a3af4130eab191ea0ff749f9c12a1"
+  },
+  {
+    "path": "src/sprites/enemy/Eyes/08CaveBrute.png",
+    "width": 320,
+    "height": 192,
+    "sha256": "981cf9b5e68aec524df525a2837b5e104e42fc0cb97d2676e508181a7145ade1"
+  },
+  {
+    "path": "src/sprites/enemy/Eyes/09EyeWarlock.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "7c9da7f9b542ffccc62a977821160a3070e7ba253d133128629a4f8fd05dec10"
+  },
+  {
+    "path": "src/sprites/enemy/Eyes/10CaveDevourer.png",
+    "width": 320,
+    "height": 160,
+    "sha256": "5c529ed7cdc75c3749d478ace8aebe34fbadce1800b3ebfc4801742cc1084d52"
+  },
+  {
+    "path": "src/sprites/enemy/Eyes/boss/01Beholder.png",
+    "width": 288,
+    "height": 336,
+    "sha256": "49e034b846f0ba41abf6548a6487ab748781b4b99b9235c8adbee4e71e7e378e"
+  },
+  {
+    "path": "src/sprites/enemy/Eyes/boss/02VenomMaw.png",
+    "width": 240,
+    "height": 240,
+    "sha256": "6bf255d4e93fa4ebd73c4f46d9024541e3ca376b096399063faa18126addf33f"
+  },
+  {
+    "path": "src/sprites/enemy/Eyes/boss/03CaveBasilisk.png",
+    "width": 360,
+    "height": 200,
+    "sha256": "413c301c773632d8bee0da2a2625bc2f04fdd97d77ded49ec35cae1b5e1c61f8"
+  },
+  {
+    "path": "src/sprites/enemy/Gnolls/01DustHyena.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "d859461e23498bfea672235d4f1734e604ab57d0cc5c2e19434fe37f58b13478"
+  },
+  {
+    "path": "src/sprites/enemy/Gnolls/02GnollArcher.png",
+    "width": 288,
+    "height": 224,
+    "sha256": "169330955a72def6cac4070e95c22c9e1eb1bc0972cb4c7ae2497b6cb762eb9b"
+  },
+  {
+    "path": "src/sprites/enemy/Gnolls/03ShieldGnoll.png",
+    "width": 192,
+    "height": 256,
+    "sha256": "638a19f8aa4505d348f8d087df83425aa4aacdda7d9afdded969f7d72f583afd"
+  },
+  {
+    "path": "src/sprites/enemy/Gnolls/04WastelandWarrior.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "0c3c1a8a11013feafb5e8257e1abd279fa91866ca8dd348ef7e0c077f96eb1a2"
+  },
+  {
+    "path": "src/sprites/enemy/Gnolls/05BloodscentAssassin.png",
+    "width": 192,
+    "height": 256,
+    "sha256": "36ef8a2655d124101c4dd4cdd0f19fa08bed829fe77830a5a82fcb17802786a2"
+  },
+  {
+    "path": "src/sprites/enemy/Gnolls/06GnollBerserker.png",
+    "width": 256,
+    "height": 256,
+    "sha256": "b028ca351670d7465682d4c29fe35694fe0601d1c7620d94e885bf74018ccf72"
+  },
+  {
+    "path": "src/sprites/enemy/Gnolls/07CackleShaman.png",
+    "width": 416,
+    "height": 256,
+    "sha256": "b52c4e5f640ec982c1d480d66daa7a2144fd0dc385dc6489ba911a62bc028540"
+  },
+  {
+    "path": "src/sprites/enemy/Gnolls/08PackChief.png",
+    "width": 352,
+    "height": 256,
+    "sha256": "f9883bcc401e7c32419fddfb25b7004ce44cd6b9688c51d436b886aafb5ad9c1"
+  },
+  {
+    "path": "src/sprites/enemy/Gnolls/boss/01Dunefang.png",
+    "width": 256,
+    "height": 160,
+    "sha256": "20d53a849cca48a2750d2f1ff3106cb14f4258f19ede0eaa6681a1746933704b"
+  },
+  {
+    "path": "src/sprites/enemy/Gnolls/boss/02Bloodtail.png",
+    "width": 280,
+    "height": 200,
+    "sha256": "1fce042fe7c3a08dac2bd4a9723328afe30a8d10fa48055adba4b9d940a9f158"
+  },
+  {
+    "path": "src/sprites/enemy/Gnolls/boss/03WastelandPiper.png",
+    "width": 384,
+    "height": 288,
+    "sha256": "dc1c1d162fabe4e4c9e4bd22d5849ad034c5618c73bc4326e57ba940d9a384d8"
+  },
+  {
+    "path": "src/sprites/enemy/Lizard/01CanyonRaptor.png",
+    "width": 280,
+    "height": 280,
+    "sha256": "ef44a9cfab44d6dfbf68c32f204f93f6831661fd902b885b77fcc7f5d748ad52"
+  },
+  {
+    "path": "src/sprites/enemy/Lizard/02AxeLizard.png",
+    "width": 256,
+    "height": 192,
+    "sha256": "e296bbdbe41d97363d0a440fc7dd88b13637f3c7a29661b32ed6a65ed8939395"
+  },
+  {
+    "path": "src/sprites/enemy/Lizard/03LizardHunter.png",
+    "width": 352,
+    "height": 224,
+    "sha256": "37429c39207a21ceadca142b9a52cd16e95b31e547246e7e5d5080716998f76d"
+  },
+  {
+    "path": "src/sprites/enemy/Lizard/04Firebreather.png",
+    "width": 288,
+    "height": 224,
+    "sha256": "4bdf1f584d9c78b81f0fe1a78a285f1d863aa2190b003733ecbd8d0dcbae6f88"
+  },
+  {
+    "path": "src/sprites/enemy/Lizard/05LizardGuard.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "bbeef4aa307f84b6902452f82d77e1b96b4af1782eb2bd406ca3f95be4f9f968"
+  },
+  {
+    "path": "src/sprites/enemy/Lizard/06LizardBrute.png",
+    "width": 768,
+    "height": 192,
+    "sha256": "9c34465e8b1f4310d8f28562385c87d8819df3edaee196d2f1d9be2b6a823753"
+  },
+  {
+    "path": "src/sprites/enemy/Lizard/07LizardShaman.png",
+    "width": 320,
+    "height": 256,
+    "sha256": "ad0f4952f421dd111229f311099be13dc8235f4080bf9b493da927138bbe5158"
+  },
+  {
+    "path": "src/sprites/enemy/Lizard/08GreatswordRider.png",
+    "width": 440,
+    "height": 320,
+    "sha256": "d64703cb905168a73ad98acdf1bc1cfc89abd4f0c40393cbc41dcf06f362684b"
+  },
+  {
+    "path": "src/sprites/enemy/Lizard/09CrimsonRaptor.png",
+    "width": 280,
+    "height": 280,
+    "sha256": "820d8b49bb31ebd279bb7c4f20fc3e3e79922e5df8e33654d510ea28f9d76686"
+  },
+  {
+    "path": "src/sprites/enemy/Lizard/10LizardWarlord.png",
+    "width": 704,
+    "height": 224,
+    "sha256": "731dfc8e40c10b1f4dd0da8bf3e07ef052038b48d984eded6faa72dfd332c0d7"
+  },
+  {
+    "path": "src/sprites/enemy/Lizard/boss/01DragonkinShaman.png",
+    "width": 640,
+    "height": 256,
+    "sha256": "e6f7b279a0ab1f6fe5d78497ce85c5df1a6deb2f8fd7a314cd482a64880fee9f"
+  },
+  {
+    "path": "src/sprites/enemy/Lizard/boss/02SpineTyrant.png",
+    "width": 240,
+    "height": 200,
+    "sha256": "be2f76bdad1c7e5ea778759fe52ef05d0cfa9ba5745bede09e2db837effffe37"
+  },
+  {
+    "path": "src/sprites/enemy/Lizard/boss/03RazorscaleElder.png",
+    "width": 224,
+    "height": 160,
+    "sha256": "533970a73edb256813cbc80d9a1097caf014cc7c63cda77f6b191ee92f8d2e85"
+  },
+  {
+    "path": "src/sprites/enemy/Orcs/MiniGoblin.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "84a9d72d1d5655e00d8ba2db40d73b49a962a3247c6e32361ae5c0a5a262ba7c"
+  },
+  {
+    "path": "src/sprites/enemy/Orcs/MiniGoblinThief.png",
+    "width": 192,
+    "height": 224,
+    "sha256": "fde3ed6a335c9af3e05e020e0b1b0457e7a93baacd14285b16c51964dbbc8988"
+  },
+  {
+    "path": "src/sprites/enemy/Orcs/MiniOrc.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "3daf0911dbff6fa77676dbc5ce01f4aa627fc33d7d29ed078ba784968d2cf769"
+  },
+  {
+    "path": "src/sprites/enemy/Orcs/MiniOrcAxeThrower.png",
+    "width": 192,
+    "height": 224,
+    "sha256": "2b512909517b8758eb825b97cc2959edabc76ff87c018a38996a86a31a0aba2b"
+  },
+  {
+    "path": "src/sprites/enemy/Orcs/MiniOrcBerserker.png",
+    "width": 192,
+    "height": 288,
+    "sha256": "9d8a25b617879ab14bdaa65ff9a9104b62f3df1008249a89bcca16c8cbe32a8f"
+  },
+  {
+    "path": "src/sprites/enemy/Orcs/MiniOrcVeteran.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "5c30a0454f33ce9d4ce84400fca2aee5e76c38e3e843ead6ef503817b4596233"
+  },
+  {
+    "path": "src/sprites/enemy/Orcs/MiniOrcWarChief.png",
+    "width": 192,
+    "height": 256,
+    "sha256": "e2f7ba4a9aa96eb8c26a907161192d49cf2cc2898240e40f4b26c53b063d41de"
+  },
+  {
+    "path": "src/sprites/enemy/Orcs/MiniOrcWarrior.png",
+    "width": 192,
+    "height": 224,
+    "sha256": "36ce38fcfe2aad1cdabfdd96a47d13cc26da589b2d8b105bb2aea2fd7164f1bc"
+  },
+  {
+    "path": "src/sprites/enemy/Orcs/MiniWargRider.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "79d2b2b023e5d17db0e4af2daa5dfce4a2d55e15578771e922162a977a08681d"
+  },
+  {
+    "path": "src/sprites/enemy/Orcs/MiniWolfRider.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "b4855fea008a7d04755dd882ca709a6277dd4fda10f3bd121506c8032eefbffa"
+  },
+  {
+    "path": "src/sprites/enemy/Orcs/boss/MiniOrcPriest.png",
+    "width": 288,
+    "height": 352,
+    "sha256": "294f0bc3f5d678d2a9b78be1a431b3d2822112661b337f22f274264f8c1a02c3"
+  },
+  {
+    "path": "src/sprites/enemy/Orcs/boss/MiniOrcShaman.png",
+    "width": 224,
+    "height": 256,
+    "sha256": "616b51e7344052337e6851237a71ed5718962f9674535d1471bc3a502dde6a1e"
+  },
+  {
+    "path": "src/sprites/enemy/Orcs/boss/MiniOrcWerewolf.png",
+    "width": 480,
+    "height": 440,
+    "sha256": "0a88522026c94ad506c1028c50677d81ec3433b0d9bee9bce385f3e063ee92fd"
+  },
+  {
+    "path": "src/sprites/enemy/Orcs/boss/Wolf.png",
+    "width": 224,
+    "height": 256,
+    "sha256": "4434bd1e48509a0893c3e21a7523cb9faeb784e8a0be40cac3c95dc21baacb57"
+  },
+  {
+    "path": "src/sprites/enemy/Star Wanderers/01Space Assassin.png",
+    "width": 352,
+    "height": 224,
+    "sha256": "acdd6879eac8bbc6d88bc448c36ae921aab5ac07ac231100277ee3a62ae3796f"
+  },
+  {
+    "path": "src/sprites/enemy/Star Wanderers/02Space Guardian.png",
+    "width": 384,
+    "height": 224,
+    "sha256": "ea851d3dff1e2e1463e059be7d16a4a8ccb417bd1bc0f3edd36c46323401edd8"
+  },
+  {
+    "path": "src/sprites/enemy/Star Wanderers/03Space Hunter.png",
+    "width": 544,
+    "height": 224,
+    "sha256": "c6c73f1aa7cfa144716eee15a00b40bdc46a5b97bd305d4a0c460dd8e0be2bde"
+  },
+  {
+    "path": "src/sprites/enemy/Star Wanderers/04Space Knight.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "e250f49f04e0249257431ad317b852fda1ddf536d41852b19a86b821b2a9c1c1"
+  },
+  {
+    "path": "src/sprites/enemy/Star Wanderers/05Space Cavalry.png",
+    "width": 288,
+    "height": 192,
+    "sha256": "97e5d830e4ca2fab606067d7a891586299feaafc3c91c1e9656920c1af83ad37"
+  },
+  {
+    "path": "src/sprites/enemy/Star Wanderers/06Space Wizard.png",
+    "width": 352,
+    "height": 224,
+    "sha256": "3310bee9ed2e1ad7b4d8108d38c4c5f80136fedb28a3448ee36090bf9abcf29e"
+  },
+  {
+    "path": "src/sprites/enemy/Star Wanderers/07Crescent Raider.png",
+    "width": 320,
+    "height": 256,
+    "sha256": "5351fcab3060c292664d0c3b95ab5321682b40420928e354aa450f00ff3f04a3"
+  },
+  {
+    "path": "src/sprites/enemy/Star Wanderers/08Crystal Guard.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "fe149d326af09a6bd1f8b3ae5c1012c06edbf3570f764d63deec21b870b299e2"
+  },
+  {
+    "path": "src/sprites/enemy/Star Wanderers/09Starlight Paladin.png",
+    "width": 416,
+    "height": 256,
+    "sha256": "8cae2dd781e21205bbd106662d920039fb31c6852d3768b459ed8632e0ed3384"
+  },
+  {
+    "path": "src/sprites/enemy/Star Wanderers/10Star Priestess.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "d257ca84abc703dff6f893c8f7cf1e225ea71310fd614dc19ca202b7fc0d91f6"
+  },
+  {
+    "path": "src/sprites/enemy/Star Wanderers/boss/01Twin Star Lords.png",
+    "width": 224,
+    "height": 160,
+    "sha256": "0a22a31bffb0b804a86640bd8a8321af403fca03605db045e85daba7909402ea"
+  },
+  {
+    "path": "src/sprites/enemy/Star Wanderers/boss/02Star Judge.png",
+    "width": 280,
+    "height": 200,
+    "sha256": "94dc1243dd2f979f2f1a4523fa4f363ff5094e7b7ff91f334ad37838d82b6d5a"
+  },
+  {
+    "path": "src/sprites/enemy/Star Wanderers/boss/03Cosmic Sovereign.png",
+    "width": 384,
+    "height": 288,
+    "sha256": "ae0de88affaf148417682a4ddace029aa60c90c8a8d931794bab37b623fea8c4"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_absorb.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "b7afac941c0b6244c5ab4588ddbae798bcddec5676dda94e36e3e2ec3e1b3f49"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_absorb_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "baad6cc8ffdc4b7dbdd4d1c25c252ffa868ad2dcaaaa89ba6ee87bde7273b9d7"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_absorb_lv100.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "a4c87a08b727307df40bc35bfba7f191a412f981220ecf11acd864ac8181482a"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_absorb_lv100_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "487ec251546c44c56dc02070c6f527ec8806bcdf8c17a3f8540c81b7672245c3"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_absorb_six.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "d99ad7336c464e2381d41301be996a72871cf5ee321d860d3d6798933509302d"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_absorb_six_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "39bc39799f2b3216b286c37abb413793f94c0dfea3cd5053ed697ed17a010a17"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_all.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "17c320521af9e0237119daba4a2fedf0ce27c2030a281548844636cb191bd02f"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_all_clears.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "41273134687bebf5b0f5b8ab13ccc4f0feb13f7909e69ff63d245a021699f9d5"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_all_clears_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "d4e250bb4f6d47d20f22fba7379b97c3543904504c1a7eb008d6c34d6a165a56"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_all_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "6bce8aac219077fabce767e614b16b0dfd4ef8a834977497126d6d479ac78120"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_babylon.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "dd88739dcb0adbb650979639d1b049351a594e265102712d7b17dd2d4ddeeccc"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_babylon_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "da80843518362ec80b02155c903ea18c88f3224392aeb4de2a55b6a9add75954"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_blast_4lines.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "89eb4991bbef6a11b03412505c9d75f15c057c5aba029b205808ab4fb0e089bb"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_blast_4lines_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "015df03f24ec434dad0f0dcd5a865f6b4ee1de8081453fb379d26c9f39ca7da7"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_blast_6.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "4d114815079d35ee0d5a582133674af826a873cf263212943c3033b723ee4b60"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_blast_6_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "2d047e2d2e93df2d855b00018208e805bf62f349e5f3e7a261f9d114eae7075b"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_boss_100.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "ce7fc708741f1d67d4b620e85b591dd0bc04e2754c4d7d58eca43b21430002cc"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_boss_100_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "e59df8ad2077c34f0189eeda690e713441f1ada54d7e9e8b452c31dea7ea7c56"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_close_call.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "dbbea9d3a76a45d0a4a367ff8f2f9dacaab9af60fbca96cdee1b1ebcb6e0bcbb"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_close_call_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "87849670b15d9d2dd0a43f1bf3602f5bb99690d4b66e891e57f80971b842b10a"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_codex_cores.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "ef664116d0825f55104e4f1c697edba90621687a227ca2e37014063cdc6a43be"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_codex_cores_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "b0523b658c1f55654384cde2ce701d5256f4b2c16c17090b45b8135c34266531"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_codex_enemies.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "abca421cc86807628c37bd5aa771d562d86903ecc2f2aa15882c04f47d46153e"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_codex_enemies_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "550abf042b4cbf7d3adf269090de255c687d7fd90400095c14581cd3fbbfa95c"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_codex_items.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "b1f017193e78b76a5655932446d6f3ce1ce2b3dfcb2f15cc2957a1e13984044f"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_codex_items_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "918e463c1e452677abfc7fd5c1672da338d78eb12ddb64471639b9791a4e92e2"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_codex_units.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "0e63f5101ecafc3e4e7c9b4785a26f008d69127837e844033f24a27b0178edf0"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_codex_units_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "0201b44a60bf67f18834d2b385ad0ac71edb36fa90a22a7ca21fac5d0d35f86b"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_david.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "390b92c6db37c39aef2ead79a5d8c5cf71eea122b7b14f3b68bebb20b10d489c"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_david_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "739113e42b9fc39b12ac3cdc33aca384d6a3ddd8661c6d25b9178dfd1ffa37ab"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_eight_summons.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "05406f0dd0573eaf4378e38a59275713b9fa7fac6d8bf863d60b939ccb8108b3"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_eight_summons_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "6c8fa408f4923c300af0322c44597a5ceb561fceaeaaa5a26af53f0bd5ed4587"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_endless_10.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "541e9ccb2c3448435a35f112a55c30ec14ca3a2d19e76ee0f360dc6055876152"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_endless_10_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "9e576acba91762a5d1eb78386b4a66238863f57c75705000a0a707f22a039a00"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_endless_110.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "8ec41f8ebdd44725be9a7e2eb97336a9fe39a4e3baa000b80610ce2b2397c983"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_endless_110_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "dc4c297845ab170253fd9cd51e677d795c1eedf0f25a748ddf791c096048f289"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_endless_130.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "4532e1645ca0fae1b89f4327c806f0788df5dd62e5b7a31fe52d940967d4f53c"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_endless_130_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "c10cbd741107435b54e666dea4fc60f87d4574ee82cb66cd1b40f2fa3680d94f"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_endless_50.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "c9fbea56023fe4760393cce61d11513062b52d29b9777cefde933959826cce96"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_endless_50_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "d3a57e5b3d28f53dbf0a1d8b8e711dbfa74d45470f4973acd9cbdf4244b81ce8"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_endless_70.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "8ac2242c411f0752ac6e1477ec4b5c05fa714a2fa77438821be79013b603c014"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_endless_70_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "6253a67066114cb585d8d72bb5dc0f08ec0da4dbd8514579bcac53616875f79d"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_endless_90.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "7fd32d11f9e8a80c64af9e60fcc983efa99dbc02f6dda09ea72d7812215f40a8"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_endless_90_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "4dc01a84c5dfd1da128a06e0279a008be940b5b8d0bab8125b51499bc7f5e92d"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_endless_all_abyss.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "ea109cc506322ecc8e7c32d0155f59e4e0786750b6d8827c11c9a62efcbf84ad"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_endless_all_abyss_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "d4e250bb4f6d47d20f22fba7379b97c3543904504c1a7eb008d6c34d6a165a56"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_first_clear.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "b51e3cfc220e0828de127e06b95402fba9ccb988d8e97bfd8a74da36d60d4219"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_first_clear_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "6a589b3044b1d5e3267c7efee5bbf02a409633055ca03c257530819775030e0a"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_first_judgement_loss.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "411bec187957c52635541d7f392627d7167641628cde619339b9cef4cf1e892e"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_first_judgement_loss_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "73bcfbf05f404a2271efc88ad74b263bb66797c0598ffb9d6f958541559d6c4d"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_first_win.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "2819e99de1ded9894a5266deebe66c150d47c013b8d1f651bd3878a89ed7c9d4"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_first_win_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "5a5fd338eee56dbeb2f68f0dea698db1c83c2d0a2f71f7cdbdefe173db1c8bee"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_five_rank3.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "23a2e8ddc6aa0c76ec233d8c206c47d3469a13f34932f6a422e1b17f73cc2126"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_five_rank3_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "abb260a0a680c7ff9a8fa25d0ed8d5b41c69ce65d5d688ae254f214b5a194930"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_four_lines.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "32455370dbd3c1486173c8fe58134f14a3a750fa647c1711e708350870ba5b5d"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_four_lines_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "50cf65c5669dd97e83924bcfedb0bc1414a8862d268b5a3da2d987cbad502686"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_gold_10000.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "16b14d16850ec63491a09dd89ee57ca2fc783133874bb6ebf701fe975bcc6109"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_gold_10000_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "ced7c6a5f59e3ae16ab28ccf139b32e9858485b456841c3b51314fa708abb478"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_hard_s1.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "e528ed844d01c657fd3dec52f1cf0987da07f8f28358aa6f438854647587c91a"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_hard_s1_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "97b1e50e6761aaf5b1220b77fa1f9f9ce14a714ba8e83ae11f48ad18d9a89a17"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_hard_s2.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "1586eb2ce5527f4c2f0b406a1535acb4df1c07be1656f000e45fcdddfdf72fdb"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_hard_s2_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "06e1f49cee2464b288102f664f86b18d8d6a527622b1ae7da133d10fbad9ad7c"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_hard_s3.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "d89db79cbc173482c1337a20cf12b50983d16bdf0f48f84e699bd09b986dfed1"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_hard_s3_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "f90c0bf1511be0066669321a317377860fd02dcf04365fa55926a9e5c3d57432"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_hard_s4.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "af0dcd6a8223a7b3040557db32578c48f61d3c69eee8af654f7927febc036870"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_hard_s4_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "685152b1b293ee92727a6457a0956d4543bb44d1ce528dd93891dcbf9403fc21"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_hard_s5.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "b6db3d8c04c93e65126aebf5929095f74480ba3c0b96815edc7b431e82d73918"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_hard_s5_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "d783e48621b2f3c87cc904675f7e186d52e309ffd2790cae3d1ac41bc09d0f0c"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_hard_s6.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "c40b86cd5d9e9789130edb0def075851f5fbf8da6e2a88a943d66f1921efeb4b"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_hard_s6_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "de3fb5b7568295173becd8adb074881a3efab25547ed01ad5732500319a7022d"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_imprint.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "8315fe147a61c925c55b481fbe9c7b2cfa6c658de78aca3adbf2f09a901539fb"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_imprint_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "92a69a62ed583988cf8fda06b085704aa5423f0a9ed6792e72620d7b00789b69"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_jackpot.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "167fc83e978768f876642a4e986825cc4fd57f23e211cd792713f6e6bb7f5f6d"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_jackpot_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "4034e86eb6e1b6a157e664aca4cb40e452709b91427a6e546ced14d6ac0dbc82"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_jokers_2.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "bd7b28b5fbee4933368f9491c99ffeff839f43fa23ffeb6e9d59edf70d94e942"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_jokers_2_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "17897c1e9800346721e3ca5588a5af2081955b2c137ff2907bc14eb56b42c9c7"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_judge_clean.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "29e34346503dfd01910aa22407c3374f279449abae1acc92e108c8288146571e"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_judge_clean_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "33c03db23ba912ecd3d62199ee0c4e6ef6d435c190ba0d3ecce3468c8ae35e7a"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_last_heart.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "5bc75c1e0c7345a9434cb943ec1861b6bcf3f7f4fc893b16ad23d051e2b870d5"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_last_heart_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "f60b0f600b3885f0e57d0c00065f99a73a0243ee33445226383f3d6856de5d8e"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_legendary.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "b5e7b3c1eb56a21e155d8fc882c43f4b54376e8be04b802b6bb2b96b5b1aa47a"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_legendary_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "26b34357fbeeaa1af583913a395862ed87a11371c12c04a4591922a24e0b659f"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_loyal.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "4dcf277ac3bd6a1a035e3c68c8cd6b4a635152cd01a0173c96b759680e851ab8"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_loyal_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "685f3fbce8c6fd1b7a14f1ac5aefb9827b253cf225201f633e0fa8838633402b"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_no_assist.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "7638533db1e6cbbc6001cf61dab202c465dabad577ba19134cd5e52cb6758b4b"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_no_assist_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "5f6f2e787c0b5d4e3817e3dcc0890538d1a2fd652f177b1923d3082d643bbbe3"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_no_base_damage.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "a4f5270e940c5163a9b150285939948a145e285ccf6ab75265713f7527c93f1a"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_no_base_damage_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "cf70c0777d01f1d0b1561b88b8393bf68cbf9719cb21beef5b354546e98a81ad"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_no_deaths.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "08aa6f21a0245191eb60b590a9b2a5644cec65bedd4b69da8251c3ef7c938aad"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_no_deaths_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "2b2be6610c81904db321805e6ac331cc777f4e16bd69f9b6ca7681790134de77"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_no_rank2.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "b22adea80816bb35ed96456d22bb3aeea548d93855dc97c7519c2a631b01a5b7"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_no_rank2_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "5731826f675b083273d479fd927c5989b32bdb26631abab3c55d2861d199240b"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_no_shop.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "cb088dee9f3be4bfc08cc733d3876fc9c8d847c952a840c0182e898485cd06f1"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_no_shop_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "1f6927fdb36a03e8a13df40dd6a147618b1ce2b3d85c0ce72cf9a9cd842f87e3"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_normal_only_boss.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "2b8f8e09d08b409c85a8ac0bce97ed769922b2dc4aae17d678c0e2c1a402a759"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_normal_only_boss_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "152030bef954ad76df639809c6180990b7d6270786e0a7b1e3b5770b9b598e0f"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_nudge_3lines.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "10a23682b7f62bb7074761a57baf3cefd3b3ca8872c1bdb9c98da1759f6f637e"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_nudge_3lines_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "6b77274f5e1bf8865635890f38ff03110c3e76cabeda3be559cdb915fce91ec3"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_play_50h.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "b9d38c575cf31e55af6b8165db80afb693c07a14a41c3324467c67b3164a0d3e"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_play_50h_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "c2748969a9c6d395ba14b687023e4dea637408944fc51f6515ffe0a8f436e65c"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_prism.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "2a442d84e868eed61b6aa75a7223c0ec02568c5e16a5e568a96002daca1aea81"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_prism_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "8587836e559bfd6cae3d81b8a0dac10fee7df4d0f670a4504f0f3d5eb29df5d6"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_pure_faction.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "9879acb170275c0342d3d1a5c33dc28f160928fe31e700931b6f0179b1d8c75a"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_pure_faction_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "11134d190f7d23168fac036dee6f436f9784b9ac0c548306b542f6494a8f0133"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_quest_30.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "4e4f714ee8bfa0d693c850e871d32fd3a4edf6f5dd94b0d1c1dde9c67ba1b0fe"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_quest_30_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "42bd0802dc245567398e0924423358adade27483c4964109802fade54de2b5ea"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_rank3.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "9eca3ab9762edecef4e03c068e9784e1dad536e1527c90e1480836fe22395161"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_rank3_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "7825138581e5cd07fdb10ed768ff005b30208d4db09f84630e367d3f40280e25"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_ranked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "e124f86f80ae039368b8fe58d6614a97d00c50b1e05cc48070e784a79f8d7967"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_ranked_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "dd5a8e8777be129c13c95cd4122ab78d8684bfda3c60540ebb499c083752fc8a"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_runs_100.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "365db67274eedcf3b94a1dd74171a47cb034ebdcb1cc7d617803c73b1bb54068"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_runs_100_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "5575befd943f877272c8d4964844e198ecc4b5d23579ac1a66b2176981e91fb3"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_solo_win.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "c5abe74d2343c5e1212e5a0d3f0e716ed021abbb9be9f2f0cd1ab0b9c7b717fd"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_solo_win_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "6883fb589485c251bdde01c8760b8aa366d2003a28c680760dc692847f861980"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_speedrun.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "b8a3e99532c00da052e8dc787f61566f8024ef80ad9dddba7f966099cf138cdb"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_speedrun_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "df50e4832b80b2345ddbea333bbade3e39d6e62e5e9f2a9dc44b42ecf7710fa6"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_stone.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "c8a2883a7347f4d24aaaabf33814074651d84c122305ca34d5b302487b32f3e0"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_stone_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "45d8b9b3028d775c369a80b2310412f4adccb503114f401d0865e116815fea03"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_synergy_all.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "27770244f87330d8b725733e376b410d29ac09985236c59401adf8c189e6e10e"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_synergy_all_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "feaaf65b05c4427fb0cf24f5d792a49ab806e264c25f29a6c44c749a47c82adf"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_synergy_max.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "b08317f914c9875e4eb1d24a459791a9c1ecd68877db37797b872ac8494257cb"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_synergy_max_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "3359a6f22157fd0b94739ae0609871a24c67ae0e485030f523fb5256b7d4005d"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_three_units.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "66bcc19a883f93bccf3e95c871c38ba9225d939a2374d6b79105b608bcd99c92"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_three_units_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "0a2bc6e0838693a10b7ac8f88c1cc9a1ac4de00e09bbade8524cd94fe88ebdca"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_upgrade_30.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "0f162f631f33c0567f46a15303eb3946e4a0c4ba5750ec7c6797e140e6e931eb"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_upgrade_30_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "03e4700bdda7c29cadf4971ccd2b76e3ac0b4fdce37ae5385ffeffe6506e547f"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_upgrade_all.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "45311d1d3d29bc627ccb221a8dc3a72d9261beb2b58b4312e026008a0c1374f5"
+  },
+  {
+    "path": "src/sprites/icons/achievements/ach_upgrade_all_locked.png",
+    "width": 24,
+    "height": 24,
+    "sha256": "bbb18fcd7d3f080c60bb98842a0b0a80700a480baa2fa2147fc3ce935fc3faa2"
+  },
+  {
+    "path": "src/sprites/icons/achievements/done_check.png",
+    "width": 11,
+    "height": 9,
+    "sha256": "c01117c27291806d7d06edd13b478df51eb4ab8330882b4106eae20cb0c67427"
+  },
+  {
+    "path": "src/sprites/icons/achievements/glyph_check.png",
+    "width": 22,
+    "height": 14,
+    "sha256": "87b8402e37a12c8b00c5042d9261c9fd28d56e950629637ab8bdd59afb15a5fc"
+  },
+  {
+    "path": "src/sprites/icons/achievements/glyph_crown.png",
+    "width": 24,
+    "height": 14,
+    "sha256": "40e8d0c423548dc0a2d2bc133958d0e3558bd43861119e4785f035c8b5700488"
+  },
+  {
+    "path": "src/sprites/icons/achievements/glyph_endless.png",
+    "width": 26,
+    "height": 12,
+    "sha256": "bf7f173ea2861daa45778c34ce03f792671ba7237ae44bc03fb613e28aab11f9"
+  },
+  {
+    "path": "src/sprites/icons/achievements/glyph_enemies.png",
+    "width": 20,
+    "height": 22,
+    "sha256": "846f11cf62d66025bc15d0f9d0bc0b1fc76a282768b2032c886122f0f098e072"
+  },
+  {
+    "path": "src/sprites/icons/achievements/glyph_stage1.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "a48be5b323b7078a8659470da4ef75bf1c1af880654636d9872e3705507dd971"
+  },
+  {
+    "path": "src/sprites/icons/achievements/glyph_stage2.png",
+    "width": 16,
+    "height": 12,
+    "sha256": "7701bbe524315a717f58041b39ab0a57af22234d919de7939098c88276648e60"
+  },
+  {
+    "path": "src/sprites/icons/achievements/glyph_stage3.png",
+    "width": 14,
+    "height": 16,
+    "sha256": "aa2fdab4fdfab76ee270d6c1c0d431f40742980149cbf69addccfd64eaa97932"
+  },
+  {
+    "path": "src/sprites/icons/achievements/glyph_stage4.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "dc61767a41e2fa08cf81e29fffacdcb375171608bfeb3a447493ae47630d783b"
+  },
+  {
+    "path": "src/sprites/icons/achievements/glyph_stage5.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "f773cb1bdf6d20dd24989de8bf36ae5c41094d9e1b4543515e9c62dc91dd1730"
+  },
+  {
+    "path": "src/sprites/icons/achievements/glyph_stage6.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "60788cc6a30e93d935645cbfff21fd8dfd799f5045ab1a312157b3de8b34e918"
+  },
+  {
+    "path": "src/sprites/icons/achievements/glyph_swords.png",
+    "width": 22,
+    "height": 20,
+    "sha256": "31e34260d70b632167a3953b2d05824b1cf6622043792aa8894c351bfd522110"
+  },
+  {
+    "path": "src/sprites/icons/achievements/header_medal.png",
+    "width": 10,
+    "height": 14,
+    "sha256": "934e06bba4289ec77adad489b9cd0f787b09d4fb304d75ffaeed9ca546136c3d"
+  },
+  {
+    "path": "src/sprites/icons/battlefieldicons/star.png",
+    "width": 22,
+    "height": 24,
+    "sha256": "898fb06d964a403948178041d5f49692ca5c3a25a09833fa2abcbdb7e32a5959"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/01attackup.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "c83ba2bcd81078d62dd879ae3c02f8a0209c33e3cf691f9619622948633ac4f6"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/02hpup.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "d6e901a4e87bcbd39031a6d1f728792f05c0bb29526a88cbfd0e66a710c38d81"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/03aspdup.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "91c5baa578ccc245b20f0b73cef2b91d610335747eb5e3f63ab36b009cc3c126"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/04firsthit.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "5c57dd8dab35aa3231fd9349baf05852997abc129616995d13fa817dcfae38a0"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/05lasthit.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "2605b42c8d2cfc2c3f3d7d4521375ebd05922e097d6119d285e574c3432f9a4a"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/06killhaste.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "3e9a5d18db2596572a89012d7eec0336607b95afeb6560ec1fe72306e67c6fc9"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/07survive.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "2980f75f297422df940a8529c4be385c503d50d4b159c07d8fc441724d3fe24c"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/08berserk.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "cc95420f23913add20d65883b63aee6e66e40798db8a94b1af34e139f09bdc8a"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/09bloodrage.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "2f17b78007e9760bf3d98a8e4be41407368e1271f1b84409451734fd955de09a"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/10battlefervor.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "720eecb1e7f50e39178f7c23b568c7e52131768090106cfc3a341bc775916f36"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/11allydeath.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "fc1dfc3d28120406e726ea4884eb5612052731ba1551feb1317b82dc0aaa0e07"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/12concentrate.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "a49fcb80463312eb3a4a49c85fb1bae8c901021522bb9dbf15937cf04a6edb64"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/13jungsu.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "2b8d1eb0ccd4d3a0b72eb673ca7d975421b053128faa2c1c705cf3b05f9c67e6"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/14slotsplus.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "6eb3be71cc26083326572c674573dc2bcff90f2db45c2984d1f25fb06efa9239"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/15combatshift.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "c2e452f5536df77012e0fc0d04e03e3439a1c50ab057b3e03948f95ff88bd688"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/16victoryfeast.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "fe6e5afb4dfd3e42098c4bed7fa336904d4af19cccd55fadaff6d23b99331258"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/17lonewolf.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "28bb3ae4d98d515a063d0dbe13ed467f141f1cfa98ce5d34afcadcc8d307d4e0"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/18gold.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "860029233a9e50d4a0ef76cb041e0a346089bbcbb18945df98d9676c49c582af"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/19baseguardian.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "a6310722dc63adc931a738562e236b506d21a09879c05b5a95f3fa538a0a7fec"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/20judgementprep.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "13974bebbb0290bb76d8f1e40fd486bfe6b993c673559bd48cb771d451dfab6f"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/21bossprep.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "f4846e299c6053d3dd6c3bd95ebaa8c8e6a0d0130073f5579554e9b1a10e5bef"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/22skillmastery.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "5723614e78e3d2b961291874d957b83d3bc07b2ad36a78f34d8c2cd951aba5d2"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/23calculatedluck.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "e78e9661ff7f5273bdab9f2ee003c9547aa8635b1fe931421ea88a62f4bce166"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/24combatexperience.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "9d64c38f7f000a3ea058b697d07dc09e4411153bb0dbda828b164f4459bfb857"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/25predatoryinstinct.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "e8b968c67c3b16e0e32ec69d393fcfa81abf8435dacd1788390747b7b9488a39"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/26versatile.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "2f4942f57e7e8990b91d7cab701f22c308d05018293d33506ec35cf950564263"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/27opportunitystrikes.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "75e36f12fa69f40c6c841969ff9e74c3a4bb07a0e6fb490b77c524505be0c02a"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/28rapidstrikes.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "48b4e59bdecaa4e66f562292e2aa2fdcdfa989c86c78f9d52ee11e2132ab4dd9"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/29anchoredstance.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "20b12fd71ea7a186c9a15faf6883e26cce47ee4e71e9bc0db0133ab59930f08a"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/30chaincasting.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "ecc2abbc0e2755df0eac6e54157fa23ab8e73f56e6f70928ef14a75baf0f1da4"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/31bounty.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "cb73ebb92b1ed54b1c94da2cfe545197c57cf1f89ce196e0c2e08a26202c0f8f"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/32heavyweight.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "8649309bb914a231caa8fabcb796b8ea363bb8d45d78b3ab5d1ba7fd2843588e"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/01 Twisted Bell.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "9dc2d6eab8e12c3a4f6bb0d2aeb299c9f394311eb17bb47908fab8ecab7f8b57"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/02 Double Ledger.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "dbdaa0a6dcf08e9fe76a9672c6dadf6696991084389619274c0c88f3e21c86d4"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/03 Twin Cherries.png",
+    "width": 36,
+    "height": 36,
+    "sha256": "c1b3b9100202381bd3d77dd825593a394cb103aede14c9bef915273987d545d0"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/04 Ban Stamp.png",
+    "width": 36,
+    "height": 36,
+    "sha256": "02a9a08f139f8114a9136294d2483bd23bde3f6aeb21c184afff803b0ba5272c"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/05 Coin Sack.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "dba5e7be365d2cbd1b607b93a8d2de4eb501cde254237a15288a71cfcc396aac"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/06 Lucky Nail.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "3de50578b4e9a3ed8b8634c35abafcd8567c57c75f8f7b9c001bdc55aa0395b5"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/07 X2.png",
+    "width": 38,
+    "height": 34,
+    "sha256": "f56e599b230acc44b0481ef8ec9edcb9cfa1b60e1ab4858b684bfff679250e64"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/08 Echo Mirror.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b925820293ba1fc822fcf1a383ba79c070c0815252a9fb9751e7570b883c3ef2"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/09 Greedy Tail.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "bc4c1a52322fc34de874d895c09a9a1e2a1fe99ae868b28b6c3bec7e3edc5726"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/10 Merc Contract.png",
+    "width": 34,
+    "height": 34,
+    "sha256": "7d2fa5079ff3de64670479496ab80f9e844253bb92f9a3c68ec293645ae5ae6a"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/11 Nutrient Leaf.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "246d9c04edbf8acc547e13e6ceb54b72c2b1493a1efdd12241fb96535b473fe3"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/12 Old Crown.png",
+    "width": 36,
+    "height": 36,
+    "sha256": "bd6026f25c8e0db6ebac28c53e55679871cba4fb90179d0fbb4b621ee528fcb6"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/13 Joker Seed.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "7f657242a3292cf6b5bb3c50993df1aa889051925c6cd5c60eacdf047bef8a53"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/14 Torn Note.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4d5eafcc0f93fd9afd43f5283a9532824a3419198db535e834bf257ca2b9af74"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/15 Bloodline Seal.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "90a2df9994ac66d9422b1b6a090eb99664fbe597f4d3ad2965a9388838f06375"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/16 Rewind Clock.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c288fc15062805aa9e8f992b7d058165e17e77f0d5f48aa0a05ea8ebf4b02328"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/17 Copycap.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "66ebb9566c5330c3917f29670940bb8d9db7ed8d42ca361d9dae4f86f11947c6"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/18 Echo Lantern.png",
+    "width": 33,
+    "height": 32,
+    "sha256": "6353f848b25555be8662c5f4d56b3fb26143ad5bbc61ff32605e811834b611fe"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/19 Black Note.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "427e09763e94dd055d65e6384078666042f9bdac99f90f96c79a62e8f8456eac"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/20 Resonant Anvil.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "fb80c8971f5412d9c16413378cb3a157939438333ece441def50b9df7226aa04"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/21 Crooked Fang.png",
+    "width": 36,
+    "height": 36,
+    "sha256": "d1158362a5b76c0475481d3d1ebcfcdb9ebdafb3ad3c9f86819ea551b24b9f94"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/22 Wildcard.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "3494dd828dd989f68f8309f4b2c6d932e4b22fa1ea6141c8f5857b3cc484868a"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/23 Golden Lever.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "af5854f82f83a5e3e3791afc6dfb0d90b359fc8f793fba2ebc1003f02eb44677"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/24 Magic Lamp.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b198b4e73457ec3cc938ac1bf46fb82c41ea1b3e32b68f592577b0a2eb903cc0"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/25 Trickster’s Cube.png",
+    "width": 32,
+    "height": 34,
+    "sha256": "1edb9f1b40f9c1c87dcdcb0d7ce25d1bb6436a7d390583fee6f16d7e55a3d737"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/26 Hammer of Fate.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c918fe12f9f40a901d8d9e105af1f324cef7862a01ebd51581b790c500eea208"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/27 Witch’s Torch.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ed21e28e42160c60cb0f2173917d14e84c5739950db142d6b3ad8cff48fbac60"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/28 Chalice of Greed.png",
+    "width": 32,
+    "height": 33,
+    "sha256": "6d72b696515464525f178847f901bbe7e0d55db8243118140cb2a441c93ffe5f"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/29 Joker’s Grin.png",
+    "width": 32,
+    "height": 34,
+    "sha256": "7a694ffac066a5829433f1577538a8954ed44e5165ad6120baae5a13b34b7f51"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/30 Four-Leaf Clover.png",
+    "width": 36,
+    "height": 36,
+    "sha256": "56129d846fc21d91942b01a7af7f52a633f835fc32b68b852cf5f198d8febf3d"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/31 Gold Tooth.png",
+    "width": 36,
+    "height": 36,
+    "sha256": "09c36263b246b0b38b529607e4812666aae024a62d47a5d9d4fa2ae4e36bbf2e"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/32 Echo Shell.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ccdc07304247758dcdd8fb517f700ead4846ec4bf8b02073220fe9ac9025bc34"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/33 Resonoscope.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4784ace11a65f68dcc117ff6dadd81e3e7ebadd02f98f0919a3c7df7b6d59e51"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/34 Spare Battery.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "660ad8fe567c27cd7c6894c7a7ad4555fa5484382ec84cb0c97633face3d9812"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/35 Rebound Axis.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "a36b6c37f486d2a9852d2f214587bc45b14e3c0f9a7f29d47613f61f37f67ef9"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/36 Reverse Axis.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "5479985068d12172d7e6988f9b7fa54105ca23b34ed139ad84b8d57713382250"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/37 Cycle Bell.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "f2b8693ffc133c5a2c1662f4579e6be47bafb0fd293c42c08dea5753d796f929"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/38 Greedy Pearl.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "22e033db2606a0433ba0e9101f0c7a290ce709ed1f0ee1101ff3829412afc344"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/39 Jester's Candle.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "01fe25026ced118ecf93664646acf63be51d519cfe886bdadd57c8929d0c202b"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/40 Golden Crest.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "5058542aa1d56d4afaba631a6aa4e244a75eb34db2a15465582cbd75b9bb139b"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/41 Hot Chili.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "665d5918d551adbc3550f794cc078259b284acfe34fe52d9a919763bca06900d"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/42 Oracle Hand Mirror.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "f5f3990eaf82fc5298b8f6a0703c509c1fc785bbb07be583b2da798716cb199f"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/43 Blast Cart.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "47577ec646804c8322f918504d9a4707176fa84fcaa67136865091acbf23deab"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/44 Updraft Feather.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4700c0a4664cceb4d84ba2e1ae87816c4f14dcd8f87cc04fd1e6e0d31ec02650"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/45 Spore Shroom.png",
+    "width": 36,
+    "height": 36,
+    "sha256": "05f74a36861f0d13955255b3295a5866b02ee70e114ea51c5a5eb148eb27ffa3"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/46 Arsonist's Lighter.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b49ba38b50b0370e99815ed08c59f786605955358a7bb90a4e1c8e1dcdfcbbd0"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/47 Powder Keg.png",
+    "width": 36,
+    "height": 36,
+    "sha256": "12ade206286746c935505b50f60fdcbe19c86438bf10411af0da4cb6b28e586f"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/core icons/48 Burstberry.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4160445cc9742e43442d220e20ae58f3cf7713f06f08f3bddede7c0a3d7da292"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/01 Sturdy Fist.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ef6e12aa5f4c1bd209ce1d9cb1073e67fda6320dc7fd547c4da28069957f5c3d"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/02 Sturdy Shield.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "7091c03fb67527b1e37e28d6cd8a17fdd3294a9845b0e14d8a4a2290d9987dfb"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/03 First Aid.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "91d6f4825e7078a315eac1a3d2b7e1cdf75acda62fe266e8d69172e1f9ea9a69"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/04 Broken Shield.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "827ab9531f8bfe060886b63cd4d09577643a6e9ed1cfb9dace6a3e7836c3743d"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/05 Hunter’s Lens.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "a15bd75656f8723567484f4ed0e2993bf38cdf99c25bd1dc329aebe1e448a78f"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/06 Frontline Armor.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b84ed55bb75267846cd4b61fba5ee26a766cee9b3ab99f3b48c1bee96834d343"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/07 Dust Cloak.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "06ac34b3a8e3d3c4678c8cfe7cdadbcafed30475d81b535e7009bf557c7eaf7a"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/08 Cursed Mushroom.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "06d16c6d0d5520b4969bfa42fa1fe6ac30c38b790e50d43179ba37e9b4a3545e"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/09 Vanguard Drum.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ea8507c880fa65ef6c6f27fbac539a340212d62939d9753e7d0fa9ad0c1eb588"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/10 Ankle Trap.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "dc5290944ca2f1ee63e1bf9c546b0a4dc11f875a243fd077c1298560fe4d2f30"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/11 Healing Spring.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "1fc58eed278daea5eb1942181b2733f3065b79d60ddd2e86433bdba877c789d8"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/12 Gate Net.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c6a77b251ed496d35336e1d0039b6e93029a86eb2c4d9d429d84bc55e7cbc649"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/14 Oath Helm.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "048da16e9f5d383185e4210c85020bf3a12ddac0ef526d03fccabb5d07af52f7"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/15 Scatter Scope.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b4d9e8787a4ff3f32d27b226da76e84a7e22a3ebcd7b2f0897a866ed45584314"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/16 Solitary Oath.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "69957877a29d85751b4773c76a3f0bf4b04858048ec2f75a00367bbccaf8b855"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/17 Ricochet Stone.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "9b9881c60fdffc80d2c1111b1dce8ebbcc35c475b81c20f9a33152784fb80ec9"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/18 Tense String.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "0844b49c31a83a9b3bfe51b3579d2c27512595bb70324a2a183dffe48c4e4ed8"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/20 Command Banner.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "151afd71aa0f8ea4c2273685925ed53ce9b349afd90ea152f402cbfcb8ba672b"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/23 Overflowing Chalice.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "0533d07d7a7c10da6c4dabba50a6b4f02a977ba4d844dcfff22b9e50b9c34a81"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/24 Guardian Totem.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "7dee6fa9085360ae2ecd7276e6bb26ece127428482957fc23086ef5b6b913110"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/25 Guardian Blades.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "f1648a8884a9d88dfdb31e7ed025dcb9ff4b10926f5decfffd415a198c1b38be"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/27 Tunnel.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "f58162bb9031a446b754a73c2bd26f0f30958ecdc80f431f13b1c736eac2e741"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/28 Reaper’s Hourglass.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "26ba16d6cb920709866c5d800d7b93a036fa574bf8f7fcd0fa850db48d3f3213"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/29 Wooden Watchtower.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "7c0507554bdf53c619a88586c73d1dc2e97450cbb5ca141eeb6cb78fe3676fba"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/31 Warrior Manual.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "e0031f2526fa6bac5cc1b9d543ab5bfe85ae98583c7b3e5ca12c24ab105255e8"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/32 Archer Manual.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "926e53b795f7a239bd8175cbffb2990cbc277b229944159b37980384cb1370c2"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/33 Spearman Manual.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "22afc274eda67a7585c62ade821b50a3ec163eaffcd35df7edd286525bfbf9a8"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/34 Mage Manual.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "5047df3b5b70f8d8e525ebf99a4ef76b52eefc992825a8a111a047f0d0cdd4f3"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/35 Cavalry Manual.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4e81827a0d1d764043abe8a97c7524abb391a8677437b90bc5ea1862fc9c1614"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/36 Duelist Manual.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "88093ca160cb4d83bb8bfe8c4417073396b49e8cc14dcfc3b16e6071e011a410"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/37 Shield Manual.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b0bf81f5e4043c0ccbbe6485e7118d88ed566689f2005a726cc0fcee41105d57"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/38 Rapid Fire Manual.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ada7e1598a29d78cefeed5e599bfb4dd09251d9bace7359b159460943fe6bfce"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/40 Magic Circle.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c62e3da97cefc149dc14f64d9fb4a376cc63cc006e4dd2be146204e90e18cf17"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/44 Necklace of Unity.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "bbe35ac915c6d742b02652e3e4fddca157b0ef02ffef756af5083cf6ba4de296"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/45 Peddler’s Pack.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "e6fa6e9789cd1ab9cdbce7b384edaf67ca7fc91f331560b2ae4313964d09dd8b"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/48 Burning Heart.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "0adc0018bea7c9bb5719dd67b9c39d79b32918968ba9a015ebf76632f8066f7b"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/49 Rockfall.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b1f7ac609b1ff4215c99a85541251babcafccb32dd6ac88ce7454d98f5ea70fa"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/50 Escape Cloak.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "e97b831320bb3e420c3e75e3b7513218b493c08a805f52c6949fd483167d67d5"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/51 Decoy Dummy.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "11313671e0bcbdfefa31577fff7006714a6ea4219dbdeb73424d9571eddd9c80"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/52 Branching Bloom.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "340dbaa64d03ac37a30cb5dbcf2bb59d8d0b85069f42763ff9e91d5ca7c84889"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/53 Hunting Mask.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "399ae4f154ba7cd09f9097fc4d5cba0a5b3f7e9160909f1e66814ad63a059e16"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/54 Guardian Golem.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "e71aacd9c6d6dac75cf375b274427e077be298a345ffdf2c242b9c6d83c7354e"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/55 Pursuit Wedge.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "42d8e41018934958a0dea56d4fe2b8e028c6a7328c8899739210f9de80c33030"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/56 Spitecap.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "f3b2fb844152a0a9956331540b6e3e2d5c9fe2a2a7161d53993b8b3e73560ecb"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/57 Crossfire Flare.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "288c5a2c6052d24f5fb23e694767f54a2c156df70653ae0e7649815a9ffcb268"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/58 Eye of Confusion.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "d0dfa54ddf145fda2f9d5219dfecc8613a498eb043b12517e3e36bb0e1f11767"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/59 Antidote Fruit.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "2ea456aac7b7b93727e0fc5806ff2a841229b4a45e11302b2cadbd70fcb03021"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/60 Retaliation Sigil.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "be2d1e20078f293fc7aa2933b7201198f3ed69f74cb334455ba0c55496fbb59a"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/61 Rusty Blade.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "20832cd0488da7b048b9397644e29a4f982fdfb9fa4aaf93b32defef6b52a22d"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/64 Spiked Buckler.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "426aa1512724c17f6d9f97dfbb2cc87b471682a528effebab276e0e4f5f3b633"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/65 Broken Piper Mask.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "8b46649e7eee16d28bf2c44d9b72622b101ab2b2e483dac1c552b253a9a39bd9"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/66 Wasteland Camel.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "3207fde3a8a0fafcb8bc136901967b1bda682dc79bbcd40a777e775e78437cac"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/67 Hardening Powder.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "8e710be3b86b9bb04be0d91540db00f137f1a96610aa871c249415070b15e30e"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/68 Mud Armor.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "1020ea2a2f1f3dc5ebd4c93b638110c36674264bec1f1afdb0bf456b8cdcdb92"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/70 Ancient Boomerang.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c55433a10660d23a21f163fda2a29c3e429fdf4a320ffca7d48e4b48551b321c"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/72 Drowned Scepter.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "e3db5c636135b2f47ba8006e14ac8e238b1749aedf3b00c9f0ea6c7ed7e7c6e6"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/75 Brimstone Gust.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "8acf47649acfcbdd1687728d75241c6d9fccb9af0c229c48e97b1b4db673785e"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/76 Demon Pact.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "5e76f4e808724fa4991719339f3d0ef778f88649f90666a8c97b88ecf204d37a"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/78 Blast Shield.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "185297389fc1ebd79b781ff6c43a34afd76eb9e06eb59b30362814d032c191ec"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/79 Magnet Boots.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "168b3d089d4458f5d45367eb0e9ede64ca300e20fe984379ff10ac05e8d18d9c"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/82 Gale Sword.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "dda3c7005f7d17ead7859c39b20552bbb85b74dd08e8e921513e30183d57d89c"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/83 Dark Hood.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "de7d2100394ed786fbf26044b2427a426ec4cadd08c9a8247155b2adfd9f0b83"
+  },
+  {
+    "path": "src/sprites/icons/relics icon/item icons/84 Rift Star.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "71393f23f2d23830ae2ef1615db69fc89da04f5ac604157fbb9974874c3ea24e"
+  },
+  {
+    "path": "src/sprites/icons/skills/01GuardStance.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "d11a8c980db9d5b1c94bd046bcafe99b218a8e44b2305da444e45d9abf424ae7"
+  },
+  {
+    "path": "src/sprites/icons/skills/02CounterStance.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4df0f4e6867af84be11393316e71a9f672c592e79dd9629e149d2cadefddf01f"
+  },
+  {
+    "path": "src/sprites/icons/skills/03BladeWave.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "d41de85dcd27596dc1adefd4a8a483f0b714d1c14d32da70b7d27b1147f7a40f"
+  },
+  {
+    "path": "src/sprites/icons/skills/04StormBlade.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "d1c8a247b3e122bf6f1c549c54bc01d8c43c8f25a61af1ad3d0986d1133eeb91"
+  },
+  {
+    "path": "src/sprites/icons/skills/05Multishot.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "69c01579ea5e1cac1d0bbfabb430390f56bb6ac056ab396720d4870d2cabd232"
+  },
+  {
+    "path": "src/sprites/icons/skills/06TripleShot.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "1f4147c608bcfc4b5163fffab5dd4ed1d0c55de40b8f034c2c65cc2604a6744b"
+  },
+  {
+    "path": "src/sprites/icons/skills/07PrecisionShot.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "881ab20eec2d5e63a27081cdbcbaed26c097840548e6b35988e03643becf54a9"
+  },
+  {
+    "path": "src/sprites/icons/skills/08Headshot.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "dfc68961fa6385ae125f8eb7a45376e68cfa03b96a63d6ebb35e134f3f47cd05"
+  },
+  {
+    "path": "src/sprites/icons/skills/09DownStrike.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4537c4f76e88139cdccf59146e19da3263e5f98ae7039953ce05762c2f1d8dcf"
+  },
+  {
+    "path": "src/sprites/icons/skills/100GuardianSwordfall.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "56c2572cd8768ffbc33aab6dd900b20470de64b2fd1d385aca1033fe6213bdb2"
+  },
+  {
+    "path": "src/sprites/icons/skills/101GrailSwordfall.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ac9b2a3f628ab09628b4d3771e3c1d58684310f37510f090b1a47ac0c2472911"
+  },
+  {
+    "path": "src/sprites/icons/skills/102CelestialRescue.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "da556eff5c6764efabc532cb61793eec9327e884c75dd3eecf0f0b4a24c48a2b"
+  },
+  {
+    "path": "src/sprites/icons/skills/103CelestialRescue.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c0a3a7eebcf25fde61874a7d5e2aeecbe35a034bdea59a9863eaa425b6ef859c"
+  },
+  {
+    "path": "src/sprites/icons/skills/104ChainSnipe.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "2a306cbe052714134e1aed19c13a42f2e82094f7cdb1705fc9a433ce5f4823ff"
+  },
+  {
+    "path": "src/sprites/icons/skills/105EclipseSnipe.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "418dc8058289d4901a50ab59602c8fca25caf80f4a251871cf2ca2f10e4b56b8"
+  },
+  {
+    "path": "src/sprites/icons/skills/106RiftArsenal.png",
+    "width": 30,
+    "height": 30,
+    "sha256": "bf0379401cbc19e75f60d2093b535722c7b8f92fc6932f3d9a04a7722e8a9b14"
+  },
+  {
+    "path": "src/sprites/icons/skills/107CelestialArsenal.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "5e6f2dbc6a13e610115f4e578c8612eb6b872793e1f93e7f6733ed76e5497c54"
+  },
+  {
+    "path": "src/sprites/icons/skills/108LanceExtension.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "f0b513bc5be157cbddea4950670ff2b9ed2cacd67823883b39967eae41250429"
+  },
+  {
+    "path": "src/sprites/icons/skills/109PeerlessSpear.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "e583b37037c6db3a74a5088b67f8e38d2571e99b00078f1940f5a227afbdcd4d"
+  },
+  {
+    "path": "src/sprites/icons/skills/10ImpactStrike.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "f14afab05280d6d36c9ac1672169029f0e3eabc3772940059347d7ff170ab4be"
+  },
+  {
+    "path": "src/sprites/icons/skills/110SpellEcho.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "d247901895d75a3cd6095548d90a60cfa099d4f2832c1b394749907339d49a2b"
+  },
+  {
+    "path": "src/sprites/icons/skills/111PropheticMirror.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "e5a690481d47e3fcd75a6564cf0951788766973db9fd83f60793673df3ed689a"
+  },
+  {
+    "path": "src/sprites/icons/skills/112CalloftheDead.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "8c951389675fce55de310a1e25053630e2151b329368863301455c729c0e86c7"
+  },
+  {
+    "path": "src/sprites/icons/skills/113LegionOfTheDead.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "75119792f124b82fbabf5c444443b4e38f83ce1aaf7996410f56e77d99c8cd3e"
+  },
+  {
+    "path": "src/sprites/icons/skills/114BramblePrison.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "18e4b1644461378f1b4b16a2a545a00e16d39534aade6cc45bd1e4644d7d4616"
+  },
+  {
+    "path": "src/sprites/icons/skills/115ElderwoodPrison.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "3ba1d48c7fbbdab105d752e1502c5d7fab636eb36a6a559749c7ed67d0f845ff"
+  },
+  {
+    "path": "src/sprites/icons/skills/116DimensionalDuel.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "93de0050679aaeb543136976537879f9c4ae7caa9f4804bd44635fe872beead8"
+  },
+  {
+    "path": "src/sprites/icons/skills/117TemporalAssault.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "19462c7482acb3eba1237224702c7c35fc5fd024e49a5bcce6c4cb0ff332b0f8"
+  },
+  {
+    "path": "src/sprites/icons/skills/118HeavensJudgment.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c1b4f2496a3b68eaf6c4386f38a648907ae007131692f40b39ad8483bfc8b7d0"
+  },
+  {
+    "path": "src/sprites/icons/skills/119AbsoluteJudgment.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "376e81678644aff1c015e3070c1075943b5a09e1859da504139a5549fb563e45"
+  },
+  {
+    "path": "src/sprites/icons/skills/11BleedingStrike.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "fd663ef86bcd2e5134a17bf255a6343e9902e91720651e91cb96705c627f6c97"
+  },
+  {
+    "path": "src/sprites/icons/skills/120RupturingDescent.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b70414cdb1384f19ad1d20d8159f8fec5afff2b902b2bed7c5355938ef033b1a"
+  },
+  {
+    "path": "src/sprites/icons/skills/121DoomResonance.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "09613a98e44497c0ef6de8b006314a4f7b174140a9e9de15580d71fdfec5fa96"
+  },
+  {
+    "path": "src/sprites/icons/skills/12SavageSlash.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c0dac0ffdce0fb6269780403d822e86f24522d620998969ed19976bf54fcea50"
+  },
+  {
+    "path": "src/sprites/icons/skills/13BloodPrice.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "e8bca7f8e64e19835bbb6cb923835df691bc0496d6375a6fff994d7b1d44412e"
+  },
+  {
+    "path": "src/sprites/icons/skills/13GroundSlam.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "22bb272e65ad7d93fd1839849339e7429aa58c01905c6ccfc59e97c27da5be95"
+  },
+  {
+    "path": "src/sprites/icons/skills/14CrushingSlam.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "a68e856ee67e33ee8455b7ab1ea497d10ec250144d99b4aa2264f366bc4ad163"
+  },
+  {
+    "path": "src/sprites/icons/skills/15ArcaneOrb.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "3d6f04210b417c79130d220c2b1020b082195c7b7d1011e661df3980611c14bf"
+  },
+  {
+    "path": "src/sprites/icons/skills/15BloodRampage.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4cfe0fbd95cb24d34b4541d9a85b7f105bcf54a98c085e27b427fc88d6bd6147"
+  },
+  {
+    "path": "src/sprites/icons/skills/16ArcaneCore.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c07edc359fd4edec8dc05dae1041909d911c20f8f8178393e99f01c98d816fa8"
+  },
+  {
+    "path": "src/sprites/icons/skills/17HealingField.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "1bae5b8e0895c017b0b7cce8615f78e9db8cd7a682ad0f148081798f147acc3a"
+  },
+  {
+    "path": "src/sprites/icons/skills/18HealingSanctuary.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ea465a0768ab0a499629ba3b68baad0b5de47e214575212ef5d6e811f0c686a5"
+  },
+  {
+    "path": "src/sprites/icons/skills/19BloodSurge.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "e1bf95e928689b993cbb16d449630d17220ae0349311384619e74d9cc379be0d"
+  },
+  {
+    "path": "src/sprites/icons/skills/20EmperorsRoar.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ac7fe72355956f5860de14932b2b7afd6b9621f6e71763bd9c37079fcb2dd6a2"
+  },
+  {
+    "path": "src/sprites/icons/skills/21PiercingThrust.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b67f3d44701146e593fe0b8f37c8346189213768a898094e920809c27f741f90"
+  },
+  {
+    "path": "src/sprites/icons/skills/22EarthCrush.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "7d9033d7129a3f938d709ae033dd7450b75ce65d5a199dc4eb73cfad5d01ca89"
+  },
+  {
+    "path": "src/sprites/icons/skills/23GuardThrust.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "45f58b239cbaea8114057d0516fbafc290c4d36a33e5ab4b0e113f841f73960a"
+  },
+  {
+    "path": "src/sprites/icons/skills/24HeavyKick.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "0f557d60b74133c3bad32e8362f28b01e59555e2cc1ca1942a8ee280b2584250"
+  },
+  {
+    "path": "src/sprites/icons/skills/25Guardblade.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "0339d1cd9dd749d53bd7c736dd36e2fd7b4aa31fb51d6910ea8e49ad00498e98"
+  },
+  {
+    "path": "src/sprites/icons/skills/26BeastKick.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "abbea32cd2aa644f62d8d948f5eb504e597653c311f1a900d594f8450d84021c"
+  },
+  {
+    "path": "src/sprites/icons/skills/27ShackleArrow.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "5aedccaf2ee8c2b82b5da671161b37c96949bc903e3be09c344e91898a7ea2ee"
+  },
+  {
+    "path": "src/sprites/icons/skills/28PiercingBullet.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "94bf561f1691c4ec105ea1e26764f251268808b342ac5be37bc4064d678cf982"
+  },
+  {
+    "path": "src/sprites/icons/skills/29GaleBow.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "e391ef501448d38b84310d8fce72ee6934480b6b20db18a5c1872f5f61c28d57"
+  },
+  {
+    "path": "src/sprites/icons/skills/30DeadlyBullet.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "f3505353ab1a833b06af0de569f34df58c5115d7ba807a9aceac33824b70ba64"
+  },
+  {
+    "path": "src/sprites/icons/skills/31GuardianChallenge.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "589e382a86167a37679a5952d1e3c5ab2613847752c3378bdd883d27428e2494"
+  },
+  {
+    "path": "src/sprites/icons/skills/32BattleCry.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "500ddffeca61ff312a398b44f253fb4c3dbe1e2328b4d0cadb657f91a4c9c356"
+  },
+  {
+    "path": "src/sprites/icons/skills/33IronwallChallenge.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "1254a4bff0269a3ae27b0bf49bde7c640c508fe08f8a76f77744d5613abf58e7"
+  },
+  {
+    "path": "src/sprites/icons/skills/34BerserkAxe.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "15e991a3041d7d98e60351677a520602e856ab06a76f045cd684588d82b060fd"
+  },
+  {
+    "path": "src/sprites/icons/skills/35AssaultGuard.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "d30e01e271eb5a6d99d161a5d8752c0ef618be7af6c9263ab3bd2173411d648a"
+  },
+  {
+    "path": "src/sprites/icons/skills/36AssaultStrike.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c6b9db9db6220e7c4f769018afc0440d6a994dd75d18cff1fe57fa8ec4c418c1"
+  },
+  {
+    "path": "src/sprites/icons/skills/37AssaultBarrier.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "dbd5d32649ef7077a9f9eecc369bffa54a8a43ab9f46df9d5d12f6381491d380"
+  },
+  {
+    "path": "src/sprites/icons/skills/38FrenziedAssault.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "8b60796a9b0e74bebb90cb90477957c04c9c718c7160a38235a2f5af66cbfe44"
+  },
+  {
+    "path": "src/sprites/icons/skills/39BindingBolt.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "42b65b1574a57139ceafa488a00492a84b72ae62a0aab3b2dcde279fd974a4f2"
+  },
+  {
+    "path": "src/sprites/icons/skills/40SavageTusk.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "cabd074b79e5f1161d7b99ded54c5a10c80d0b4ed6fe0087143b27624da866ec"
+  },
+  {
+    "path": "src/sprites/icons/skills/41BindingCircle.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "efde05a738b70a68c40335b56e56f4873e3facdfd5136a97fb561c8b54d25d8d"
+  },
+  {
+    "path": "src/sprites/icons/skills/42MountainRoar.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "545b69dc9be75d6b2c7fc71842396da2032da0fda56998d1b972cd0115f3ddfe"
+  },
+  {
+    "path": "src/sprites/icons/skills/43LifeSap.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "5769aa760ee57201cc5cd3c16a30b00d4167c6672801fba0466546227ed3622a"
+  },
+  {
+    "path": "src/sprites/icons/skills/44VoltSaw.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4bb57695dcd20ea9abece6652f9926fce97883b80641cc45ed7d86e878207f8f"
+  },
+  {
+    "path": "src/sprites/icons/skills/45RootDrain.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "2326340fe7ff3909ef4cb3d5c4f9ff7a41203424c41b3eb4304386c43d314bcc"
+  },
+  {
+    "path": "src/sprites/icons/skills/46OverloadDischarge.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "d74f7412e858fc738737a79949ee0a00e826f234a4ec4942d166e7fa8a8e9a2b"
+  },
+  {
+    "path": "src/sprites/icons/skills/47TwoFacedCard.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ea122929980dc20ab90cefc357ae1682773413e48a928415394b9e93f64c823b"
+  },
+  {
+    "path": "src/sprites/icons/skills/48Charm.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "2a94cfab80cd114d4905ab52978588df479b4c571117f25fcfe88afc625e50a8"
+  },
+  {
+    "path": "src/sprites/icons/skills/49FerretCourier.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b444e73fc6a0c2265efb28bb7abd29e7bc67b9321f95157d3b912e935cbac644"
+  },
+  {
+    "path": "src/sprites/icons/skills/50MassCharm.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ec03e4fa6ebf8d6573366fdeaf8fd3dffd6ff749b4ca2896bba141674568eaf1"
+  },
+  {
+    "path": "src/sprites/icons/skills/51FerretExpress.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "bd014fd453f647ba61f685acdcdd0baf385d3a10dc3ab4d6579c9d64a9abb640"
+  },
+  {
+    "path": "src/sprites/icons/skills/52HolyBarrier.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b8875660ba5f04b42d3e520871741d6f3a4a664d5381006662779c2b7ed211b4"
+  },
+  {
+    "path": "src/sprites/icons/skills/53FlameEruption.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "7441cfccbe84a289bab0cc4d9655d1775f8e17904f408f4601fce66f18db4cd2"
+  },
+  {
+    "path": "src/sprites/icons/skills/54GuardianOath.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "f395ee03f23399bb77a4397384e98827a6e27e134b4bd04862e89a1026ecd66e"
+  },
+  {
+    "path": "src/sprites/icons/skills/55CombustionBlast.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "5040bf89663c012ac467eaaf88d4ed30cee794e5feee16936a341b5279057f5f"
+  },
+  {
+    "path": "src/sprites/icons/skills/56SuppressiveRound.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "13dcad306f71594e9b7b3bb2afddb2990ed96d5936476b505bcae2c8322e2d6a"
+  },
+  {
+    "path": "src/sprites/icons/skills/57TimedKeg.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "3803bbee7d50d774f5752921d2bce77178e57eab9ced141c7dd68c39bbf66578"
+  },
+  {
+    "path": "src/sprites/icons/skills/58ShatterCannon.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "59b521d421539a55be13de5e93bc12f905035eaa95f34cad049a6c37fb62ba3c"
+  },
+  {
+    "path": "src/sprites/icons/skills/59ConcussionBomb.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "8a01ef0126fd2eeb7ed6347a5da0eab51c41374c18977738d879653d845a580d"
+  },
+  {
+    "path": "src/sprites/icons/skills/60BurstThrust.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ee03f5b28de07f4adda36af7d8c418fee70d676d99997ec5a5ca7a91313719b1"
+  },
+  {
+    "path": "src/sprites/icons/skills/61CollisionDrive.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "5f993d6345d4caaae6dee38678326fe19e6624b28c0e00723eb107546c05a54a"
+  },
+  {
+    "path": "src/sprites/icons/skills/62CrushingCounter.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c9b7a5c88cc355e79e0b47a9dfd724bd25d824df2c57bafe9a20d48037ba6b84"
+  },
+  {
+    "path": "src/sprites/icons/skills/63SpearCyclone.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "d623d656966b5256bb3aff5cd78469c48e41ca0688b15f5abdcaa7e21b77e2a1"
+  },
+  {
+    "path": "src/sprites/icons/skills/64CleansingWave.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "377d52c7cb394caf0e6e7ff34e7fc52ca02818ec29a6d97842e058c24bd75547"
+  },
+  {
+    "path": "src/sprites/icons/skills/65FlameCall.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "6d6605b36da4350ce93cba6cab112cc6f0bd3b75a5b590fee185f5ca379308f2"
+  },
+  {
+    "path": "src/sprites/icons/skills/66TripleTide.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "6456e571c9b0d91ea71ab5350908c8cd921e2f70e4038406e9b988b81c77d23b"
+  },
+  {
+    "path": "src/sprites/icons/skills/67FlameDescent.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "00ebabbfc71fab7c88753f4a3f2f0c0098272f911b4192cdec42def9bb97ece3"
+  },
+  {
+    "path": "src/sprites/icons/skills/68CallOfThePlains.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "92d65284dac64674cec23dc86375087b2d31aa1aee1bd0e34b84eafe1646df7e"
+  },
+  {
+    "path": "src/sprites/icons/skills/69VictorySignal.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "30b2a2dd25f8cf6c4ef21e8e0b268af3309327eee21f162cce28b832a3daceaf"
+  },
+  {
+    "path": "src/sprites/icons/skills/70WildStampede.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "1e49e9b979c341fdbc4d46a271111c3234be55d0b122510bfa1c7b7d29b4774d"
+  },
+  {
+    "path": "src/sprites/icons/skills/71WingsOfVictory.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b0b3bf2ed996312f24a570fc317f93d58e02b72aa16c5d067448a6f91210867f"
+  },
+  {
+    "path": "src/sprites/icons/skills/72CondemningStrike.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "322916a6933d97d79b70352fd866ca9b54f55a48307ce3e6c8d3a03ef0aadcb5"
+  },
+  {
+    "path": "src/sprites/icons/skills/73FrostSpike.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "7f116eee372104c85aef416570c626e7c1983be844e88b116d924c1da51bff9b"
+  },
+  {
+    "path": "src/sprites/icons/skills/74JudgmentsRadiance.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "8955a7ccc97d259cb7ac20dce81a62ffe1c3099e380b038e47b3807625a4eaf8"
+  },
+  {
+    "path": "src/sprites/icons/skills/75GlacialShatter.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "620a6993ac7200c25ad2664bc2f73109676cb77f362cb92791464ea62ee38eac"
+  },
+  {
+    "path": "src/sprites/icons/skills/76SpellbladeVortex.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b3a6f72ef43f7865af774b34a5a4329103fb6b32af7fa8dc0a7080fabd71408e"
+  },
+  {
+    "path": "src/sprites/icons/skills/77ArcaneCollapse.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "db3e3f255d67f692fc54a0bd98540dc706a110c39f852a0500e6ba438a489a8d"
+  },
+  {
+    "path": "src/sprites/icons/skills/78ShadowHarvest.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "5482bdc2ae198d6ec49d89597b2a9af56675bc7d297154b082063b9b814efc04"
+  },
+  {
+    "path": "src/sprites/icons/skills/79RuinTremor.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "aa87edf30030364d54b33e94f3eb299a86c8b61d36f6b2def7b8f974d1628c06"
+  },
+  {
+    "path": "src/sprites/icons/skills/80ArrowRain.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "f6a03b68cc560db2936f4de22214044c9d6be2fb534fc4ce4ecb979ccd7d64f0"
+  },
+  {
+    "path": "src/sprites/icons/skills/81TwilightBarrage.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "cdc398d6199f6ce3d8b2eefb74ab1488b0447cdbeb093416c3abbf19136b26f4"
+  },
+  {
+    "path": "src/sprites/icons/skills/82HollowArrow.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b77e6834bae4121e2bad5c509b5f948487a630c5bee343a2a889d750d87fa1b5"
+  },
+  {
+    "path": "src/sprites/icons/skills/83DevouringArrow.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4bbfbbcb3fa818923463860e07c2b5c64e1a3be2d1c07f88540163b48106a4b1"
+  },
+  {
+    "path": "src/sprites/icons/skills/84ChainSpear.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "cf1aacb24b9d5fb7680a0dbb12076482abc0c0182b229a8376d3ec56299aec8d"
+  },
+  {
+    "path": "src/sprites/icons/skills/85ExecutionChain.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "1860c93de9e5f7e3e76a1b4634594ad87221951e6abc921bb22a488132d492e0"
+  },
+  {
+    "path": "src/sprites/icons/skills/86SpectralRush.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "dc7e7aa1e836e28e96930ba9d95910ed823cb6a9ed0422b06ee1453f0aedb84c"
+  },
+  {
+    "path": "src/sprites/icons/skills/87SpectralReturn.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "315b41f7911f0fbe17406ca2bfe93dd44fc40e55834b2ae355af462b461835d4"
+  },
+  {
+    "path": "src/sprites/icons/skills/88AbyssalRay.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "7b7b307861b8031d3d6e6df89cc40273b02470707187208dacc7db113a22e3bd"
+  },
+  {
+    "path": "src/sprites/icons/skills/89ArcaneUnleashing.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "33859145a70b41d2549cd27181325e67216c63b5c5e672efd9236f9792b6c8cc"
+  },
+  {
+    "path": "src/sprites/icons/skills/90LifeSiphon.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4ef9bc636075e167a78fa38d9146324e0d40e7e2b4d1f8ed7508e9e5f99b13f5"
+  },
+  {
+    "path": "src/sprites/icons/skills/90SoulFeast.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "10a955f86ed3897ebeba42eb26b3bffc88c2eb7d1f8539e4a486f23b60808d98"
+  },
+  {
+    "path": "src/sprites/icons/skills/91NightmareFlurry.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4155bdd08f03b512882bfe4db353144e4b300f61ce2b76ea03d839706ce8a817"
+  },
+  {
+    "path": "src/sprites/icons/skills/92CataclysmFlurry.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "f4c3ed4aa1ad1c258fc22af2bf61f1aa59d98fec6803c4462f227eb15b6ad922"
+  },
+  {
+    "path": "src/sprites/icons/skills/93MoonlitMemory.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "21c44caf878d6cb5da3d7b235d6c6e2764b0da1d665000a8891735de41648787"
+  },
+  {
+    "path": "src/sprites/icons/skills/94CrescentRequital.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "7485cdfdafb86d8c301c5205336ecc1ed4cb12ae14243beb70ec28067612c666"
+  },
+  {
+    "path": "src/sprites/icons/skills/95ShrinkRay.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "2f8b602e39d8ef21e0621c7cd927f4a2042748899f5c7ed0b221026918bbbe6d"
+  },
+  {
+    "path": "src/sprites/icons/skills/96Titan’sGaze.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "1ab8d90e430c4ad8a6a2cdb75c0afadfcb9d388221580c4050fb2df589b8f38a"
+  },
+  {
+    "path": "src/sprites/icons/skills/97Reaper’sDance.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "a4cb55b2391e57a387311440d468bd571626132ad5020f2db67d20d0150924b2"
+  },
+  {
+    "path": "src/sprites/icons/skills/97SoulSeverance.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "d4016cdb9c92469efe7680b02ce044dc3a88109ff210845db8829c82135c2552"
+  },
+  {
+    "path": "src/sprites/icons/skills/98FlashSlash.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "63f2d48b095e11457d848b039b269a57121ac8ab357a3876a8b3f0a58e5f9fb3"
+  },
+  {
+    "path": "src/sprites/icons/skills/99FlashBarrage.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "67c2306f8cf56e0cda41600d6f754a85759bcc894ccf7b971149bf53512b82f7"
+  },
+  {
+    "path": "src/sprites/icons/sloticons/abyss.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "50f6751a3140c3d314fcd925d688889592d04c8b43e9093e54f1a4f20225bcde"
+  },
+  {
+    "path": "src/sprites/icons/sloticons/arcane.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "f2a88c0dc73b577922d929d61c307d5ba4bc0958f243da9a144eadc6c11163c1"
+  },
+  {
+    "path": "src/sprites/icons/sloticons/celestial.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "c2667fda5dc01c0c60b02f07645d60d8e86c7012c543c26f0096fdb8800810ac"
+  },
+  {
+    "path": "src/sprites/icons/sloticons/empire.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "0e968c3cfe80610f0d3b7c76e116941d177a41133eea83a1daa0a2257c55de35"
+  },
+  {
+    "path": "src/sprites/icons/sloticons/engineer.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "ed28a848fc366f784b99892270572ebce190a2c1d6f927af708290df1272c59b"
+  },
+  {
+    "path": "src/sprites/icons/sloticons/forest.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "f70dbbd0887de6631d27cfc151dfcc9c86e00606222c2e5acfe2a7982b43a933"
+  },
+  {
+    "path": "src/sprites/icons/sloticons/holy.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "4d277a512708ac01b81c57bd09106220ee0946818b8d536e5521aed6dc3ed68d"
+  },
+  {
+    "path": "src/sprites/icons/sloticons/outlaw.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "b62db07c2e9da4bc49c0673060460657dbaa8117569061d141ecff519af2978e"
+  },
+  {
+    "path": "src/sprites/icons/sloticons/slotlock.png",
+    "width": 8,
+    "height": 9,
+    "sha256": "264b0f4a2aff81bb9f89b9243bbc8c772976d918c2b1dd9146e5ce5c95e308b8"
+  },
+  {
+    "path": "src/sprites/icons/sloticons/tribe.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "0a9fe83692ed8d5d4f8b552c2025030e744ff922f9d5f555f91a0626be4e5a60"
+  },
+  {
+    "path": "src/sprites/icons/sloticons/undead.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "5052f9f7472bababdbe9cb6b572f39a0c892e5f507b0851a518101260ab0a7fe"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/00Agrade.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "b8b629d30d213b05c93780523f20f9b469d276a21c35eb8ae46922ea3dc2ab57"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/00Bgrade.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "ffd3e11aa60c63fd688e5da34e1863ae560a4a728a29d869d2caa6073170ba17"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/00Cgrade.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "67c5b61433d977001174bc1b36c3dce71ed3dc8859c3258bc92c3190b33328a3"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/00Sgrade.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "36347de5f4ab72799f0e7b4bb64059517f05d925391691f9aad7be1b77d019a4"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/01Origin Stone.png",
+    "width": 17,
+    "height": 17,
+    "sha256": "071ed8ee300ed98ba6f767e0b7923c521049431292779c680648a53d3f54e7a5"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/02Breeze Stone.png",
+    "width": 17,
+    "height": 17,
+    "sha256": "cc354fb78267d8ffbad7cd258817bf3c375aa5a3adab93260519c6bbb6bf1122"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/03Twin Stone.png",
+    "width": 17,
+    "height": 17,
+    "sha256": "f663afd4e0658050cc9583979e1fe371d7e4eb3c7556edc457bc714347c8b37b"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/04Omen Stone.png",
+    "width": 17,
+    "height": 17,
+    "sha256": "c220facaf62d28b7ef35ba012045cad61c7823430ca609d0db29a81cacdc6f49"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/08Milestone.png",
+    "width": 17,
+    "height": 17,
+    "sha256": "11f90ef71339706319261b1de67b8e51ddaaae180aebead34d3102378be25097"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/09Rift Stone.png",
+    "width": 17,
+    "height": 17,
+    "sha256": "071ff4d384e03b8179a5f0ef9a5068c559bbc2f24fbff2efcdac18a79fc48fff"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/10Special Stone.png",
+    "width": 17,
+    "height": 17,
+    "sha256": "75cb7659b965f9409031ecebcd028d30695e4dd11b383b091b3d8f6cde218134"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/11Mastery Stone.png",
+    "width": 17,
+    "height": 17,
+    "sha256": "2b317f41f97e56c9ad67ba68ad0d14870ef7cd09aa828e39e8d664b1c10f972f"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/14Blessing Stone.png",
+    "width": 17,
+    "height": 17,
+    "sha256": "ca7edb373eeaa04ae30ede30225196f38599c3863400c38891e2a58f2aedb151"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/15Gambit Stone.png",
+    "width": 17,
+    "height": 17,
+    "sha256": "8fa65edb761568f9a0036269b60260f0caef9320075f2b1e54fb59fd881630d4"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/16Constellation Stone.png",
+    "width": 17,
+    "height": 17,
+    "sha256": "24fd1ea637b615db79b8a2115d4a33ac8c8cf53a3ba15ba5642cae6f9692f4b5"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/17Sanctum Stone.png",
+    "width": 17,
+    "height": 17,
+    "sha256": "c6dafbe7ed40e12aad41eaffbebe83e29fe445ea06975dff8a8c5233c04326c5"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/20Zenith Stone.png",
+    "width": 17,
+    "height": 17,
+    "sha256": "4e6c6237193162f611a30f8eb62a3a21b0b8fa21c52ea9a2ccf0118fe68c92a2"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/21Eclipse Stone.png",
+    "width": 17,
+    "height": 17,
+    "sha256": "84634097bbb2feffc9e19396ec96674a0e120cd9181c263a66249e94f432b558"
+  },
+  {
+    "path": "src/sprites/icons/stoneicon/22Galaxy Stone.png",
+    "width": 17,
+    "height": 17,
+    "sha256": "676e2c7e5ee7a9b142ede812ebfa89bc2cfb342448cd5ab01aafbc1f1d737576"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/aspd.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "181337cb5b5893f19ca4e9a6f043c1d5874f68e781a5b654c3f52e7105771fc8"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/aspd_class.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "8ad4dd4476e6a484806e042f3cb43e173f11499267f91df459e869bda7b9527f"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/atk.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "785adf1331d787c75235d2cafd687042e0d3ffeeb06cfe1d2a2247b45aaaec30"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/atk_class.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "ebc2b03a17b78a8f49d49a59339bea9f178f9140f90f871f1c4c3a3b60b12199"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/dist.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "3e99433104411070e228e5d28df44fdfc7000cbaf26712128b1b3aead8d2cc46"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/dist_class.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "5798818564da02223f045893aa64b4a5239fdd9d5a94ef4ac0fbc7508d6fcab7"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/essence.png",
+    "width": 10,
+    "height": 12,
+    "sha256": "50097aafe3ff692c714dbf1830be481adc69482a93316aca9a87a54e6883aa7b"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/fire.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "06cd2cd6767ef4df5fef877cfdc60af527e8a48b56cd42483a0e529ed7f0dcde"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/gold.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "48db24f47f9cf41b9e987295d565141987323e1b0b6fb380ae872c097f349289"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/hp.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "85031f3349618b2c21578f75b3404e7d5c18f13a4f6e4cdab72c277370c82824"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/hp_class.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "3056ec18258d0088fad81558fc3531056ffabb61f0fecff5ea9e3ecbe74325b8"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/mouserightsmall.png",
+    "width": 10,
+    "height": 12,
+    "sha256": "c87fb0a7a375f7719abed4500c36854e41d72bf23fbfd29c97a05ca710c0b58a"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/mouserleftsmall.png",
+    "width": 10,
+    "height": 12,
+    "sha256": "dab7e2d6a420b57ff2be29c970366763de226e372960f1a87a5670ab20ef9ba0"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/originite.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "5ff7b31e8a5f21a5ba04d838aba355c527c06c497f2f5f65ecdd62bc3d72a089"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/pwr.png",
+    "width": 11,
+    "height": 10,
+    "sha256": "919535c006b4e8c58fd098843ec038e3026ec6c0556b91f29bbb3c19e03ab060"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/slot/diagonal.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "b7141ab537371285a44452e5b2c1b4b4ce61465e42771cd90b2a6549a5d4c3c6"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/slot/middle.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "fced80cb1f2a4a72ef404699ccc7489a16cc0183680cd62adcb3e4c0e1a49a19"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/spd.png",
+    "width": 11,
+    "height": 10,
+    "sha256": "550d56f380d9843edd7814082364113fc582b5d25634720cd169282279a46607"
+  },
+  {
+    "path": "src/sprites/mainmenu/achievementtitle.png",
+    "width": 194,
+    "height": 24,
+    "sha256": "9d481db786cc9168fb4f90d629cd7691fa6fb3501cebe2989f4ea79b56059fd5"
+  },
+  {
+    "path": "src/sprites/mainmenu/backbutton.png",
+    "width": 44,
+    "height": 48,
+    "sha256": "cc8bff7a8cb2f167ae98a5c6c46761e215b4a1a8e2500f6b1a1dbb30789d4ada"
+  },
+  {
+    "path": "src/sprites/mainmenu/collectiontitle.png",
+    "width": 158,
+    "height": 24,
+    "sha256": "69bbdd4e2d031727b6ae69edc71728f48b98a9ed0ea261dfca31684a4d7cda5b"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/01Normal/01NormalArcherMan.png",
+    "width": 352,
+    "height": 224,
+    "sha256": "f62c354f1df90ba72e0d82949feed9e10d8d48cd4cd76d44d0db0a6a8023ee5f"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/01Normal/02NormalArcherMan_01.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "78ae3161328bb9fbe4856a24c4d1aecac73def265fde0b1ee8e333168255da23"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/01Normal/02NormalArcherMan_02.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "76a3515e5b0948787efd467ce651dcca9ac8cd2597f7e02bfcf8bf171aa2fafb"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/01Normal/03NormalArcherMan_01_01.png",
+    "width": 352,
+    "height": 224,
+    "sha256": "d39dc255e3330b9864003b30241c8fdeb6f3a1b92d58f556f92e31b944456bf1"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/01Normal/03NormalArcherMan_02_01.png",
+    "width": 288,
+    "height": 224,
+    "sha256": "619212b1ee7a447fd5467fb78038ce080bb4cdda30f945b742009204cf2ca61c"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/02Advance/01AdvanceArcherMan.png",
+    "width": 352,
+    "height": 224,
+    "sha256": "806af8ba98b25079c3dea5965b6baf3d53eb5e0330c2dfdf6f267f2f2086d68d"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/02Advance/02AdvanceArcherMan_01.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "57685c35d373d16ac4ef92d8207cebf91de5da88d3819e8e07f1d37db665d45f"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/02Advance/02AdvanceArcherMan_02.png",
+    "width": 224,
+    "height": 224,
+    "sha256": "c03b2ca9953b081342f209340b3aee7975c49f37b5b7fdaa651f3313be03831f"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/02Advance/03AdvanceArcherMan_01_01.png",
+    "width": 416,
+    "height": 224,
+    "sha256": "7f0fe47462bf84d6f23aba394ec1f067a7dca87ed600a64238870b6baf113f0b"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/02Advance/03AdvanceArcherMan_02_01.png",
+    "width": 224,
+    "height": 224,
+    "sha256": "ef413c60dea16cabfd4f8b2512c12df2942b7a0e221e8b843cf9f5dabcc3baf0"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/03Rare/01RareArcherMan.png",
+    "width": 224,
+    "height": 224,
+    "sha256": "44a2f1491010cc4274a5abec49f764d3ff20504fb9737238f6ec0bcbad9e41f1"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/03Rare/02RareArcherMan_01.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "4b64d2caa47a561a2b6f88884c56dc95a5dd4209aa85af0f78c3fd2bc5ffc113"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/03Rare/02RareArcherMan_02.png",
+    "width": 288,
+    "height": 224,
+    "sha256": "214d98d74cbd1ef8be5280565865aea010b2229e2935e695e7ef8ef4bd573165"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/03Rare/03RareArcherMan_01_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "a3faad0f0b584724bd4ea526888046191c2ab3d59c4718ef9a63b2b34a3912ca"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/03Rare/03RareArcherMan_02_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "9ccdcfbf1305b0b11b3807b6de8f98f570e7a2ff6732410897b130c8d1420e49"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/04Legend/01LegendArcherMan.png",
+    "width": 320,
+    "height": 128,
+    "sha256": "6905ddb9df8b4bf49f81004bbfa22950fc13f7e268edfaa7bc40fcddf624e080"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/04Legend/02LegendArcherMan_01.png",
+    "width": 448,
+    "height": 256,
+    "sha256": "da207e13fe6a00de4fa049ea2877a68f43a3e91721b624c21b227648d406bda9"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/04Legend/02LegendArcherMan_02.png",
+    "width": 320,
+    "height": 160,
+    "sha256": "3d17c52f9db0a004d7c1e6b7c8e7ed790b28ed17b01f1595565c62d8001a98ee"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/04Legend/03LegendArcherMan_01_01.png",
+    "width": 448,
+    "height": 256,
+    "sha256": "e21346d1cc45f694049b04ea9a98613d3b8cefb2d30493df52e2a15dc1a69d5a"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/04Legend/03LegendArcherMan_02_01.png",
+    "width": 320,
+    "height": 160,
+    "sha256": "295d30e197ba3b6a26df8dd54e8bf17de4e61063c4fa4bc583e5bfc0bafd7044"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/05Prism/01PrismArcherMan.png",
+    "width": 320,
+    "height": 128,
+    "sha256": "3f5647e5f5dc9cabbc92ae256bc47459e39dafad454ad5039f14fb657cf220d5"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/05Prism/02PrismArcherMan_01.png",
+    "width": 352,
+    "height": 160,
+    "sha256": "2ea02d958e5ecfd4264deb3db95395b66972f5471cea433c5267a517f810ce3a"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/05Prism/02PrismArcherMan_02.png",
+    "width": 256,
+    "height": 160,
+    "sha256": "d97c78106b72774d35153cec5c0f532449191ec5f4f8014c640e2dc3963b8617"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/05Prism/03PrismArcherMan_01_01.png",
+    "width": 440,
+    "height": 200,
+    "sha256": "2191589f1cfb637357964dc846069999fb34b79566e8bbc95e968ef34a838185"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/05Prism/03PrismArcherMan_02_01.png",
+    "width": 256,
+    "height": 160,
+    "sha256": "d4cf4868c5b682a53df6a2cc9290dcabb09de7e67aa8d87e6d10f58b9fb0235a"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/01Normal/01MiniHorseMan.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "de0a7490e5774e861e58b6c3f5d9e9799d1c3889c3efcda9faf45f51c6e9233c"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/01Normal/02MiniHorseMan_01.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "513a7658aa1620fa991ce628d344b2d39a896c412521dc179301b6553b247015"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/01Normal/02MiniHorseMan_02.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "db05da63b1ecb85eece44e09c82b5bcf026e65b36fee19893838008f4eb36d99"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/01Normal/03MiniHorseMan_01_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "55c8661020761dc397eff5f91f15f2a9b6a459a1938ac531a6ed90c9919ecb99"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/01Normal/03MiniHorseMan_02_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "5bc58181ef7e9002f16bbc1e28b0453a0ce325641520504e61ef7dcb9f2f1299"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/02Advance/01AdvanceHorseMan.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "7e2a7817e40fc71a81abaeb0dc1e823150a2c9102bb2f8ae111da0c10f56eda5"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/02Advance/02AdvanceHorseMan_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "e8b13fd95a656bb3262200219dbe336c5e95426eda7a1213a0d61407d9a7a5e6"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/02Advance/02AdvanceHorseMan_02.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "486cfa1e84c5017c245d63dff5fdf09f8c6b2376c9b1dca9e846946ac1922dad"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/02Advance/03AdvanceHorseMan_01_01.png",
+    "width": 224,
+    "height": 224,
+    "sha256": "b64a76d11d55bed0db8f6a3b2a86766243d9be66d6fa29b8df62d50d6920c2be"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/02Advance/03AdvanceHorseMan_02_01.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "b6cf79c978107f97e85ce9953acf176c8868db268e83cf13c6962862ae9548e3"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/03Rare/01RareHorseMan.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "04828abb8f72bf7c4ffd9ed95639176db7b87067045c079a44b9af0dfeeaf695"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/03Rare/02RareHorseMan_01.png",
+    "width": 224,
+    "height": 160,
+    "sha256": "ae9ee83d0f9b04f7e5ed32089b6a7947139e9457f91823173863a908c34501c1"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/03Rare/02RareHorseMan_02.png",
+    "width": 224,
+    "height": 160,
+    "sha256": "405733646c86f1cdfdd6d41ceb7b19fd9b8d6044df8b1c7054ac0485b509accf"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/03Rare/03RareHorseMan_01_01.png",
+    "width": 224,
+    "height": 160,
+    "sha256": "760a797bdb364ac61fac8b8535c4630293806ec968705ce1cc6ed1b9ee1b321f"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/03Rare/03RareHorseMan_02_01.png",
+    "width": 224,
+    "height": 160,
+    "sha256": "1f86dd0e427becc740bbc3e472984be3ae1f50cc5b3929ffdbe0b8fe9d8c5d66"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/04Legend/01LegendHorseMan.png",
+    "width": 288,
+    "height": 192,
+    "sha256": "c86d5bc56acea78f7733c4f8396965d5f35141ca70a6ac683d2ab34ba3c1cc35"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/04Legend/02LegendHorseMan_01.png",
+    "width": 320,
+    "height": 288,
+    "sha256": "2fc7b6c815095f3c52a10b282d974550e7007c56b2f776db5be1343ec777d7c9"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/04Legend/02LegendHorseMan_02.png",
+    "width": 256,
+    "height": 352,
+    "sha256": "bf0c1ab3aa96266345232f9a1a7feeeec5a28d095cc3a4d88ad2d07b0f442fb9"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/04Legend/03LegendHorseMan_01_01.png",
+    "width": 288,
+    "height": 160,
+    "sha256": "e4cabc3f922fed439830a0162059172f244d556dbdd655a2efa21bb8269dadbe"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/04Legend/03LegendHorseMan_02_01.png",
+    "width": 288,
+    "height": 160,
+    "sha256": "7da4394d2f61ad82a62951553cd19a340b4fe399e096dde7f65ae598a4f29417"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/05Prism/01PrismHorseMan.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "3b1566ca5d265b0091eea980e90f213059970e0fb0313fc5aa3b6572e0ce73ea"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/05Prism/02PrismHorseMan_01.png",
+    "width": 224,
+    "height": 160,
+    "sha256": "33988b6490d122f7b00da4a6df4de3fa810ec16a97418276700432b894c823a5"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/05Prism/02PrismHorseMan_02.png",
+    "width": 288,
+    "height": 160,
+    "sha256": "768b0ec15a7aaf53f68364a201dfd3b8f217a324dbff1ec82c86d71745331477"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/05Prism/03PrismHorseMan_01_01.png",
+    "width": 224,
+    "height": 160,
+    "sha256": "af03400c1c5e72a3147b91392ff5a77847a980fce797a1f275c07043379c7c42"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/05Prism/03PrismHorseMan_02_01.png",
+    "width": 288,
+    "height": 160,
+    "sha256": "1ddccd376a2f37055408a35e1c478205ab18384696f25c9bcaf59d58dcc8a5a5"
+  },
+  {
+    "path": "src/sprites/units/Jester/01SpecialJester.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "96162e64cb96288aaa627c6435210cba25e9674f27aa926de57ec51ea75f8180"
+  },
+  {
+    "path": "src/sprites/units/Jester/02SpecialJester_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "ee0f6ded6977960021c29a5426d6720d31b984c755e023bb1eac65931375553a"
+  },
+  {
+    "path": "src/sprites/units/Jester/02SpecialJester_02.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "fcf218f85c9136db506d6e5c44c4906c189a5a8f2da4c413f6fa7f47e769f246"
+  },
+  {
+    "path": "src/sprites/units/Jester/03SpecialJester_01_01.png",
+    "width": 288,
+    "height": 192,
+    "sha256": "31856a7543b82bf4d275ff5d7cbfa8293eee054b0346c32c05451d801076bc38"
+  },
+  {
+    "path": "src/sprites/units/Jester/03SpecialJester_02_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "3c07037ec577a97f0b1c4b46af2c78d103d7e0bcff6d1dfb9b9b3b5161652661"
+  },
+  {
+    "path": "src/sprites/units/Mage/01Normal/01NormalMage.png",
+    "width": 352,
+    "height": 256,
+    "sha256": "cd6ea9c5c2b43b60563098322fb96503d6cb91871cd1497f983d41c14480be65"
+  },
+  {
+    "path": "src/sprites/units/Mage/01Normal/02NormalMage_01.png",
+    "width": 352,
+    "height": 288,
+    "sha256": "9bf2d945edd5bc8f5ad5949953bc464b8a9556d69db097d914e85dbc886b0a03"
+  },
+  {
+    "path": "src/sprites/units/Mage/01Normal/02NormalMage_02.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "103f7cc88898983d1ceb0053ea2a54ce99cc27b8b185d27125c5e521f357f0f3"
+  },
+  {
+    "path": "src/sprites/units/Mage/01Normal/03NormalMage_01_01.png",
+    "width": 352,
+    "height": 224,
+    "sha256": "e8587b30f08b343c74808ddfa2610cf09e3a5351073a5c5dba55dc7982b2ce5a"
+  },
+  {
+    "path": "src/sprites/units/Mage/01Normal/03NormalMage_02_01.png",
+    "width": 352,
+    "height": 288,
+    "sha256": "cf40f4e31898a64a72125490579d7dc430ecbc806fdfc7a7ebe1d62d1d1fbf47"
+  },
+  {
+    "path": "src/sprites/units/Mage/02Advance/01AdvanceMage.png",
+    "width": 288,
+    "height": 224,
+    "sha256": "5d5a08ed92f773beffa78d96aab5c7a1ce9298a92dd35107572a751c09f7468e"
+  },
+  {
+    "path": "src/sprites/units/Mage/02Advance/02AdvanceMage_01.png",
+    "width": 352,
+    "height": 256,
+    "sha256": "3f3fbf2340e0ef16847e51837d5093228ac510e755346ad4b2f6eed26249c57e"
+  },
+  {
+    "path": "src/sprites/units/Mage/02Advance/02AdvanceMage_02.png",
+    "width": 384,
+    "height": 224,
+    "sha256": "528e5fb0c6e3735c351f3d2c9647bbf053607b8abd42075b3fc21c05f3b2fd13"
+  },
+  {
+    "path": "src/sprites/units/Mage/02Advance/03AdvanceMage_01_01.png",
+    "width": 352,
+    "height": 256,
+    "sha256": "da3681e672415da050bec0904f1588da016958fde83d1e408b75905918eb2918"
+  },
+  {
+    "path": "src/sprites/units/Mage/02Advance/03AdvanceMage_02_01.png",
+    "width": 384,
+    "height": 224,
+    "sha256": "3d28e1e5fcc6a9167fda7ae0bac28565346535e37a40a0a91a42d7ab1fd289d2"
+  },
+  {
+    "path": "src/sprites/units/Mage/03Rare/01RareMage.png",
+    "width": 256,
+    "height": 192,
+    "sha256": "d0c4e00cb050c274e72fb0079c9e0aa8fd9a14ba2de1669f17e98f2e7801ba97"
+  },
+  {
+    "path": "src/sprites/units/Mage/03Rare/02RareMage_01.png",
+    "width": 512,
+    "height": 256,
+    "sha256": "b1ea68a9b204f8cb6d070babb74e1e6b3b5652e2c3513f0e5dbb4a33c8c3e582"
+  },
+  {
+    "path": "src/sprites/units/Mage/03Rare/02RareMage_02.png",
+    "width": 320,
+    "height": 256,
+    "sha256": "faaa1edb0205ed8f736843d1b8d2c6d62c588c2cf819bb5923102bf40bbd1fa2"
+  },
+  {
+    "path": "src/sprites/units/Mage/03Rare/03RareMage_01_01.png",
+    "width": 512,
+    "height": 160,
+    "sha256": "6a57d6af4e38f953a22062fcadcb6faa59c8c66b5c2ceec648b8809131171546"
+  },
+  {
+    "path": "src/sprites/units/Mage/03Rare/03RareMage_02_01.png",
+    "width": 416,
+    "height": 256,
+    "sha256": "3028c6f9969e6db9d11e1deb1a97bee7a227f2ade32c7a117129dd0548cf5cda"
+  },
+  {
+    "path": "src/sprites/units/Mage/04Legend/01LegendMage.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "7050a942b2485d2c9b748e8000de29563349204d9a6d96e9805b205fb12a8838"
+  },
+  {
+    "path": "src/sprites/units/Mage/04Legend/02LegendMage_01.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "bb79347a282191d7f39421365ab0a0148f6dbd9ff6cb352d9087b9866f13dd6d"
+  },
+  {
+    "path": "src/sprites/units/Mage/04Legend/02LegendMage_02.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "357e272a06adfa9bc118f211017722d73b1bc200541354645329049a7afe6af1"
+  },
+  {
+    "path": "src/sprites/units/Mage/04Legend/03LegendMage_01_01.png",
+    "width": 320,
+    "height": 160,
+    "sha256": "7a0b3bbcb9d0459e472f7b9fc87e6c8fe481902791c020e8f45be11631a00d42"
+  },
+  {
+    "path": "src/sprites/units/Mage/04Legend/03LegendMage_02_01.png",
+    "width": 256,
+    "height": 160,
+    "sha256": "c7f258b7f0cf518c7b543615addbf26a549b832d9ed6b31640449e674c79174d"
+  },
+  {
+    "path": "src/sprites/units/Mage/05Prism/01PrismMage.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "f778fcb6f15b2abc5859b2fb93a9f4f45bf3d657f7ef0b45247bd8eb9d5ffca7"
+  },
+  {
+    "path": "src/sprites/units/Mage/05Prism/02PrismMage_01.png",
+    "width": 256,
+    "height": 160,
+    "sha256": "f45d08d37318ce7d5a1054670446c1af31e030c400fe1c9881bd9e158e3b9969"
+  },
+  {
+    "path": "src/sprites/units/Mage/05Prism/02PrismMage_02.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "e53b26acb732c882fc38377a4306a2bcd7877a72b21a106379a61afcdceaa8a4"
+  },
+  {
+    "path": "src/sprites/units/Mage/05Prism/03PrismMage_01_01.png",
+    "width": 320,
+    "height": 160,
+    "sha256": "d919932aca6d5d3f3e50d3868dd5f84489573a5b0309df15ff06b88b2400d925"
+  },
+  {
+    "path": "src/sprites/units/Mage/05Prism/03PrismMage_02_01.png",
+    "width": 640,
+    "height": 320,
+    "sha256": "e89856f6c11a385e9ff3252005f56b0d876db64b58618336a90734c585b830be"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/01Normal/01MiniPrinceMan.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "be2d3962f5646b535bace5e74bf3d18e36d440eba137edab30c380d69f85323a"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/01Normal/02MiniPrinceMan_01.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "a9b388f9dba1365cfb8178ce26e840ba28f98f5995dd0e286593672eb52ca66d"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/01Normal/02MiniPrinceMan_02.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "e5ae5afb9b8adabe8bc5cedb788e30e49ae3afd0c3ea80ee7951e4785f902dcc"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/01Normal/03MiniPrinceMan_01_01.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "81bf6f5bb35833faefb819ca09dd0fda34680d10e100781047fa018a84a3ee38"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/01Normal/03MiniPrinceMan_02_01.png",
+    "width": 320,
+    "height": 256,
+    "sha256": "db5326925088d1bfa7e0f64ac6f1a88f9b273bd95b17b0430ee599ba176d73c7"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/02Advance/01AdvancePrinceMan.png",
+    "width": 352,
+    "height": 224,
+    "sha256": "ef5c3c05695f0e2c261162fc3b7b5a0cfc205bca3b578b7aa86d78ba591abfa8"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/02Advance/02AdvancePrinceMan_01.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "1fbd9e4e671e33601c0977833933fe164d0069fef818ebe8420e7eab1faed773"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/02Advance/02AdvancePrinceMan_02.png",
+    "width": 192,
+    "height": 224,
+    "sha256": "e4b60a1f9405d13681eb57f66c09c63b5b64530cc95f2044d8b57e800c0ea51b"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/02Advance/03AdvancePrinceMan_01_01.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "47180beee217b657cfd56a45f59011b0fe7990754f6d99710bde3ccf730b46e4"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/02Advance/03AdvancePrinceMan_02_01.png",
+    "width": 352,
+    "height": 224,
+    "sha256": "75f132f199608081a360fffa6db9e3eba4d7116db1fddf59c6ab69cd551fa378"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/03Rare/01RarePrinceMan.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "cdecd44f3839042ae5f9a08f3090612f64f2c3217feaf78251b06d22a6aa7d3b"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/03Rare/02RarePrinceMan_01.png",
+    "width": 352,
+    "height": 352,
+    "sha256": "022c0eb18492b22a96a81359b99231e7ef66ccaf1c951283f8bde98b833354c0"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/03Rare/02RarePrinceMan_02.png",
+    "width": 320,
+    "height": 256,
+    "sha256": "39afeb6b5b58e09ede2ad1133fb227b709a33c3f9b1433faae195e8efce41d8e"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/03Rare/03RarePrinceMan_01_01.png",
+    "width": 352,
+    "height": 352,
+    "sha256": "f23425bc5c45415276a325c7ba76575b469bda4812f7a2548751b7424baef1d3"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/03Rare/03RarePrinceMan_02_01.png",
+    "width": 256,
+    "height": 160,
+    "sha256": "a8b6cf9229b3472d2ab9e9c6c33940de8a382e48bd3bf34d7563069a5f188264"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/04Legend/01LegendPrinceMan.png",
+    "width": 256,
+    "height": 160,
+    "sha256": "1efece0699c231790b66278cba82392bb660017d5b460e1a83990e2bb3409bfa"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/04Legend/02LegendPrinceMan_01.png",
+    "width": 576,
+    "height": 336,
+    "sha256": "cc548944555a95fc09f621c808d08231a4e679f8e6479e52141aa7e5bacaac8f"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/04Legend/02LegendPrinceMan_02.png",
+    "width": 480,
+    "height": 320,
+    "sha256": "0ab5a88f598f6a231154511d3860c4f043e29d4f2df5c4d6ddff56a884d58c84"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/04Legend/03LegendPrinceMan_01_01.png",
+    "width": 576,
+    "height": 240,
+    "sha256": "ea6ad415d163342acc1a0c008c61a159c82cd89bd8d59b92baff345ef978f523"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/04Legend/03LegendPrinceMan_02_01.png",
+    "width": 440,
+    "height": 240,
+    "sha256": "8a662daf03b97e03f21503798d8cf0c0348e51f0458f4fd740abb34e5f69b123"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/05Prism/01PrismPrinceMan.png",
+    "width": 240,
+    "height": 200,
+    "sha256": "7a876edb8784a5cb8cc8efd930b3da84d16dfcec660c2d848a069c7039f278f6"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/05Prism/02PrismPrinceMan_01.png",
+    "width": 360,
+    "height": 240,
+    "sha256": "fa7e0dd13f61cdbbdf1c9413c7a0393306c2630df8d2a09ad77cdcfed33a11c2"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/05Prism/02PrismPrinceMan_02.png",
+    "width": 480,
+    "height": 200,
+    "sha256": "454e51e141cb16c8525ba3d31be39909e0e32dfa1acc76c725b0bd67d53c7253"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/05Prism/03PrismPrinceMan_01_01.png",
+    "width": 432,
+    "height": 240,
+    "sha256": "2c596d9a992897f05f81b6f2e0f14b8eacf7120d1bd60fc4d5d3cf82c8a56efe"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/05Prism/03PrismPrinceMan_02_01.png",
+    "width": 576,
+    "height": 240,
+    "sha256": "ecebef950be77d7d492e6874939334ce7f3fe8759414a31edea4ae4aafba6fec"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/01Normal/01NormalSpearMan.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "1d66d0eb3eceec0682c6e306814a1f597546a999e9180168cf7164c0682ab7c1"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/01Normal/02NormalSpearMan_01.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "f5b8074ca84da244c522633cce8f297da7c01c7429c61d871d79467c7026e1b0"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/01Normal/02NormalSpearMan_02.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "d0841337c195d628a26d4d434099bbd2e7c709376fb2fbbda709198c2f1d00ea"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/01Normal/03NormalSpearMan_01_01.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "205898739b6da0b91a24072745d6688a5a56e89221b2c0ee8b2d11164aaa6bb8"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/01Normal/03NormalSpearMan_02_01.png",
+    "width": 192,
+    "height": 256,
+    "sha256": "14f87228125f65e809e3722a5d3276260e378daf7e5c92bbf6b1cd232d4f8cb1"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/02Advance/01AdvanceSpearMan.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "ff0069e5acce5a0dff508f1dc5dbabd19769ea2fb302862d3d11f5c3134168ae"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/02Advance/02AdvanceSpearMan_01.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "3a161e6480a8d8958959d6807a4d03e773528f7a8baeb7f5b302a1dd239592ca"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/02Advance/02AdvanceSpearMan_02.png",
+    "width": 224,
+    "height": 256,
+    "sha256": "044ae4c401b5bb62498335dd0595afbb46d29b74e64f302d6261401d5f9a8ac1"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/02Advance/03AdvanceSpearMan_01_01.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "bf2f414f1ec453f403d614c7ae9f0c18fc39bc63a9a3e1052cd03b46cc2ac728"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/02Advance/03AdvanceSpearMan_02_01.png",
+    "width": 192,
+    "height": 256,
+    "sha256": "8671c34a0aaf032b4daa6d8022f07360c8e5c31ee9806ea3b118fd543141c7cf"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/03Rare/01RareSpearMan.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "14842cef9ec0c5a3ecfa319625cabdfafb561950ca140077169a3c4ebdfd420c"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/03Rare/02RareSpearMan_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "97e97088548c23c5aed79c7b3afd797fe22379d227afdcd5ca2dc11a5c377c18"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/03Rare/02RareSpearMan_02.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "11c2077cb257dd5e6aac7b4910161ac6d1abb4a8db99f735958d2e2f294051e2"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/03Rare/03RareSpearMan_01_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "8628e336b94cfb80cc3f7e821438189f0672ce857f01aae82d0a94718d979a1f"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/03Rare/03RareSpearMan_02_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "9895ac8abc6712fa45603df20890e1cee66627520c8bb398582f6742681a1397"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/04Legend/01LegendSpearMan.png",
+    "width": 192,
+    "height": 128,
+    "sha256": "266a9bf27446ec26d024f47f2c6a7352477821a0cdb8c8ac184555593c65b08c"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/04Legend/02LegendSpearMan_01.png",
+    "width": 224,
+    "height": 256,
+    "sha256": "1d5479d53b7f5ea9b000ab438ade4da69aaf8e4a07644185ccfd3e032151ef4f"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/04Legend/02LegendSpearMan_02.png",
+    "width": 192,
+    "height": 160,
+    "sha256": "ff9775cff0b6d380b38cad2b96fc0fb81628501a005811304eb76bb5f85534c2"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/04Legend/03LegendSpearMan_01_01.png",
+    "width": 336,
+    "height": 160,
+    "sha256": "b934765fab2bf0a8854dd8a02027d56628d0d425ff0dca7c365dd19007d54f11"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/04Legend/03LegendSpearMan_02_01.png",
+    "width": 192,
+    "height": 160,
+    "sha256": "73edcfb8c045c7c45f11faf2784d5d229da0a9ed211ff016d55929635ebfa10c"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/05Prism/01PrismSpearMan.png",
+    "width": 448,
+    "height": 256,
+    "sha256": "d658393706c43e9a7c08302d34f1a2e62d6260b9d7005b3e62b069e1c3ef79b3"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/05Prism/02PrismSpearMan_01.png",
+    "width": 288,
+    "height": 160,
+    "sha256": "f8ae5511a0014bf22913cd2c6c9983277bb47490bb6a380af50d3fe05d122f34"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/05Prism/02PrismSpearMan_02.png",
+    "width": 256,
+    "height": 192,
+    "sha256": "4dddd920d946117a55a7011ec7eb38bac3ef82c60c9659f021948039be192f8d"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/05Prism/03PrismSpearMan_01_01.png",
+    "width": 288,
+    "height": 160,
+    "sha256": "72e356f4263d480b8a72278ee66ecd1be7e6b2999523ea315423d74ae1982359"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/05Prism/03PrismSpearMan_02_01.png",
+    "width": 576,
+    "height": 192,
+    "sha256": "2761038b3617cbea3eb7881223fff4f3782a8db5ca76f3645b0e2feed8b2d950"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/01Normal/01NormalSwordMan.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "06d5d9ef9d5b45a26f736be650a9a1bb62b9d4c7322a3a51c732f8f75883772e"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/01Normal/02NormalSwordMan_01.png",
+    "width": 192,
+    "height": 224,
+    "sha256": "7b0e121eb8d15f7c388165783cdfe58ffd63d32ceebf2e010c4bed4f60efad35"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/01Normal/02NormalSwordMan_02.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "c990338a251322414cbef7903e81652174a29550085cf3e56ad0b286e87d84ec"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/01Normal/03NormalSwordMan_01_01.png",
+    "width": 192,
+    "height": 224,
+    "sha256": "06e6ee6ee093659c0b9254e3c8aab578e026a8c7dc380a3c729bde3fb7cc2966"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/01Normal/03NormalSwordMan_02_01.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "347daf1acbc21c096c9cd3bf86b0044a725e3220addb9b693707d30af26ddbec"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/02Advance/01AdvanceSwordMan.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "8cd4b6ab7c3a3a3c140d76d57fab6f5cbd35b2757bc9484fe38e0493179309a4"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/02Advance/02AdvanceSwordMan_01.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "399460ab4dceace02d5b99eb392cb0d6d504ded915dbba7d9184cc2f89a72f8f"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/02Advance/02AdvanceSwordMan_02.png",
+    "width": 192,
+    "height": 224,
+    "sha256": "a2e5d0b7c7f788aafb425048087a01711e2f3af0fbd2222f9428a22e1baf48da"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/02Advance/03AdvanceSwordMan_01_01.png",
+    "width": 384,
+    "height": 256,
+    "sha256": "56dbe3c77c3c3414b2ef74bb7c186699b25ae77832397762d90357a6de3731d7"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/02Advance/03AdvanceSwordMan_02_01.png",
+    "width": 192,
+    "height": 224,
+    "sha256": "630da69d971492daace5a4e312f20d8394e4c2fe57126bf2185561e92671b4e5"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/03Rare/01RareSwordMan.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "17c0462181e7eee9689e5f67cd9866a8a40a8e4ebb8c90a5e1d6519e22f3e4dd"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/03Rare/02RareSwordMan_01.png",
+    "width": 192,
+    "height": 224,
+    "sha256": "960f83278cad1a02b45b87f2bac0d1ff33513644c51a4be36e72438405de0de4"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/03Rare/02RareSwordMan_02.png",
+    "width": 480,
+    "height": 288,
+    "sha256": "337d8b7bc26670cd07376d51608fc1357e6b22d753d16e0b1876a43e73fce490"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/03Rare/03RareSwordMan_01_01.png",
+    "width": 224,
+    "height": 224,
+    "sha256": "df93d551f0b24ebd6e37d2e52c0bafb1dd0e40b9aca823d01a14624768c472b0"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/03Rare/03RareSwordMan_02_01.png",
+    "width": 440,
+    "height": 256,
+    "sha256": "fe326447755b88a898bfdd8b19847951b4d58742231ad79e491d98eb70a0f7b3"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/04Legend/01LegendSwordMan.png",
+    "width": 192,
+    "height": 224,
+    "sha256": "79b3d9de789957829293fd1148f3cc1ed58a83070c70b7ba7e831b6b2fc5250a"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/04Legend/02LegendSwordMan_01.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "15a132fa01dbe6b166f3e9830eb395c1ffe6d3b7143317862edbc560754e8537"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/04Legend/02LegendSwordMan_02.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "0220afd07d44a272f50c10396f720c81385345de0580ba80d27ba17cbc502385"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/04Legend/03LegendSwordMan_01_01.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "2ac7c9d44bff95d2664679e3d63c35f4edc883494a7a55599086d0c97475bad2"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/04Legend/03LegendSwordMan_02_01.png",
+    "width": 660,
+    "height": 224,
+    "sha256": "49284dfc75051e12ad6be90527a57e6940242ad2cef8ff9863382ebfc218c57a"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/05Prism/01PrismSwordMan.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "7109bc6094b6d03890f8e9bb1f35c0bdc9fdab49213bd9f0fffa759cd36df3d8"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/05Prism/02PrismSwordMan_01.png",
+    "width": 320,
+    "height": 192,
+    "sha256": "1ed9d52b1c07ed03a7b9e70d0bbd3ccfadf1f934f02ab5a4a369a34d31cabe53"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/05Prism/02PrismSwordMan_02.png",
+    "width": 224,
+    "height": 160,
+    "sha256": "5a507821ccec7aa1e33aa02e4b786fb18c06eac84c3d652bbb35b987ec8d3f71"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/05Prism/03PrismSwordMan_01_01.png",
+    "width": 320,
+    "height": 192,
+    "sha256": "8da9a34a6d03b996f6de69a292b03bd818f884f99351446ae7071e776b06416b"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/05Prism/03PrismSwordMan_02_01.png",
+    "width": 224,
+    "height": 160,
+    "sha256": "029d884a862f96df1c94238def2eddc7f6ddeaae3083f58b9a8720d850e87fa6"
+  }
+]

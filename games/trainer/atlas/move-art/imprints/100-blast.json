@@ -1,0 +1,413 @@
+{
+ "frames": [
+  {
+   "filename": "100-blast 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 94
+   },
+   "duration": 50
+  },
+  {
+   "filename": "100-blast 1",
+   "frame": {
+    "x": 134,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 94
+   },
+   "duration": 50
+  },
+  {
+   "filename": "100-blast 2",
+   "frame": {
+    "x": 268,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 94
+   },
+   "duration": 50
+  },
+  {
+   "filename": "100-blast 3",
+   "frame": {
+    "x": 402,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 94
+   },
+   "duration": 50
+  },
+  {
+   "filename": "100-blast 4",
+   "frame": {
+    "x": 0,
+    "y": 94,
+    "w": 134,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 94
+   },
+   "duration": 50
+  },
+  {
+   "filename": "100-blast 5",
+   "frame": {
+    "x": 134,
+    "y": 94,
+    "w": 134,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 94
+   },
+   "duration": 50
+  },
+  {
+   "filename": "100-blast 6",
+   "frame": {
+    "x": 268,
+    "y": 94,
+    "w": 134,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 94
+   },
+   "duration": 50
+  },
+  {
+   "filename": "100-blast 7",
+   "frame": {
+    "x": 402,
+    "y": 94,
+    "w": 134,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 94
+   },
+   "duration": 50
+  },
+  {
+   "filename": "100-blast 8",
+   "frame": {
+    "x": 0,
+    "y": 188,
+    "w": 134,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 94
+   },
+   "duration": 50
+  },
+  {
+   "filename": "100-blast 9",
+   "frame": {
+    "x": 134,
+    "y": 188,
+    "w": 134,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 94
+   },
+   "duration": 50
+  },
+  {
+   "filename": "100-blast 10",
+   "frame": {
+    "x": 268,
+    "y": 188,
+    "w": 134,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 94
+   },
+   "duration": 50
+  },
+  {
+   "filename": "100-blast 11",
+   "frame": {
+    "x": 402,
+    "y": 188,
+    "w": 134,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 94
+   },
+   "duration": 50
+  },
+  {
+   "filename": "100-blast 12",
+   "frame": {
+    "x": 0,
+    "y": 282,
+    "w": 134,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 94
+   },
+   "duration": 50
+  },
+  {
+   "filename": "100-blast 13",
+   "frame": {
+    "x": 134,
+    "y": 282,
+    "w": 134,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 94
+   },
+   "duration": 50
+  },
+  {
+   "filename": "100-blast 14",
+   "frame": {
+    "x": 268,
+    "y": 282,
+    "w": 134,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 94
+   },
+   "duration": 50
+  },
+  {
+   "filename": "100-blast 15",
+   "frame": {
+    "x": 402,
+    "y": 282,
+    "w": 134,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 94
+   },
+   "duration": 50
+  },
+  {
+   "filename": "100-blast 16",
+   "frame": {
+    "x": 0,
+    "y": 376,
+    "w": 134,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 94
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "100-blast.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 536,
+   "h": 470
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "100-blast",
+    "from": 0,
+    "to": 16,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "imprints-middle/100-blast",
+   "name": "100-blast",
+   "fps": 20,
+   "loop": false,
+   "frames": 17,
+   "frameSize": [
+    134,
+    94
+   ],
+   "pivot": [
+    67,
+    47
+   ],
+   "columns": 4
+  }
+ }
+}

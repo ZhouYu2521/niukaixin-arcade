@@ -1,0 +1,479 @@
+{
+ "frames": [
+  {
+   "filename": "77-trail 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 1",
+   "frame": {
+    "x": 94,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 2",
+   "frame": {
+    "x": 188,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 3",
+   "frame": {
+    "x": 282,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 4",
+   "frame": {
+    "x": 0,
+    "y": 46,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 5",
+   "frame": {
+    "x": 94,
+    "y": 46,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 6",
+   "frame": {
+    "x": 188,
+    "y": 46,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 7",
+   "frame": {
+    "x": 282,
+    "y": 46,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 8",
+   "frame": {
+    "x": 0,
+    "y": 92,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 9",
+   "frame": {
+    "x": 94,
+    "y": 92,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 10",
+   "frame": {
+    "x": 188,
+    "y": 92,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 11",
+   "frame": {
+    "x": 282,
+    "y": 92,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 12",
+   "frame": {
+    "x": 0,
+    "y": 138,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 13",
+   "frame": {
+    "x": 94,
+    "y": 138,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 14",
+   "frame": {
+    "x": 188,
+    "y": 138,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 15",
+   "frame": {
+    "x": 282,
+    "y": 138,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 16",
+   "frame": {
+    "x": 0,
+    "y": 184,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 17",
+   "frame": {
+    "x": 94,
+    "y": 184,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 18",
+   "frame": {
+    "x": 188,
+    "y": 184,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  },
+  {
+   "filename": "77-trail 19",
+   "frame": {
+    "x": 282,
+    "y": 184,
+    "w": 94,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 94,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 94,
+    "h": 46
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "77-trail.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 376,
+   "h": 230
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "77-trail",
+    "from": 0,
+    "to": 19,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "imprints-middle/77-trail",
+   "name": "77-trail",
+   "fps": 20,
+   "loop": true,
+   "frames": 20,
+   "frameSize": [
+    94,
+    46
+   ],
+   "pivot": [
+    47,
+    23
+   ],
+   "columns": 4
+  }
+ }
+}

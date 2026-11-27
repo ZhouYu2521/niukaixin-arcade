@@ -1,0 +1,147 @@
+*{box-sizing:border-box}
+body{margin:0;background:#144655;color:#555267;font:600 18px/1.55 system-ui,sans-serif;display:grid;place-items:center;min-height:100svh}
+#camp{position:relative;isolation:isolate;width:min(100vw,177.6833svh);aspect-ratio:1672/941;background:#524a80 url(ui/camp.webp) center/cover;overflow:hidden}
+#camp img{display:block;width:100%;height:100%;object-fit:fill;pointer-events:none}
+#camp :is(h1,#version){position:absolute;margin:0;left:var(--x);top:var(--y);width:var(--w);height:var(--h)}
+#frame{background:url(ui/frame.png) center/100% 100%}
+#camp button{border:0;background:transparent;padding:0;cursor:pointer;touch-action:manipulation}
+button:focus-visible,a:focus-visible{outline:3px solid #ffe478;outline-offset:2px}
+#camp button img+img{position:absolute}
+dialog{padding:6px;width:min(520px,94vw);max-height:88svh;background:#fff;border:4px solid #3c3942;color:#514e60;box-shadow:4px 5px 0 #28243a;font:inherit}
+dialog::backdrop{background:#161329ae}
+dialog header{display:flex;align-items:center;justify-content:space-between;background:#ffbd0a;padding:4px 7px 4px 14px;color:white;text-shadow:2px 2px #635055}
+dialog h2{font-size:1.35rem;margin:0}
+dialog button,dialog select{font:inherit}
+dialog button{color:white;background:#e33c69;border:2px solid #403741;box-shadow:inset 0 -3px #ae294e;padding:3px 12px;cursor:pointer}
+#content{padding:16px;border:2px solid #aaa8b6;margin-top:5px;overflow:auto}
+#content p{margin:.4em 0}
+.setting{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;border-bottom:1px solid #dedde4}
+.setting input{width:36%;accent-color:#079cbd}
+.setting output{margin-left:auto;font-variant-numeric:tabular-nums}
+#panel.atlas{width:min(1150px,95vw)}
+.atlas #content{padding:0}
+iframe{width:100%;height:68svh;border:0;display:block}
+body.resting #camp nav,body.resting #version{visibility:hidden}
+@media(max-aspect-ratio:3/4){
+ #camp{width:100%;height:100svh;min-height:540px;aspect-ratio:auto;background-position:center}
+ #camp #title{left:2%;width:96%;height:auto;aspect-ratio:734/235;top:9%}
+ #camp #frame{left:50%;width:min(78%,36svh);height:auto;aspect-ratio:439/406;top:30%;transform:translateX(-50%)}
+ #camp #shortcuts{left:7%;width:86%;height:auto;aspect-ratio:477/161;top:68%}
+ #camp #help{left:3%;width:58%;height:auto;aspect-ratio:425/71;top:auto;bottom:3%}
+ #camp #version{left:auto;top:auto;right:3%;bottom:3%;width:16%;height:auto}
+}
+
+/* Only the settings list scrolls; the heading and return button stay in place. */
+#content:has(.settings-list){padding:0;overflow:visible}
+.settings-list{
+  max-height:min(415px,calc(88svh - 88px));
+  padding:0 16px;
+  overflow-y:scroll;
+  overscroll-behavior:contain;
+  scrollbar-gutter:stable;
+}
+.settings-list::-webkit-scrollbar{width:12px}
+.settings-list::-webkit-scrollbar-track{background:#514d58}
+.settings-list::-webkit-scrollbar-thumb{background:#36b7ce;border:2px solid #514d58}
+@supports not selector(::-webkit-scrollbar){.settings-list{scrollbar-color:#36b7ce #514d58}}
+.settings-list input[type=checkbox]{width:22px;height:22px}
+.settings-list select{font:inherit;color:inherit}
+.settings-list summary{padding:10px 0;cursor:pointer}
+@media (prefers-reduced-motion:no-preference){
+ #camp #title img{animation:camp-title 4.8s ease-in-out infinite}
+ #camp #frame,#camp #shortcuts,#camp #help{animation:camp-arrive .46s ease-out both}
+ #camp #shortcuts{animation-delay:.09s}#camp #help{animation-delay:.15s}
+ @keyframes camp-title{0%,100%{translate:0 0}50%{translate:0 -2%}}
+ @keyframes camp-arrive{from{opacity:0;translate:0 8px}}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #camp::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: url(ui/squirtle-blink.svg) center / 100% 100% no-repeat;
+    animation: camp-blink 6s steps(1, end) infinite;
+  }
+  #frame { animation: menu-arrive 260ms ease-out both; }
+  #panel.settings-panel[open] { animation: settings-arrive 160ms ease-out; }
+  #panel.settings-panel.closing { animation: settings-leave 120ms ease-in forwards; }
+}
+@keyframes camp-blink {
+  0%, 46%, 100% { opacity: 0; }
+  43.5% { opacity: 1; }
+}
+@keyframes menu-arrive { from { opacity: 0; } to { opacity: 1; } }
+@keyframes settings-arrive {
+  from { opacity: 0; translate: 0 5px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes settings-leave {
+  to { opacity: 0; translate: 0 4px; }
+}
+
+.camp-weather {
+  display: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .camp-weather { display: block; }
+  .embers rect { animation: ember-rise 2.6s steps(10) infinite; }
+  .embers rect:nth-child(2) { animation-delay: -1s; animation-duration: 3.2s; }
+  .embers rect:nth-child(3) { animation-delay: -2s; animation-duration: 3.7s; }
+  .lantern-light { animation: lantern-flicker 3.7s steps(1) infinite; }
+  .falls path { animation: falling-water 1.1s steps(6) infinite; }
+  .falls path:nth-child(2) { animation-delay: -.5s; }
+  .falls path:nth-child(3) { animation-duration: 1.4s; animation-delay: -.8s; }
+}
+@keyframes ember-rise {
+  0%, 14% { opacity: 0; transform: translate(0, 0); }
+  20% { opacity: 1; }
+  52% { opacity: .85; transform: translate(3px, -11px); }
+  85%, 100% { opacity: 0; transform: translate(1px, -22px); }
+}
+@keyframes lantern-flicker {
+  0%, 53% { opacity: .15; }
+  29%, 77% { opacity: .55; }
+  47%, 90% { opacity: .32; }
+}
+@keyframes falling-water {
+  0% { opacity: 0; transform: translate(0, 0); }
+  20%, 64% { opacity: .65; }
+  100% { opacity: 0; transform: translate(-3px, 11px); }
+}
+.achievement-list{max-height:48dvh;overflow:auto;margin-top:12px;text-align:left}
+.achievement-list article{padding:8px;border-top:2px solid #9a97a4}
+.achievement-list small{float:right;margin-left:8px}
+
+/* Live keycaps keep menu text sharp at the camp scene's different scales. */
+#camp{container-type:inline-size}
+#camp #frame,#camp #shortcuts,#camp #help{position:absolute;display:grid;gap:clamp(4px,.6cqw,10px)}
+#camp #frame{
+ left:33%;top:33%;width:34%;height:34%;grid-template-rows:repeat(3,minmax(0,1fr));
+ padding:1.05% 2.1%;border:6px solid transparent;border-image:var(--ui-rim);background:#f7f8fb;box-shadow:2px 3px #354355
+}
+#camp #shortcuts{left:33%;top:70%;width:34%;height:11%;grid-template-columns:repeat(3,minmax(0,1fr))}
+#camp #help{left:2%;bottom:3%;top:auto;width:24%;height:6.6%;grid-template-columns:1fr 1fr}
+#camp nav button{position:relative;inset:auto;width:100%;height:100%;min-width:0}
+#camp nav button > .button-face{
+ display:flex;align-items:center;justify-content:center;gap:4px;background:var(--ui-key);
+ border:2px solid var(--ui-key-edge);border-radius:4px;color:white;
+ font:750 clamp(14px,1.65cqw,27px)/1.15 system-ui;text-shadow:1px 2px #37485b;
+ box-shadow:inset 1px 2px var(--ui-key-light),inset -1px -4px var(--ui-key-base),1px 2px #344656
+}
+#camp [data-action=start] .button-face{background:var(--ui-primary);box-shadow:inset 1px 2px var(--ui-primary-light),inset -1px -4px var(--ui-primary-base),1px 2px #494153;text-shadow:1px 2px #87344e}
+#camp #shortcuts .button-face{background:#e9edf3;border-color:#435060;color:#435367;text-shadow:0 1px white;box-shadow:inset 1px 2px white,inset -1px -4px #b6bfcd,1px 2px #344656}
+#camp #shortcuts img{width:clamp(22px,2.6cqw,44px);height:auto;image-rendering:pixelated}
+#camp #help .button-face{font-size:clamp(12px,1.2cqw,18px)}
+@media(max-aspect-ratio:3/4){
+ #camp #frame{left:12%;top:33%;width:76%;height:27%;transform:none;padding:10px 6%}
+ #camp #shortcuts{left:9%;top:63%;width:82%;height:7%}
+ #camp #help{left:3%;top:auto;bottom:3%;width:55%;height:5.5%}
+ #camp nav button > .button-face{font-size:17px}
+}

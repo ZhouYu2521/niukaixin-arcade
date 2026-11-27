@@ -1,0 +1,56 @@
+/* Animate the face; reserve the original rectangle for pointer input. */
+@property --button-scale {
+  syntax: "<number>";
+  initial-value: 1;
+  inherits: false;
+}
+button {
+  --button-scale: 1;
+  transition: --button-scale 420ms cubic-bezier(.18,.72,.32,1);
+}
+@media (hover:hover) and (pointer:fine) {
+  button:enabled:hover {
+    --button-scale: 1.130435;
+    transition-duration: 350ms;
+  }
+}
+button:enabled:active {
+  --button-scale: .913043;
+  transition-duration: 185ms;
+}
+button:enabled:is(:hover,:active,:focus-visible) { z-index: 1 }
+#camp button > .button-face {
+  --button-scale: inherit;
+  position: absolute;
+  inset: 0;
+  display: block;
+  pointer-events: none;
+  transform: scale(var(--button-scale));
+}
+/* Dialog and atlas buttons paint their own face. Counter-scale only the hit area. */
+:where(button):not(#camp button) {
+  position: relative;
+  transform: scale(var(--button-scale));
+  pointer-events: none;
+}
+:where(button):not(#camp button)::after {
+  --button-scale: inherit;
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: scale(calc(1 / var(--button-scale)));
+  pointer-events: auto;
+}
+@media (prefers-reduced-motion:reduce) {
+  button { transition: none }
+}
+
+/* Game surfaces receive pointer gestures; editable fields retain native selection. */
+:where(body, dialog, button, label, output) {
+  -webkit-user-select: none;
+  user-select: none;
+}
+:where(input:not([type]), input:is([type=text], [type=search], [type=email], [type=url], [type=tel], [type=password], [type=number]), textarea, [contenteditable]:not([contenteditable=false])) {
+  -webkit-user-select: text;
+  user-select: text;
+}

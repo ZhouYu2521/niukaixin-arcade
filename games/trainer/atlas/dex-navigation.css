@@ -1,0 +1,80 @@
+.dex-header {
+  height:auto;
+  min-height:64px;
+  justify-content:center;
+  gap:20px;
+  padding:10px clamp(12px,4vw,54px);
+  background:#217e95;color:white;border-bottom:4px solid #245569;
+  box-shadow:inset 0 3px #57c4db,0 2px #adc0ca;
+}
+.dex-header .dex-brand {
+  display:inline-flex;
+  flex:none;
+  align-items:center;
+  gap:9px;
+  color:white;
+  text-decoration:none;
+  white-space:nowrap;
+}
+.dex-header .dex-brand strong {font-size:19px;text-shadow:1px 1px #35596c}
+.dex-count {margin:-8px 0 12px;color:#536c76;font-size:14px}
+.dex-header .dex-nav {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:4px;
+  width:auto;
+  min-height:0;
+  max-height:none;
+  overflow:visible;
+}
+.dex-nav a {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:37px;
+  padding:5px 9px;
+  border:1px solid #247085;background:#e6edf3;box-shadow:inset 0 2px white,0 2px #27566b;
+  color:#315b66;
+  font-size:14px;
+  font-weight:700;
+  text-decoration:none;
+  white-space:nowrap;
+}
+.dex-nav a:hover {background:#e8f4f5;border-color:#adc6cb}
+.dex-nav a[aria-current="page"] {
+  background:#b73660;
+  border-color:#793653;
+  box-shadow:inset 0 1px #f48ba9,0 2px #66364c;
+  color:#f5ffff;
+  text-shadow:1px 1px #633b50;
+}
+@media(max-width:780px) {
+  .dex-header {flex-direction:column;align-items:stretch;gap:8px}
+  .dex-header .dex-nav {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+  .dex-nav a {padding-inline:3px;font-size:13px}
+}
+
+.dex-brand .ball {
+ width:34px;height:34px;border:0;border-radius:0;
+ background:url(item-icons/poke-ball.png) center/contain no-repeat;image-rendering:pixelated;
+}
+.dex-brand .ball::after{content:none}
+body:has(.dex-header)>main>aside {
+ min-width:0;padding:12px;background:#e8edf2;border:2px solid #a0afbd;
+ box-shadow:inset 2px 2px white,2px 3px #b4c2cd;
+}
+body:has(.dex-header)>main>aside h2 {color:#4c576c;text-shadow:1px 1px white}
+.dex-header a:focus-visible{outline:3px solid #ffdb70;outline-offset:2px}
+
+/* Index search, filters and paging use the same hardware finishes as the dex tabs. */
+body:has(.dex-header) :is(.search,.pool-controls select,aside select){
+ border:2px solid #829aa8;border-radius:0;background-color:#f3f8fb;box-shadow:inset 2px 2px #d6e3e9
+}
+body:has(.dex-header) :is(.search:focus-within,aside select:focus-visible,.pool-controls select:focus-visible){outline:2px solid #bd4267;outline-offset:1px}
+body:has(.dex-header) :is(#pager,.filters,.pool-modes) button{
+ border:2px solid #718a9b;border-radius:0;background:#e0eaf0;color:#3e5a6b;
+ box-shadow:inset 1px 2px white,inset -1px -2px #b1c3ce;text-shadow:1px 1px white
+}
+body:has(.dex-header) :is(.filters,.pool-modes) button[aria-pressed=true]{background:#2d768a;color:white;text-shadow:1px 1px #3c5469;box-shadow:inset 1px 2px #78c4ce}
+body:has(.dex-header) #pager button:disabled{color:#778696;opacity:.65}

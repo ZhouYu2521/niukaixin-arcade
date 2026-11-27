@@ -1,0 +1,3599 @@
+{
+  "battle": {
+    "absorb": {
+      "borderColor": {
+        "1": 0.525,
+        "2": 0.294,
+        "3": 0.757,
+        "4": 1
+      },
+      "glowAlpha": 0.9,
+      "glowFalloff": 1,
+      "glowMaxRadiusPx": 15,
+      "glowPulseHz": 0.6,
+      "innerTintAlpha": 0.25,
+      "outlineAlphaThreshold": 0.01
+    },
+    "absorbJitter": {
+      "ampPx": 1,
+      "axis": "x",
+      "flashAmpPx": 0,
+      "flashTriThreshold": 0.9,
+      "flashWindow": {
+        "1": 0.4,
+        "2": 0.6
+      },
+      "peakThreshold": 0.94
+    },
+    "allySize32": 64,
+    "animDesync": {
+      "attackOffsetMax": 0.12
+    },
+    "aura": {
+      "alpha": 0.45,
+      "color": {
+        "1": 0.55,
+        "2": 0.8,
+        "3": 1
+      },
+      "enabled": false,
+      "xScaleMul": 2.2,
+      "yScaleMul": 1.3
+    },
+    "darkHarvestColor": {
+      "1": 0.7,
+      "2": 0.4,
+      "3": 1
+    },
+    "enemyDetectXFrac": 0.8,
+    "enemyOffscreenSpawn": {
+      "enabled": true,
+      "offsetPx": 30,
+      "variancePx": 24
+    },
+    "enemyScale": 2,
+    "enemySpawnDelay": 1,
+    "glowFadeInSec": 0.5,
+    "glowFadeOutSec": 0.5,
+    "glowPulseHz": 1.2,
+    "glowRadiusInSec": 0.5,
+    "glowRadiusOutSec": 0.5,
+    "gradeGlazeAlpha": 0,
+    "heartIcon": {
+      "anchor": "top-left",
+      "hpScaleSub": 1,
+      "padX": 30,
+      "padY": 30
+    },
+    "hitFlashDur": 0.16,
+    "hitFlashMaxAlpha": 0.85,
+    "hitShake": {
+      "ampPx": 4,
+      "dur": 0.18
+    },
+    "hitSquash": {
+      "amt": 0.08,
+      "dur": 0.18
+    },
+    "hpbarGap": 5,
+    "jackpotFoil": {
+      "alpha": 0.22,
+      "angleDeg": 20,
+      "colorGain": 1.1,
+      "cycleSec": 1.6,
+      "film": {
+        "amp": 0.06,
+        "freq": 2
+      },
+      "fresnelPow": 2,
+      "grain": {
+        "amp": 0.08,
+        "scale": 2.2
+      },
+      "mixBP": 0.72,
+      "saturation": 2.8,
+      "scale": 3,
+      "specular": 0.15
+    },
+    "jackpotRainbow": {
+      "alpha": 0.18,
+      "angleDeg": 30,
+      "scale": 2,
+      "speed": 1.45
+    },
+    "judgementEnemySpawnDelay": 0,
+    "legendaryFoil": {
+      "alpha": 0.15,
+      "angleDeg": 20,
+      "colorGain": 1,
+      "cycleSec": 2,
+      "film": {
+        "amp": 0.25,
+        "freq": 2
+      },
+      "fresnelPow": 2.5,
+      "grain": {
+        "amp": 0.2,
+        "scale": 3
+      },
+      "mixBP": 0.55,
+      "pulse": {
+        "amp": 0.05,
+        "hz": 0.3,
+        "minMul": 0.6,
+        "sharpness": 0.3
+      },
+      "saturation": 0.9,
+      "scale": 2.5,
+      "specular": 0.35
+    },
+    "moonRise": {
+      "extraStartPx": -10,
+      "finalLiftPx": 10,
+      "riseSpanPx": 80,
+      "strengthEase": "linear",
+      "sunDropPx": 120
+    },
+    "primeStrengthBeam": {
+      "additiveBlend": true,
+      "alphaBottom": 0.65,
+      "alphaTop": 0,
+      "color": {
+        "1": 1,
+        "2": 0.45,
+        "3": 0.2
+      },
+      "debugWidth": false,
+      "enableSparks": true,
+      "lengthFactor": 0.65,
+      "minOpaqueRunY": 6,
+      "opaqueAlphaThresh": 0.2,
+      "preciseAlphaThresh": 0.15,
+      "preciseWidth": true,
+      "sparkColor": {
+        "1": 1,
+        "2": 0.55,
+        "3": 0.25
+      },
+      "sparkCount": 4,
+      "sparkDirection": "up",
+      "useOpaqueWidth": true,
+      "widthEdgePadPx": 10,
+      "widthPaddingPx": 0,
+      "widthScale": 1
+    },
+    "rangeEllipseYScale": 0.4,
+    "readyIcon": {
+      "anchor": "bottom-right",
+      "cooldown": 0.6,
+      "dpsWindowGap": 0,
+      "padX": 8,
+      "padY": 30
+    },
+    "rosterScale": 1.8,
+    "shadow": {
+      "cavalryOffsetXPx": -2,
+      "dyingStrength": 0.35,
+      "heightRatio": 0.3,
+      "maxHeightPx": 10,
+      "maxWidthPx": 30,
+      "minHeightPx": 6,
+      "minWidthPx": 11,
+      "strength": 0.9,
+      "widthMul": 0.78,
+      "yOffsetPx": 4
+    },
+    "stage6PlanetIdle": {
+      "amplitudePx": 1,
+      "cycleSec": 8,
+      "phase": -0.25
+    },
+    "suddenDeathWipeoutDelay": 2.5,
+    "unitScale": 2,
+    "warlordEffectOffset": {
+      "x": 0,
+      "y": 15
+    }
+  },
+  "battlefieldSections": {
+    "alpha": 1,
+    "battlefield": {
+      "anchor": "battlefield-top-left",
+      "scale": 1,
+      "x": 376,
+      "y": 230
+    },
+    "codex": {
+      "anchor": "battlefield-top-left",
+      "scale": 1,
+      "x": 382,
+      "y": 122
+    },
+    "enabled": true,
+    "hover": {
+      "alphaThreshold": 0.05,
+      "liftPx": 4,
+      "outlineColor": {
+        "1": 0.9294117647058824,
+        "2": 0.9019607843137255,
+        "3": 0.9529411764705882,
+        "4": 1
+      },
+      "radiusPx": 2,
+      "shiftLeftPx": 4
+    },
+    "shop": {
+      "anchor": "battlefield-top-left",
+      "scale": 1,
+      "x": 382,
+      "y": 194
+    },
+    "stone": {
+      "anchor": "battlefield-top-left",
+      "scale": 1,
+      "x": 382,
+      "y": 158
+    }
+  },
+  "bossBar": {
+    "color": {
+      "1": 0.6980392156862745,
+      "2": 0.2,
+      "3": 0.23921568627450981,
+      "4": 1
+    },
+    "nameGapPx": 10,
+    "yOffsetPx": -60
+  },
+  "classCard": {
+    "appear": {
+      "delay": 0.4,
+      "dur": 0.4,
+      "offsetPx": 24
+    },
+    "classSkillTooltipOffsetY": 8,
+    "classSkillTooltipWidth": 160,
+    "descLineSpacing": 1.45,
+    "descOffsetY": 14,
+    "descSidePadPx": -2,
+    "descTextOffsetX": 5,
+    "gapMul": 0.2,
+    "hover": {
+      "insetEnterPx": 6,
+      "leaveExpandPx": 2,
+      "liftPx": 6
+    },
+    "iconOffsetY": -40,
+    "leftCardNudgeX": 2,
+    "middleCardNudgeX": 2,
+    "nameOffsetY": -11.5,
+    "overlayMask": {
+      "holeFracH": 0.075,
+      "holeFracW": 0.053,
+      "padPx": 0
+    },
+    "press": {
+      "dur": 0.12,
+      "scale": 0.94
+    },
+    "randomOptionIconOffsetX": -55,
+    "randomOptionIconOffsetY": 158,
+    "randomOptionIconSizePx": 32,
+    "randomOptionTooltipOffsetY": 2.5,
+    "randomOptionTooltipWidth": 120,
+    "resolve": {
+      "moveDur": 0.35,
+      "outDurMul": 0.45,
+      "outTotalMul": 0.45,
+      "preScaleAdd": 0.28,
+      "settleScale": 0.95,
+      "slamMaxScale": 1.3,
+      "slamMinScale": 0.75,
+      "targetOffsetX": 0,
+      "targetOffsetY": 0
+    },
+    "rightCardNudgeX": 3,
+    "skillFrame": {
+      "enabled": true,
+      "hoverLerpIn": 28,
+      "hoverLerpOut": 20,
+      "hoverShiftLeftPx": 4,
+      "iconInsetPx": 4,
+      "iconOffsetX": -2,
+      "iconOffsetY": -1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rightInsetPx": -40,
+      "scale": 1,
+      "topOffsetPx": 20
+    },
+    "statDeltaColor": {
+      "1": 0.08,
+      "2": 0.55,
+      "3": 0.22,
+      "4": 1
+    },
+    "statLabelColor": {
+      "1": 0.33,
+      "2": 0.28,
+      "3": 0.22,
+      "4": 1
+    },
+    "statOffsetX": 3,
+    "statOffsetY": 13,
+    "statValueColor": {
+      "1": 0.1,
+      "2": 0.1,
+      "3": 0.1,
+      "4": 1
+    },
+    "titleOffsetX": 8,
+    "titleOffsetY": 6,
+    "tooltip": {
+      "followOffsetX": 9,
+      "followOffsetY": -4,
+      "gap": 6
+    }
+  },
+  "classTitleText": {
+    "align": "center",
+    "baselineShiftPx": 0,
+    "color": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    },
+    "insetPx": 0,
+    "maxWidthPadPx": 8,
+    "offsetX": 0,
+    "offsetY": -6.5,
+    "outline": {
+      "color": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1
+      },
+      "diagonal": false,
+      "passes": 4,
+      "thicknessPx": 1
+    },
+    "text": "클래스 전직"
+  },
+  "cloudScroll": {
+    "scale": 2,
+    "speedPx": 6,
+    "tileH": 130,
+    "tileW": 190
+  },
+  "colors": {
+    "$luaRef": "/src.data.constants/colors"
+  },
+  "coreBackground": {
+    "riseDur": 1,
+    "startPhase": "drop",
+    "startU": 0.5
+  },
+  "coreBackgroundNumber": {
+    "fromX": -32,
+    "slideDur": 0.7,
+    "startAfter": "rise",
+    "startDelay": 0.9
+  },
+  "coreCountDisplay": {
+    "align": "left",
+    "color": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    },
+    "max": 8,
+    "scale": 1,
+    "x": 179,
+    "y": 330
+  },
+  "coreEquipped": {
+    "align": "left",
+    "anchor": "below",
+    "banStamp": {
+      "dropPx": 10,
+      "hoverAlpha": 0.52,
+      "impactDurSec": 0.24,
+      "markSizeMul": 0.72,
+      "selectedAlpha": 1,
+      "shake": {
+        "landingRatio": 0.52,
+        "screenAmpPx": 0.55,
+        "screenDurSec": 0.14,
+        "screenFreqHz": 28,
+        "stampAmpPx": 2,
+        "stampFreqHz": 28
+      }
+    },
+    "coinSackAmount": {
+      "color": {
+        "1": 1,
+        "2": 0.78,
+        "3": 0.2,
+        "4": 1
+      },
+      "offsetX": 0,
+      "offsetY": 0,
+      "scale": 1,
+      "shadowColor": {
+        "1": 0.18,
+        "2": 0.1,
+        "3": 0.02,
+        "4": 0.72
+      }
+    },
+    "crookedFang": {
+      "swapDurSec": 0.3
+    },
+    "fx": {
+      "scale": {
+        "amp": 0.08,
+        "enabled": true,
+        "speedHz": 2
+      },
+      "spawn": {
+        "dur": {
+          "1": 0.6,
+          "2": 0.5,
+          "3": 0.4
+        },
+        "mul": 1
+      }
+    },
+    "gapPx": 4,
+    "greedyTailSparkPositions": {
+      "1": {
+        "x": 0.18,
+        "y": 1
+      },
+      "2": {
+        "x": 0.82,
+        "y": 1
+      }
+    },
+    "manualReady": {
+      "alphaMax": 0.68,
+      "alphaMin": 0.12,
+      "color": {
+        "1": 1,
+        "2": 0.72,
+        "3": 0.18,
+        "4": 1
+      },
+      "pressDropPx": 3,
+      "pressDurSec": 0.24,
+      "pressScaleDepth": 0.14,
+      "pulseHz": 1.25,
+      "radiusPx": 3
+    },
+    "manualTarget": {
+      "alphaMax": 0.95,
+      "alphaMin": 0.52,
+      "armSpritePx": 7,
+      "color": {
+        "1": 1,
+        "2": 0.82,
+        "3": 0.3
+      },
+      "hoverAlpha": 1,
+      "hoverColor": {
+        "1": 1,
+        "2": 0.95,
+        "3": 0.72
+      },
+      "padSpritePx": 2,
+      "pulseHz": 1.2
+    },
+    "mercContractUses": {
+      "color": {
+        "1": 0.88,
+        "2": 0.82,
+        "3": 0.73,
+        "4": 0.95
+      },
+      "offsetX": -1,
+      "offsetY": -6,
+      "scale": 1
+    },
+    "preSpin": {
+      "dest": {
+        "anchor": "slot-bottom-center",
+        "offsetX": 20,
+        "offsetY": -42
+      },
+      "enabled": true,
+      "exclude": {
+        "1": "Triggerchest",
+        "2": "EchoMirror",
+        "3": "Resonoscope",
+        "4": "StellarBlessing",
+        "5": "JokerSeed",
+        "6": "Wildcard"
+      },
+      "holdSec": 0.3,
+      "moveSec": 0.25,
+      "returnSec": 0.25,
+      "shake": {
+        "ampPx": 2,
+        "freqHz": 9,
+        "pixelStep": 1,
+        "quantize": true
+      }
+    },
+    "rowGapPx": 4,
+    "sizePx": 16,
+    "tricksterCube": {
+      "turnDurSec": 0.5
+    },
+    "wrapCols": 4,
+    "x": 21,
+    "y": 290
+  },
+  "coreMessage": {
+    "align": "left",
+    "appearDur": 0.25,
+    "appearOffsetPx": -10,
+    "color": {
+      "1": 0.898,
+      "2": 0.886,
+      "3": 0.941,
+      "4": 1
+    },
+    "everyWave": 3,
+    "float": {
+      "ampPx": 0.8,
+      "enabled": false,
+      "phasePerChar": 0,
+      "speedHz": 0.8
+    },
+    "hold": 10000,
+    "jitter": {
+      "ampJitter": 0.15,
+      "ampPx": 0.53,
+      "axis": "xy",
+      "enabled": true,
+      "freqJitter": 0.1,
+      "minAmpPx": 0.53,
+      "pixelStep": 1,
+      "quantize": true,
+      "speedHz": 4
+    },
+    "leaveDur": 0.2,
+    "scale": 1,
+    "scrollJitter": {
+      "ampPx": 2,
+      "axis": "xy",
+      "enabled": true,
+      "pixelStep": 1,
+      "quantize": true,
+      "speedHz": 6.5
+    },
+    "showSprite": false,
+    "showText": false,
+    "typeCharsPerSec": 14,
+    "xOffsetPx": 73,
+    "yOffsetPx": -115
+  },
+  "coreSelect": {
+    "animationFrameSec": 0.07,
+    "buttons": {
+      "gapPx": 20,
+      "hover": {
+        "liftPx": 4
+      },
+      "labelYOffsetPx": -2,
+      "scale": 2,
+      "yOffsetPx": 20
+    },
+    "content": {
+      "desc": {
+        "color": {
+          "1": 0.1803921569,
+          "2": 0.1647058824,
+          "3": 0.1411764706,
+          "4": 1
+        },
+        "lineGapPx": 4,
+        "maxLines": 5,
+        "numberColor": {
+          "1": 0.4392156863,
+          "2": 0.2980392157,
+          "3": 0.7058823529,
+          "4": 1
+        },
+        "symbolColor": {
+          "1": 0.027450980392156862,
+          "2": 0.37254901960784315,
+          "3": 0.47843137254901963,
+          "4": 1
+        },
+        "wrapW": 110,
+        "x": 28,
+        "y": 120
+      },
+      "duration": {
+        "bottomPadPx": 12,
+        "labelColor": {
+          "1": 0.5411764706,
+          "2": 0.4784313725,
+          "3": 0.3725490196,
+          "4": 1
+        },
+        "valueColor": {
+          "1": 0.3098039216,
+          "2": 0.2705882353,
+          "3": 0.2156862745,
+          "4": 1
+        },
+        "x": 2,
+        "y": 220
+      },
+      "icon": {
+        "sizePx": 32,
+        "x": 0,
+        "y": 50
+      },
+      "name": {
+        "color": {
+          "1": 0.4235294118,
+          "2": 0.2980392157,
+          "3": 0.168627451,
+          "4": 1
+        },
+        "x": 2,
+        "y": 25
+      },
+      "padPx": 16,
+      "rarity": {
+        "color": {
+          "1": 0.1803921569,
+          "2": 0.1647058824,
+          "3": 0.1411764706,
+          "4": 1
+        },
+        "gapPx": 4,
+        "x": 0,
+        "y": 110
+      }
+    },
+    "hover": {
+      "insetEnterPx": 6,
+      "leaveExpandPx": 2,
+      "liftPx": 10,
+      "outlineRadiusPx": 2
+    },
+    "yOffsetPx": -30
+  },
+  "cursor": {
+    "hotspotX": 4,
+    "hotspotY": 0
+  },
+  "defeatSprite": {
+    "dur": 3,
+    "offsetX": 0,
+    "offsetY": 100,
+    "scale": 2
+  },
+  "dpsButton": {
+    "alignRight": true,
+    "attachToWindow": true,
+    "followFiremanY": true,
+    "hover": true,
+    "offsetX": 6.5,
+    "offsetY": 0,
+    "outlineColor": {
+      "1": 0.9294117647058824,
+      "2": 0.9019607843137255,
+      "3": 0.9529411764705882,
+      "4": 1
+    },
+    "outlineRadiusPx": 2,
+    "outlineThreshold": 0.5,
+    "panelLeftX": 493,
+    "pressDur": 0.12,
+    "scaleStep": 1,
+    "shadowOffsetX": 0,
+    "shadowOffsetY": 0
+  },
+  "dpsWindow": {
+    "alpha": 1,
+    "ease": "outCubic",
+    "emptyText": {
+      "highRes": true,
+      "text": "전투 기록 없음",
+      "textKey": "dps_window_empty",
+      "x": 573,
+      "y": 126
+    },
+    "offsetX": 0,
+    "offsetY": 0,
+    "slideDur": 0.52,
+    "slotList": {
+      "barFollowSpeed": 9,
+      "countUpDur": 0.65,
+      "damageBarH": 6,
+      "damageBarOffsetY": 15,
+      "damageBarShadowBottomPx": 2.3,
+      "damageBarShadowLeftPx": 2.3,
+      "damageBarW": 88,
+      "damageBarX": 32,
+      "damageTextOffsetX": 0,
+      "damageTextOffsetY": 12,
+      "gap": -2,
+      "gradePalette": {
+        "advanced": {
+          "swaps": {
+            "1": {
+              "to": {
+                "1": 0.41568627450980394,
+                "2": 0.5490196078431373,
+                "3": 0.4470588235294118
+              }
+            },
+            "2": {
+              "to": {
+                "1": 0.17647058823529413,
+                "2": 0.23921568627450981,
+                "3": 0.19215686274509805
+              }
+            },
+            "3": {
+              "to": {
+                "1": 0.25882352941176473,
+                "2": 0.3607843137254902,
+                "3": 0.28627450980392155
+              }
+            }
+          }
+        },
+        "enabled": true,
+        "legendary": {
+          "swaps": {
+            "1": {
+              "to": {
+                "1": 0.6274509803921569,
+                "2": 0.5294117647058824,
+                "3": 0.35294117647058826
+              }
+            },
+            "2": {
+              "to": {
+                "1": 0.21568627450980393,
+                "2": 0.16470588235294117,
+                "3": 0.11764705882352941
+              }
+            },
+            "3": {
+              "to": {
+                "1": 0.43137254901960786,
+                "2": 0.3333333333333333,
+                "3": 0.19607843137254902
+              }
+            }
+          }
+        },
+        "normal": {
+          "enabled": false
+        },
+        "prism": {
+          "foil": true
+        },
+        "rare": {
+          "swaps": {
+            "1": {
+              "to": {
+                "1": 0.3607843137254902,
+                "2": 0.4549019607843137,
+                "3": 0.5725490196078431
+              }
+            },
+            "2": {
+              "to": {
+                "1": 0.13725490196078433,
+                "2": 0.17647058823529413,
+                "3": 0.23921568627450981
+              }
+            },
+            "3": {
+              "to": {
+                "1": 0.20784313725490197,
+                "2": 0.29411764705882354,
+                "3": 0.4196078431372549
+              }
+            }
+          }
+        },
+        "source": {
+          "1": {
+            "1": 0.3843137254901961,
+            "2": 0.3333333333333333,
+            "3": 0.396078431372549
+          },
+          "2": {
+            "1": 0.1803921568627451,
+            "2": 0.13333333333333333,
+            "3": 0.1843137254901961
+          },
+          "3": {
+            "1": 0.24313725490196078,
+            "2": 0.20784313725490197,
+            "3": 0.27450980392156865
+          }
+        },
+        "special": {
+          "swaps": {
+            "1": {
+              "to": {
+                "1": 0.6509803921568628,
+                "2": 0.37254901960784315,
+                "3": 0.6039215686274509
+              }
+            },
+            "2": {
+              "to": {
+                "1": 0.25882352941176473,
+                "2": 0.13333333333333333,
+                "3": 0.23529411764705882
+              }
+            },
+            "3": {
+              "to": {
+                "1": 0.44313725490196076,
+                "2": 0.20392156862745098,
+                "3": 0.3843137254901961
+              }
+            }
+          }
+        },
+        "threshold": 0.05
+      },
+      "orderFollowSpeed": 8,
+      "portraitScale": 2,
+      "portraitX": 6,
+      "portraitY": 6,
+      "scale": 2,
+      "scrollSpeed": 18,
+      "scrollbarColor": {
+        "1": 0.45098039215686275,
+        "2": 0.40784313725490196,
+        "3": 0.4980392156862745,
+        "4": 0.95
+      },
+      "scrollbarH": 172,
+      "scrollbarTrackColor": {
+        "1": 0.1843137254901961,
+        "2": 0.1607843137254902,
+        "3": 0.2196078431372549,
+        "4": 0.9
+      },
+      "scrollbarW": 2,
+      "scrollbarX": 634,
+      "scrollbarY": 48,
+      "skillDamageColor": {
+        "1": 0.2901960784313726,
+        "2": 0.5607843137254902,
+        "3": 0.9058823529411765,
+        "4": 1
+      },
+      "viewH": 172,
+      "wheelW": 131,
+      "x": 507,
+      "y": 48
+    },
+    "tabs": {
+      "gap": 2,
+      "w": 28,
+      "x": 512
+    },
+    "title": {
+      "barH": 24,
+      "barY": 16,
+      "color": {
+        "1": 1,
+        "2": 0.9,
+        "3": 0.5,
+        "4": 1
+      },
+      "highRes": true,
+      "scale": 1.5,
+      "text": "지난 전투 피해량",
+      "textKey": "dps_window_title",
+      "x": 510,
+      "y": 19
+    }
+  },
+  "fastForwardButton": {
+    "offsetX": -8,
+    "offsetY": 18,
+    "pressDur": 0.1
+  },
+  "fireman": {
+    "anchor": "battlefield-bottom-left",
+    "offsetX": 16,
+    "offsetY": -200,
+    "scaleStep": 2
+  },
+  "gameOver": {
+    "bestUnitLabelY": 150,
+    "buttonGap": 14,
+    "buttonYOffset": -95,
+    "endlessCaptionY": 25,
+    "endlessTitleLift": 5,
+    "leftColRatio": 0.425,
+    "playTimeLabelY": 185,
+    "playTimeValueY": 205,
+    "rewardBlockOffsetX": -2,
+    "rewardIconOffsetX": 0,
+    "rewardIconOffsetY": -3,
+    "rewardY": 320,
+    "rewardYOffset": 30,
+    "rightColRatio": 0.58,
+    "sharedInfoY": 241,
+    "spriteOffsetX": 0,
+    "spriteOffsetY": -10,
+    "titleY": 105,
+    "unitNameY": 237,
+    "waveY": 148,
+    "windowOffsetY": -20
+  },
+  "goldDisplay": {
+    "align": "right",
+    "color": {
+      "1": 0.8431372549,
+      "2": 0.7058823529,
+      "3": 0.4156862745,
+      "4": 1
+    },
+    "enabled": true,
+    "integerScale": true,
+    "scale": 1,
+    "x": 288,
+    "y": 10
+  },
+  "heartIdle": {
+    "ampPx": 2,
+    "freq": 0.6
+  },
+  "heartNumber": {
+    "align": "center",
+    "color": {
+      "1": 1,
+      "2": 0.5215686275,
+      "3": 0.5215686275,
+      "4": 1
+    },
+    "integerScale": true,
+    "offsetX": -258,
+    "offsetY": -69,
+    "targetH": 8,
+    "useFont": true,
+    "x": 576,
+    "y": 79
+  },
+  "heartOverlay": {
+    "xOffsetPx": 0,
+    "yOffsetPx": -14
+  },
+  "heartShake": {
+    "ampPx": 2,
+    "dur": 0.22,
+    "freq": 20
+  },
+  "imprintPanel": {
+    "emptyText": {
+      "offsetX": 70,
+      "offsetY": 7
+    },
+    "iconOffset": {
+      "x": 11,
+      "y": 14
+    },
+    "imprintDesc": {
+      "gapY": 8,
+      "offsetX": 18
+    },
+    "imprintName": {
+      "offsetX": 24,
+      "offsetY": 26
+    },
+    "lockedText": {
+      "offsetX": 70,
+      "offsetY": 7
+    },
+    "preview": {
+      "cancelBtn": {
+        "offsetX": 10,
+        "offsetY": 16
+      },
+      "cancelBtnWhenConvert": {
+        "extraDown": 27
+      },
+      "cancelLabel": {
+        "offsetX": 0,
+        "offsetY": 5.5
+      },
+      "convertBtn": {
+        "offsetX": 0,
+        "offsetY": 36
+      },
+      "convertLabel": {
+        "offsetX": 0,
+        "offsetY": -5
+      },
+      "gainBg": {
+        "offsetX": 0,
+        "offsetY": -10
+      },
+      "gainLabel": {
+        "offsetX": -42,
+        "offsetY": 8
+      },
+      "offsetX": -125,
+      "offsetY": -5
+    },
+    "promotionBar": {
+      "accentColor": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 0.15
+      },
+      "bgColor": {
+        "1": 0.03,
+        "2": 0.16,
+        "3": 0.08,
+        "4": 0.85
+      },
+      "bloom": {
+        "alpha": 0.06,
+        "color": {
+          "1": 0.35,
+          "2": 1,
+          "3": 0.45,
+          "4": 1
+        },
+        "enabled": true,
+        "expand": 10,
+        "layers": 18,
+        "pulseAmp": 0,
+        "pulseHz": 0,
+        "softness": 2.8
+      },
+      "borderColor": {
+        "1": 0.6,
+        "2": 0.6,
+        "3": 0.6,
+        "4": 0.8
+      },
+      "fillColor": {
+        "1": 0.2,
+        "2": 0.88,
+        "3": 0.35,
+        "4": 1
+      },
+      "gridColor": {
+        "1": 0.02,
+        "2": 0.12,
+        "3": 0.05,
+        "4": 0.55
+      },
+      "height": 14,
+      "offsetX": 10,
+      "offsetY": 12,
+      "previewAlphaMax": 0.95,
+      "previewAlphaMin": 0,
+      "previewColor": {
+        "1": 0.35,
+        "2": 1,
+        "3": 0.45,
+        "4": 1
+      },
+      "previewPulseHz": 1.6,
+      "previewWhiteMixMax": 1,
+      "starOffsetX": 0,
+      "starOffsetY": 0.5,
+      "stoneQuestCards": {
+        "1": {
+          "bar": {
+            "x": 3,
+            "y": 3
+          },
+          "desc": {
+            "x": 0,
+            "y": 7
+          },
+          "grade": {
+            "x": 4,
+            "y": -5
+          },
+          "icon": {
+            "x": 2,
+            "y": 27
+          },
+          "infoIcon": {
+            "x": 100,
+            "y": 60
+          },
+          "name": {
+            "x": 2,
+            "y": -14
+          },
+          "progText": {
+            "x": 3,
+            "y": 18
+          },
+          "slotText": {
+            "x": 0,
+            "y": 11
+          },
+          "status": {
+            "x": 3,
+            "y": 85
+          }
+        },
+        "2": {
+          "bar": {
+            "x": 3,
+            "y": 3
+          },
+          "desc": {
+            "x": 0,
+            "y": 7
+          },
+          "grade": {
+            "x": 4,
+            "y": -5
+          },
+          "icon": {
+            "x": 2,
+            "y": 27
+          },
+          "infoIcon": {
+            "x": 10,
+            "y": 12
+          },
+          "name": {
+            "x": 2,
+            "y": -14
+          },
+          "progText": {
+            "x": 3,
+            "y": 18
+          },
+          "slotText": {
+            "x": 0,
+            "y": 11
+          },
+          "status": {
+            "x": 3,
+            "y": 85
+          }
+        },
+        "3": {
+          "bar": {
+            "x": 3,
+            "y": 3
+          },
+          "desc": {
+            "x": 0,
+            "y": 7
+          },
+          "grade": {
+            "x": 4,
+            "y": -5
+          },
+          "icon": {
+            "x": 2,
+            "y": 27
+          },
+          "infoIcon": {
+            "x": 10,
+            "y": 12
+          },
+          "name": {
+            "x": 2,
+            "y": -14
+          },
+          "progText": {
+            "x": 3,
+            "y": 18
+          },
+          "slotText": {
+            "x": 0,
+            "y": 11
+          },
+          "status": {
+            "x": 3,
+            "y": 85
+          }
+        },
+        "barBgColor": {
+          "1": 0.62,
+          "2": 0.58,
+          "3": 0.45,
+          "4": 0.65
+        },
+        "barH": 3,
+        "barW": 100,
+        "cardH": 320,
+        "cardW": 180,
+        "completeColor": {
+          "1": 0.15,
+          "2": 0.55,
+          "3": 0.25,
+          "4": 1
+        },
+        "descColor": {
+          "1": 0.325,
+          "2": 0.275,
+          "3": 0.216,
+          "4": 1
+        },
+        "descNumberColor": {
+          "1": 0.66,
+          "2": 0.33,
+          "3": 0.04,
+          "4": 1
+        },
+        "descTermColor": {
+          "1": 0.58,
+          "2": 0.18,
+          "3": 0.14,
+          "4": 1
+        },
+        "descW": 105,
+        "failedColor": {
+          "1": 0.55,
+          "2": 0.22,
+          "3": 0.18,
+          "4": 1
+        },
+        "gapMul": 0.2,
+        "grade": {
+          "scale": 2,
+          "x": -10,
+          "y": 12
+        },
+        "hover": {
+          "liftPx": 6
+        },
+        "incompleteColor": {
+          "1": 0.58,
+          "2": 0.4,
+          "3": 0.12,
+          "4": 1
+        },
+        "infoIcon": {
+          "scale": 2,
+          "x": 10,
+          "y": 12
+        },
+        "lineSpacing": 7,
+        "progTextScale": 1,
+        "slotText": {
+          "color": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "letterSpacing": 4,
+          "scale": 1,
+          "x": 0,
+          "y": 11
+        }
+      },
+      "textColor": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "textOffsetX": 2,
+      "textOffsetY": 12,
+      "textScale": 0.8
+    },
+    "randomOption": {
+      "gap": 0,
+      "maxSlots": 5,
+      "outlineColor": {
+        "1": 0.08235294117647059,
+        "2": 0.08235294117647059,
+        "3": 0.10980392156862745,
+        "4": 1
+      },
+      "size": 32,
+      "tooltipOffsetY": 14,
+      "x": 34,
+      "y": 393
+    },
+    "skillFrame": {
+      "enabled": true,
+      "iconInsetPx": 4,
+      "iconOffsetX": -2,
+      "iconOffsetY": -1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rightInsetPx": 432,
+      "scale": 1,
+      "tooltipOffsetY": 2,
+      "topOffsetPx": 24
+    },
+    "slotBg": {
+      "offsetX": 4,
+      "offsetY": 11
+    },
+    "slotGap": -1,
+    "slotH": 320,
+    "slotW": 180,
+    "slotX": 15,
+    "slotY": 96,
+    "text": {
+      "absorbLockIcon": {
+        "dx": 0,
+        "dy": 0,
+        "gap": 4,
+        "hoverBrightAlpha": 0.25,
+        "scale": 1
+      },
+      "absorbLv": {
+        "dyFromName": 2,
+        "x": 26,
+        "y": 65
+      },
+      "faction": {
+        "dx": 0,
+        "dy": 3,
+        "gap": 8,
+        "hoverBrightAlpha": 0.22,
+        "hoverPad": 2,
+        "outline": true,
+        "scale": 1
+      },
+      "infoIcon": {
+        "dx": 68,
+        "dy": 3,
+        "hoverBrightAlpha": 0.4,
+        "scale": 1
+      },
+      "name": {
+        "x": 24,
+        "y": 26
+      }
+    }
+  },
+  "infoOverlay": {
+    "bob": {
+      "ampPx": 4,
+      "enabled": true,
+      "freqHz": 0.18,
+      "pixelStep": 1,
+      "quantize": true
+    },
+    "hiddenY": -360,
+    "ropeYOffsetPx": -10,
+    "snapEps": 0.5,
+    "spring": {
+      "damping": 14,
+      "k": 90,
+      "maxVel": 2000
+    },
+    "targetLabel": {
+      "align": "center",
+      "bottomPadPx": 22,
+      "color": {
+        "1": 0.949,
+        "2": 0.902,
+        "3": 0.788,
+        "4": 1
+      },
+      "outline": {
+        "basePx": 1,
+        "color": {
+          "1": 0.22745098039215686,
+          "2": 0.1607843137254902,
+          "3": 0.2235294117647059,
+          "4": 1
+        },
+        "enabled": false,
+        "scaleWith": true
+      },
+      "scale": 1,
+      "tier3YOffsetPx": -158,
+      "x": 527,
+      "y": 68
+    },
+    "text": {
+      "bodyColor": {
+        "1": 0.898,
+        "2": 0.886,
+        "3": 0.941,
+        "4": 1
+      },
+      "bodyScale": 1,
+      "descOffsetY": 18,
+      "descWrapWidthPx": 96,
+      "lineGapPx": 1,
+      "lineSpacingMul": 1.45,
+      "numberColor": {
+        "1": 1,
+        "2": 0.839,
+        "3": 0.353,
+        "4": 1
+      },
+      "titleColor": {
+        "1": 0.949,
+        "2": 0.902,
+        "3": 0.788,
+        "4": 1
+      },
+      "titleOffsetY": -11,
+      "titleScale": 1,
+      "w": 345,
+      "x": 179,
+      "xOffsetPx": 300,
+      "y": 79
+    },
+    "visibleY": 0
+  },
+  "itemInfoOverlay": {
+    "hiddenY": -360,
+    "ropeYOffsetPx": -10,
+    "snapEps": 0.5,
+    "spring": {
+      "damping": 14,
+      "k": 90,
+      "maxVel": 2000
+    },
+    "text": {
+      "bodyColor": {
+        "1": 0.898,
+        "2": 0.886,
+        "3": 0.941,
+        "4": 1
+      },
+      "bodyScale": 1,
+      "descWrapWidthPx": 345,
+      "lineGapPx": 1,
+      "lineSpacingMul": 1.45,
+      "numberColor": {
+        "1": 1,
+        "2": 0.839,
+        "3": 0.353,
+        "4": 1
+      },
+      "titleColor": {
+        "1": 0.949,
+        "2": 0.902,
+        "3": 0.788,
+        "4": 1
+      },
+      "titleScale": 1,
+      "w": 345,
+      "x": 478,
+      "y": 93
+    },
+    "visibleY": 0
+  },
+  "itemInventory": {
+    "icon": {
+      "center": true,
+      "offsetX": 0,
+      "offsetY": 13,
+      "scale": 1
+    },
+    "panel": {
+      "anchor": "battlefield-bottom-left",
+      "clickPop": {
+        "downDurSec": 0.16,
+        "upDurSec": 0.16,
+        "upPx": 10
+      },
+      "cooldown": {
+        "alpha": 0.45,
+        "color": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1
+        },
+        "durSec": 3,
+        "progressAlpha": 0.35,
+        "progressColor": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1
+        }
+      },
+      "cooltimeOffsetY": 13,
+      "dropDur": 0.7,
+      "dropEndOffsetPx": 0,
+      "dropStartOffsetPx": -50,
+      "gapX": 0,
+      "hoverDownPx": 3,
+      "hoverInRate": 12,
+      "hoverOutRate": 10,
+      "hoverUpOnCooldownPx": 4,
+      "offsetX": 5,
+      "offsetY": -55,
+      "scale": 1,
+      "shadow": {
+        "greyoutBrightness": 0.7
+      },
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 4
+    }
+  },
+  "itemShop": {
+    "itemLayout": {
+      "centerIcon": true,
+      "cooldown": {
+        "absolute": false,
+        "color": {
+          "1": 1,
+          "2": 0.839,
+          "3": 0.353,
+          "4": 1
+        },
+        "fixedLines": 3,
+        "gapPx": 25,
+        "offsetX": 216,
+        "offsetY": -130,
+        "scale": 1
+      },
+      "descLineGapPx": 5,
+      "descMaxWidth": 95,
+      "descViewportHeightPx": 80,
+      "effectColor": {
+        "1": 0.82,
+        "2": 0.84,
+        "3": 0.86,
+        "4": 1
+      },
+      "effectOffsetX": 216,
+      "effectOffsetY": -109,
+      "effectScale": 1,
+      "iconOffsetX": 0,
+      "iconOffsetY": 7,
+      "iconScale": 1,
+      "nameColor": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "nameOffsetX": 217,
+      "nameOffsetY": -134,
+      "nameRarityColors": {
+        "L": {
+          "1": 0.9647058823529412,
+          "2": 0.7411764705882353,
+          "3": 0.40784313725490196,
+          "4": 1
+        },
+        "R": {
+          "1": 0.5529411764705883,
+          "2": 0.7333333333333333,
+          "3": 1,
+          "4": 1
+        },
+        "U": {
+          "1": 0.5568627450980392,
+          "2": 0.8509803921568627,
+          "3": 0.6274509803921569,
+          "4": 1
+        }
+      },
+      "nameScale": 1,
+      "priceColor": {
+        "1": 0.615686274509804,
+        "2": 0.792156862745098,
+        "3": 0.9411764705882353,
+        "4": 1
+      },
+      "priceOffsetX": 10,
+      "priceOffsetY": 54,
+      "priceScale": 1,
+      "stripEnglishParen": true
+    },
+    "slots": {
+      "baseX": 254,
+      "baseY": 185,
+      "countDelete": 1,
+      "countReroll": 1,
+      "countSell": 3,
+      "deleteGapPx": 30,
+      "hover": {
+        "liftPx": 4,
+        "outlineColor": {
+          "1": 0.9294117647058824,
+          "2": 0.9019607843137255,
+          "3": 0.9529411764705882,
+          "4": 1
+        },
+        "outlineRadiusPx": 2,
+        "outlineThreshold": 0.5,
+        "useUnitPixelThickness": true
+      },
+      "rerollGapPx": 6,
+      "scale": 1,
+      "spacingPx": 6
+    },
+    "typeCharsPerSec": 70
+  },
+  "jackpotBanner": {
+    "color": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    },
+    "fadeInSec": 0.2,
+    "fadeOutSec": 0.5,
+    "foil": {
+      "alpha": 0.6,
+      "angleDeg": 12,
+      "colorGain": 1,
+      "cycleSec": 4,
+      "film": {
+        "amp": 0.1,
+        "freq": 0.8
+      },
+      "fresnelPow": 2,
+      "grain": {
+        "amp": 0.12,
+        "scale": 85
+      },
+      "mixBP": 0.85,
+      "saturation": 2,
+      "scale": 1.6,
+      "specular": 0.1
+    },
+    "holdSec": 4,
+    "machineShake": {
+      "ampPx": 3,
+      "enabled": true,
+      "freqHz": 2.8,
+      "pixelStep": 1,
+      "quantize": true
+    },
+    "offsetX": -20,
+    "offsetY": -25,
+    "outline": {
+      "color": {
+        "1": 0.20392156862745098,
+        "2": 0.15294117647058825,
+        "3": 0.18823529411764706,
+        "4": 1
+      },
+      "radiusPx": 2
+    },
+    "scalePulse": {
+      "amp": 0.8,
+      "duty": 1.58,
+      "enabled": true,
+      "freqHz": 1,
+      "minMul": 1.5,
+      "phase": 0,
+      "smooth": true,
+      "step": 3
+    },
+    "shadow": {
+      "color": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0.55
+      },
+      "dx": 1,
+      "dy": 1
+    },
+    "shake": {
+      "ampPx": 1.5,
+      "enabled": false,
+      "freqHz": 2.2,
+      "pixelStep": 1,
+      "quantize": true
+    },
+    "wave": {
+      "ampPx": 8,
+      "bounceDurSec": 0.26,
+      "freqHz": 4,
+      "perCharDelaySec": 0.08,
+      "phaseShift": 0.45,
+      "restDurSec": 0
+    }
+  },
+  "judgementCountdownText": {
+    "blink": {
+      "enabled": true,
+      "freqHz": 3,
+      "max": 2,
+      "min": 1,
+      "square": true
+    },
+    "colors": {
+      "base": {
+        "1": 0.95,
+        "2": 0.95,
+        "3": 0.97,
+        "4": 1
+      },
+      "judge": {
+        "1": 0.98,
+        "2": 0.84,
+        "3": 0.55,
+        "4": 1
+      },
+      "numberBlink": {
+        "1": 0.95,
+        "2": 0.22,
+        "3": 0.26,
+        "4": 1
+      }
+    },
+    "enabled": true,
+    "iconGapPx": 2,
+    "iconScale": 1,
+    "inWaveIconGapPx": 6,
+    "integerScale": true,
+    "maxW": 76,
+    "scale": 1,
+    "x": 472,
+    "y": 10
+  },
+  "judgementSky": {
+    "blueCut": 0.45,
+    "dark": {
+      "1": 0.32,
+      "2": 0.1,
+      "3": 0.12
+    },
+    "enabled": true,
+    "light": {
+      "1": 0.85,
+      "2": 0.45,
+      "3": 0.45
+    },
+    "mid": {
+      "1": 0.6,
+      "2": 0.22,
+      "3": 0.24
+    },
+    "mixKeep": 0.15,
+    "previewAlways": false,
+    "strengthMul": 0.85
+  },
+  "jungsuDisplay": {
+    "align": "center",
+    "color": {
+      "1": 0.615686274509804,
+      "2": 0.792156862745098,
+      "3": 0.9411764705882353,
+      "4": 1
+    },
+    "enabled": true,
+    "integerScale": true,
+    "scale": 1,
+    "x": 400,
+    "y": 10
+  },
+  "language": "ko",
+  "mainMenuAchievementButton": {
+    "gapFromCollectionPx": 28,
+    "iconScale": 1.5,
+    "labelGapPx": 3,
+    "labelOffsetX": 0,
+    "labelScale": 1.1,
+    "lockedHintGapPx": 8,
+    "lockedHintPadPx": 6,
+    "lockedHintScale": 0.95,
+    "lockedHintTextOffsetY": -2,
+    "offsetX": -14,
+    "offsetY": 0
+  },
+  "mainMenuBackground": {
+    "goblinsFrameDur": 0.15,
+    "mainlayers1ScrollSpeed": 5,
+    "mainlayers2ScrollSpeed": 10,
+    "unitsFrameDur": 0.26
+  },
+  "mainMenuCollectionButton": {
+    "gapFromUpgradePx": 28,
+    "iconScale": 1.5,
+    "labelGapPx": 3,
+    "labelOffsetX": 0,
+    "labelScale": 1.1,
+    "lockedHintGapPx": 8,
+    "lockedHintPadPx": 6,
+    "lockedHintScale": 0.95,
+    "lockedHintTextOffsetY": -1,
+    "offsetX": 142,
+    "offsetY": 0
+  },
+  "mainMenuDiscordButton": {
+    "iconScale": 1.5,
+    "labelGapPx": 3,
+    "labelOffsetX": 0,
+    "labelScale": 1.1,
+    "offsetX": 0,
+    "offsetY": 2,
+    "paddingBottom": 40,
+    "paddingLeft": 26
+  },
+  "mainMenuLogo": {
+    "offsetX": 0,
+    "offsetY": -10,
+    "scale": 2.3,
+    "targetY": 16
+  },
+  "mainMenuUpgradeButton": {
+    "iconScale": 1.5,
+    "labelGapPx": 3,
+    "labelOffsetX": 0,
+    "labelScale": 1.1,
+    "offsetX": -318,
+    "offsetY": 2,
+    "paddingBottom": 40,
+    "paddingRight": 40
+  },
+  "margin": 12,
+  "maxUnit": {
+    "align": "right",
+    "color": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    },
+    "enabled": true,
+    "iconFilter": {
+      "alpha": 0.75,
+      "blend": "alpha"
+    },
+    "iconOffsetX": 88,
+    "iconOffsetY": 0,
+    "max": 10,
+    "overColor": {
+      "1": 1,
+      "2": 0.4196078431,
+      "3": 0.368627451,
+      "4": 1
+    },
+    "scale": 1,
+    "waveText": {
+      "align": "center",
+      "color": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "difficultyMaxWaves": {
+        "1": 10,
+        "2": 20,
+        "3": 30
+      },
+      "enabled": true,
+      "scale": 1,
+      "x": 445,
+      "y": 10
+    },
+    "x": 369,
+    "y": 10
+  },
+  "moneyDisplay": {
+    "align": "right",
+    "enabled": false,
+    "offsetX": -50,
+    "offsetY": -24
+  },
+  "monster": {
+    "eyesShine": {
+      "dur": 0.45,
+      "enabled": true,
+      "fadeIn": 0.25,
+      "left": {
+        "x": 101,
+        "y": 24
+      },
+      "pulse": {
+        "amp": 0.32,
+        "freq": 1.8,
+        "maxScale": 1.6,
+        "minScale": 1.1
+      },
+      "right": {
+        "x": 78,
+        "y": 24
+      },
+      "scaleFrom": 0.1,
+      "scaleTo": 1.6
+    },
+    "headIdle": {
+      "ampPx": 1,
+      "freq": 0.5
+    },
+    "headLaugh": {
+      "ampPx": 3,
+      "dur": 1.2,
+      "freq": 2
+    },
+    "oddsAttention": {
+      "alphaThreshold": 0.01,
+      "bounceDecay": 2.2,
+      "bounceHz": 3.6,
+      "bouncePx": 3,
+      "duration": 2.8,
+      "fadeIn": 0.12,
+      "fadeOut": 0.45,
+      "glowAlpha": 0.18,
+      "glowColor": {
+        "1": 1,
+        "2": 0.68,
+        "3": 0.18
+      },
+      "outlineColor": {
+        "1": 1,
+        "2": 0.78,
+        "3": 0.28,
+        "4": 1
+      },
+      "outlineRadiusPx": 3,
+      "pulseHz": 2.4
+    }
+  },
+  "nudgeButtons": {
+    "disabledDimMul": 0.72,
+    "enabledPulse": {
+      "alphaMax": 0.2,
+      "alphaMin": 0.06,
+      "color": {
+        "1": 1,
+        "2": 1,
+        "3": 1
+      },
+      "enabled": true,
+      "freqHz": 1.15
+    },
+    "gapAboveSpin": 3,
+    "offsetX": 0,
+    "offsetY": 12,
+    "pressAnimDurSec": 0.15,
+    "reelAnimDurSec": 0.18
+  },
+  "pauseOverlay": {
+    "buttonRopes": {
+      "enabled": true,
+      "motion": {
+        "amplitudePx": 2,
+        "basePhase": 0,
+        "enabled": true,
+        "periodSec": 4,
+        "phaseStep": 0.8
+      },
+      "offsetX": 8,
+      "offsetY": -3,
+      "positions": {
+        "1": {
+          "x": 133,
+          "y": 50
+        },
+        "2": {
+          "x": 181,
+          "y": 45
+        },
+        "3": {
+          "x": 229,
+          "y": 48
+        },
+        "4": {
+          "x": 277,
+          "y": 53
+        },
+        "5": {
+          "x": 422,
+          "y": 47
+        }
+      },
+      "scale": 1
+    },
+    "buttons": {
+      "centerX": true,
+      "gapPx": 12,
+      "hover": {
+        "alphaThreshold": 0.01,
+        "liftPx": 4,
+        "outlineColor": {
+          "1": 0.22745098039215686,
+          "2": 0.1607843137254902,
+          "3": 0.2235294117647059,
+          "4": 1
+        },
+        "outlineRadiusPx": 0
+      },
+      "labels": {
+        "offsetX": 10,
+        "offsetY": -1,
+        "perButton": {
+          "optionButton": {
+            "dx": 0,
+            "dy": 0
+          },
+          "playButton": {
+            "dx": 0,
+            "dy": 0
+          },
+          "replayButton": {
+            "dx": 0,
+            "dy": 0
+          },
+          "toMainMenuButton": {
+            "dx": 0,
+            "dy": 0
+          }
+        }
+      },
+      "order": {
+        "1": "option",
+        "2": "play",
+        "3": "replay",
+        "4": "tomainmenu"
+      },
+      "positions": {},
+      "scale": 1,
+      "startY": 210
+    },
+    "codexNoteShiftX": -27,
+    "creditsBackground": {
+      "enabled": true,
+      "offsetX": 0,
+      "offsetY": 0,
+      "scale": 1
+    },
+    "creditsText": {
+      "align": "center",
+      "blankLineGapPx": 10,
+      "bodyColor": {
+        "1": 0.29,
+        "2": 0.24,
+        "3": 0.17,
+        "4": 1
+      },
+      "bodyDe": {
+        "1": "Slotbound",
+        "10": "Hyeongjun Lyu",
+        "11": "Axin",
+        "12": "cchhuumm",
+        "13": "XMehrooz",
+        "14": "Son Hye Seong",
+        "15": "Capybara kid",
+        "16": "",
+        "17": "Danke fürs Spielen!",
+        "18": "",
+        "19": "© 2026 Optima Arch",
+        "2": "",
+        "3": "Entwickelt von",
+        "4": "Min Kim / Optima Arch",
+        "5": "",
+        "6": "Gebietsmusik",
+        "7": "Tsiya",
+        "8": "",
+        "9": "Besonderer Dank"
+      },
+      "bodyEn": {
+        "1": "Slotbound",
+        "10": "Hyeongjun Lyu",
+        "11": "Axin",
+        "12": "cchhuumm",
+        "13": "XMehrooz",
+        "14": "Son Hye Seong",
+        "15": "Capybara kid",
+        "16": "",
+        "17": "Thank you for playing.",
+        "18": "",
+        "19": "© 2026 Optima Arch",
+        "2": "",
+        "3": "Created by",
+        "4": "Min Kim / Optima Arch",
+        "5": "",
+        "6": "Stage Music",
+        "7": "Tsiya",
+        "8": "",
+        "9": "Special Thanks"
+      },
+      "bodyEs": {
+        "1": "Slotbound",
+        "10": "Hyeongjun Lyu",
+        "11": "Axin",
+        "12": "cchhuumm",
+        "13": "XMehrooz",
+        "14": "Son Hye Seong",
+        "15": "Capybara kid",
+        "16": "",
+        "17": "¡Gracias por jugar!",
+        "18": "",
+        "19": "© 2026 Optima Arch",
+        "2": "",
+        "3": "Creado por",
+        "4": "Min Kim / Optima Arch",
+        "5": "",
+        "6": "Música de las zonas",
+        "7": "Tsiya",
+        "8": "",
+        "9": "Agradecimientos especiales"
+      },
+      "bodyFr": {
+        "1": "Slotbound",
+        "10": "Hyeongjun Lyu",
+        "11": "Axin",
+        "12": "cchhuumm",
+        "13": "XMehrooz",
+        "14": "Son Hye Seong",
+        "15": "Capybara kid",
+        "16": "",
+        "17": "Merci d'avoir joué !",
+        "18": "",
+        "19": "© 2026 Optima Arch",
+        "2": "",
+        "3": "Création",
+        "4": "Min Kim / Optima Arch",
+        "5": "",
+        "6": "Musique des zones",
+        "7": "Tsiya",
+        "8": "",
+        "9": "Remerciements"
+      },
+      "bodyIt": {
+        "1": "Slotbound",
+        "10": "Hyeongjun Lyu",
+        "11": "Axin",
+        "12": "cchhuumm",
+        "13": "XMehrooz",
+        "14": "Son Hye Seong",
+        "15": "Capybara kid",
+        "16": "",
+        "17": "Grazie per aver giocato!",
+        "18": "",
+        "19": "© 2026 Optima Arch",
+        "2": "",
+        "3": "Creato da",
+        "4": "Min Kim / Optima Arch",
+        "5": "",
+        "6": "Musica delle aree",
+        "7": "Tsiya",
+        "8": "",
+        "9": "Ringraziamenti speciali"
+      },
+      "bodyJa": {
+        "1": "Slotbound",
+        "10": "リュ・ヒョンジュン",
+        "11": "Axin",
+        "12": "cchhuumm",
+        "13": "XMehrooz",
+        "14": "ソン・ヘソン",
+        "15": "Capybara kid",
+        "16": "",
+        "17": "遊んでいただき",
+        "18": "ありがとうございます。",
+        "19": "",
+        "2": "",
+        "20": "© 2026 Optima Arch",
+        "3": "制作",
+        "4": "ミン・キム / Optima Arch",
+        "5": "",
+        "6": "ステージ音楽",
+        "7": "Tsiya",
+        "8": "",
+        "9": "Special Thanks"
+      },
+      "bodyKo": {
+        "1": "Slotbound",
+        "10": "류형준",
+        "11": "Axin",
+        "12": "cchhuumm",
+        "13": "XMehrooz",
+        "14": "손혜성",
+        "15": "Capybara kid",
+        "16": "",
+        "17": "플레이해주셔서",
+        "18": "감사합니다.",
+        "19": "",
+        "2": "",
+        "20": "© 2026 Optima Arch",
+        "3": "제작",
+        "4": "김민 / Optima Arch",
+        "5": "",
+        "6": "스테이지 음악",
+        "7": "Tsiya",
+        "8": "",
+        "9": "Special Thanks"
+      },
+      "bodyPl": {
+        "1": "Slotbound",
+        "10": "Hyeongjun Lyu",
+        "11": "Axin",
+        "12": "cchhuumm",
+        "13": "XMehrooz",
+        "14": "Son Hye Seong",
+        "15": "Capybara kid",
+        "16": "",
+        "17": "Dziękujemy za grę!",
+        "18": "",
+        "19": "© 2026 Optima Arch",
+        "2": "",
+        "3": "Twórca",
+        "4": "Min Kim / Optima Arch",
+        "5": "",
+        "6": "Muzyka obszarów",
+        "7": "Tsiya",
+        "8": "",
+        "9": "Specjalne podziękowania"
+      },
+      "bodyPt": {
+        "1": "Slotbound",
+        "10": "Hyeongjun Lyu",
+        "11": "Axin",
+        "12": "cchhuumm",
+        "13": "XMehrooz",
+        "14": "Son Hye Seong",
+        "15": "Capybara kid",
+        "16": "",
+        "17": "Obrigado por jogar!",
+        "18": "",
+        "19": "© 2026 Optima Arch",
+        "2": "",
+        "3": "Criação",
+        "4": "Min Kim / Optima Arch",
+        "5": "",
+        "6": "Música das áreas",
+        "7": "Tsiya",
+        "8": "",
+        "9": "Agradecimentos especiais"
+      },
+      "bodyRu": {
+        "1": "Slotbound",
+        "10": "Hyeongjun Lyu",
+        "11": "Axin",
+        "12": "cchhuumm",
+        "13": "XMehrooz",
+        "14": "Son Hye Seong",
+        "15": "Capybara kid",
+        "16": "",
+        "17": "Спасибо за игру!",
+        "18": "",
+        "19": "© 2026 Optima Arch",
+        "2": "",
+        "3": "Разработка",
+        "4": "Min Kim / Optima Arch",
+        "5": "",
+        "6": "Музыка зон",
+        "7": "Tsiya",
+        "8": "",
+        "9": "Особая благодарность"
+      },
+      "bodyScale": 1,
+      "bodyTopGapPx": 12,
+      "bodyTr": {
+        "1": "Slotbound",
+        "10": "Hyeongjun Lyu",
+        "11": "Axin",
+        "12": "cchhuumm",
+        "13": "XMehrooz",
+        "14": "Son Hye Seong",
+        "15": "Capybara kid",
+        "16": "",
+        "17": "Oynadığın için teşekkürler!",
+        "18": "",
+        "19": "© 2026 Optima Arch",
+        "2": "",
+        "3": "Yapımcı",
+        "4": "Min Kim / Optima Arch",
+        "5": "",
+        "6": "Bölüm Müzikleri",
+        "7": "Tsiya",
+        "8": "",
+        "9": "Özel Teşekkürler"
+      },
+      "bodyZh": {
+        "1": "Slotbound",
+        "10": "Hyeongjun Lyu",
+        "11": "Axin",
+        "12": "cchhuumm",
+        "13": "XMehrooz",
+        "14": "Son Hye Seong",
+        "15": "Capybara kid",
+        "16": "",
+        "17": "感谢游玩。",
+        "18": "",
+        "19": "© 2026 Optima Arch",
+        "2": "",
+        "3": "制作",
+        "4": "Min Kim / Optima Arch",
+        "5": "",
+        "6": "关卡音乐",
+        "7": "Tsiya",
+        "8": "",
+        "9": "特别鸣谢"
+      },
+      "bodyZhHant": {
+        "1": "Slotbound",
+        "10": "Hyeongjun Lyu",
+        "11": "Axin",
+        "12": "cchhuumm",
+        "13": "XMehrooz",
+        "14": "Son Hye Seong",
+        "15": "Capybara kid",
+        "16": "",
+        "17": "感謝遊玩。",
+        "18": "",
+        "19": "© 2026 Optima Arch",
+        "2": "",
+        "3": "製作",
+        "4": "Min Kim / Optima Arch",
+        "5": "",
+        "6": "關卡音樂",
+        "7": "Tsiya",
+        "8": "",
+        "9": "特別感謝"
+      },
+      "enabled": true,
+      "lineGapPx": 3,
+      "palette": {
+        "brand": {
+          "1": 0.38,
+          "2": 0.25,
+          "3": 0.14,
+          "4": 1
+        },
+        "copyright": {
+          "1": 0.39,
+          "2": 0.34,
+          "3": 0.24,
+          "4": 1
+        },
+        "credit": {
+          "1": 0.27,
+          "2": 0.3,
+          "3": 0.37,
+          "4": 1
+        },
+        "footer": {
+          "1": 0.39,
+          "2": 0.34,
+          "3": 0.24,
+          "4": 1
+        },
+        "heading": {
+          "1": 0.38,
+          "2": 0.25,
+          "3": 0.14,
+          "4": 1
+        },
+        "label": {
+          "1": 0.38,
+          "2": 0.25,
+          "3": 0.14,
+          "4": 1
+        },
+        "music": {
+          "1": 0.38,
+          "2": 0.25,
+          "3": 0.14,
+          "4": 1
+        },
+        "name": {
+          "1": 0.27,
+          "2": 0.3,
+          "3": 0.37,
+          "4": 1
+        },
+        "thanks": {
+          "1": 0.39,
+          "2": 0.34,
+          "3": 0.24,
+          "4": 1
+        }
+      },
+      "resetGapPx": 40,
+      "scaleWithBackground": true,
+      "scrollArea": {
+        "h": 83,
+        "w": 124,
+        "x": 319,
+        "y": 178
+      },
+      "speedPxPerSec": 13,
+      "syncWithBackground": true,
+      "textScaleWithBackground": true,
+      "title": {
+        "w": 126,
+        "x": 318,
+        "y": 116
+      },
+      "titleColor": {
+        "1": 0.38,
+        "2": 0.25,
+        "3": 0.14,
+        "4": 1
+      },
+      "titleDe": "MITWIRKENDE",
+      "titleEn": "CREDITS",
+      "titleEs": "CRÉDITOS",
+      "titleFr": "CRÉDITS",
+      "titleIt": "RICONOSCIMENTI",
+      "titleJa": "クレジット",
+      "titleKo": "크레딧",
+      "titleOffsetX": 0,
+      "titleOffsetY": 44,
+      "titlePl": "TWÓRCY",
+      "titlePt": "CRÉDITOS",
+      "titleRu": "АВТОРЫ",
+      "titleScale": 1,
+      "titleTr": "YAPIMCILAR",
+      "titleZh": "制作人员",
+      "titleZhHant": "製作團隊"
+    },
+    "hiddenY": -360,
+    "optionButtonDark": {
+      "alignCenterX": true,
+      "enabled": true,
+      "hoverDropPx": 6,
+      "offsetX": 22,
+      "offsetY": 20,
+      "scale": 1
+    },
+    "optionPaperBackground": {
+      "content": {
+        "extraTop": 16,
+        "offsetX": 135,
+        "offsetY": 90,
+        "padX": 72,
+        "padY": 48,
+        "widthAlign": "left",
+        "widthPx": -260
+      },
+      "enabled": true,
+      "offsetX": 0,
+      "offsetY": 0,
+      "scale": 1
+    },
+    "pauseBackground": {
+      "enabled": true,
+      "offsetX": -20,
+      "offsetY": 0,
+      "scale": 1
+    },
+    "pauseTitle": {
+      "align": "center",
+      "color": {
+        "1": 0.1803921568627451,
+        "2": 0.13333333333333333,
+        "3": 0.1843137254901961,
+        "4": 1
+      },
+      "enabled": true,
+      "offsetX": 106,
+      "offsetY": 15,
+      "scale": 1,
+      "text": "menu_pause",
+      "yFrac": 0.22
+    },
+    "playButtonDark": {
+      "alignCenterX": true,
+      "enabled": true,
+      "hoverDropPx": 6,
+      "offsetX": 22,
+      "offsetY": 20,
+      "scale": 1
+    },
+    "playtimeBackground": {
+      "enabled": true,
+      "offsetX": 0,
+      "offsetY": 0,
+      "scale": 1
+    },
+    "playtimeText": {
+      "align": "center",
+      "enabled": true,
+      "offsetX": -81,
+      "time": "00:00:00",
+      "timeColor": {
+        "1": 0.1803921568627451,
+        "2": 0.13333333333333333,
+        "3": 0.1843137254901961,
+        "4": 1
+      },
+      "timeOffsetY": 50,
+      "timeScale": 1,
+      "title": "플레이 시간",
+      "titleColor": {
+        "1": 0.1803921568627451,
+        "2": 0.13333333333333333,
+        "3": 0.1843137254901961,
+        "4": 1
+      },
+      "titleMaxW": 71,
+      "titleOffsetY": 92,
+      "titleScale": 1,
+      "yFracTime": 0.35,
+      "yFracTitle": 0.18
+    },
+    "replayButtonDark": {
+      "alignCenterX": true,
+      "enabled": true,
+      "hoverDropPx": 6,
+      "offsetX": 22,
+      "offsetY": 20,
+      "scale": 1
+    },
+    "ropeYOffsetPx": -8,
+    "settingsDelaySec": 0.35,
+    "snapEps": 0.5,
+    "spring": {
+      "damping": 14,
+      "k": 90,
+      "maxVel": 2000
+    },
+    "toMainMenuButtonDark": {
+      "alignCenterX": true,
+      "enabled": true,
+      "hoverDropPx": 6,
+      "offsetX": 22,
+      "offsetY": 20,
+      "scale": 1
+    },
+    "topbarYOffsetPx": 0,
+    "visibleY": 0,
+    "wikiButtonDark": {
+      "alignCenterX": true,
+      "enabled": true,
+      "hoverDropPx": 6,
+      "offsetX": 22,
+      "offsetY": 20,
+      "scale": 1
+    }
+  },
+  "postfx": {
+    "bloom": {
+      "enabled": true,
+      "knee": 0.2,
+      "radius": 1.25,
+      "strength": 0.8,
+      "temporal": {
+        "enabled": true,
+        "hold": 0.85
+      },
+      "threshold": 0.85
+    },
+    "enabled": true,
+    "grainSharpen": {
+      "enabled": true,
+      "grain": 0.018,
+      "sharpen": 0.1
+    },
+    "toneMap": {
+      "enabled": true,
+      "exposure": 1.1,
+      "gamma": 2
+    },
+    "vignette": {
+      "enabled": true,
+      "roundness": 0.55,
+      "strength": 0.12
+    }
+  },
+  "restartConfirm": {
+    "boardOffsetX": 0,
+    "boardOffsetY": 120,
+    "bottomPadMinPx": 10,
+    "centerFracX": 0.5,
+    "centerFracY": 0.5,
+    "hitPad": {
+      "x": 12,
+      "y": 6
+    },
+    "hoverUnderline": {
+      "color": {
+        "1": 0.9490196078431372,
+        "2": 0.6509803921568628,
+        "3": 0.3686274509803922,
+        "4": 1
+      },
+      "drawDurSec": 0.2,
+      "enabled": true,
+      "gapPx": 8,
+      "padX": 0,
+      "retractDurSec": 0.1,
+      "thicknessSourcePx": 1
+    },
+    "no": {
+      "color": {
+        "1": 0.949,
+        "2": 0.902,
+        "3": 0.788,
+        "4": 1
+      },
+      "offsetX": -70,
+      "offsetY": -10,
+      "xFrac": 0.06,
+      "yFracFromBottom": 0.1
+    },
+    "prompt": {
+      "align": "center",
+      "color": {
+        "1": 0.898,
+        "2": 0.886,
+        "3": 0.941,
+        "4": 1
+      },
+      "offsetX": 0,
+      "offsetY": 0,
+      "topPadMinPx": 16,
+      "yFrac": 0.24
+    },
+    "shadow": {
+      "color": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0.8
+      },
+      "enabled": false,
+      "offsetX": 4,
+      "offsetY": 4
+    },
+    "sidePadMinPx": 10,
+    "spring": {
+      "damping": 12,
+      "k": 90,
+      "maxVel": 2000
+    },
+    "yes": {
+      "color": {
+        "1": 0.949,
+        "2": 0.902,
+        "3": 0.788,
+        "4": 1
+      },
+      "offsetX": 70,
+      "offsetY": -10,
+      "xFrac": 0.06,
+      "yFracFromBottom": 0.1
+    }
+  },
+  "sandboxCoreEquip": {
+    "btnH": 8,
+    "btnW": 11,
+    "equipH": 9,
+    "equipW": 32,
+    "gap": 3,
+    "labelDY": 4,
+    "offsetX": 0,
+    "offsetY": 8
+  },
+  "sandboxJungsu": {
+    "offsetX": 10,
+    "offsetY": -70
+  },
+  "sandboxNextLines": {
+    "labelDY": 4,
+    "offsetX": 0,
+    "offsetY": 160
+  },
+  "sandboxPostFX": {
+    "btnH": 8,
+    "btnW": 20,
+    "gapX": 4,
+    "offsetX": 0,
+    "offsetY": 190
+  },
+  "scale": 0.8,
+  "scrollIntroAnim": {
+    "label": {
+      "color": {
+        "1": 0.4235294118,
+        "2": 0.2980392157,
+        "3": 0.168627451,
+        "4": 1
+      },
+      "completeColor": {
+        "1": 0.8,
+        "2": 0.52,
+        "3": 0.18,
+        "4": 1
+      },
+      "completeOffsetX": -1,
+      "letterSpacing": 1,
+      "maxCount": 5,
+      "offsetX": 0,
+      "offsetY": 2,
+      "outlineColor": {
+        "1": 0.22745098039215686,
+        "2": 0.1607843137254902,
+        "3": 0.2235294117647059,
+        "4": 1
+      },
+      "outlineStep": 1,
+      "pulseAmp": 0.22,
+      "pulseCount": 3,
+      "pulseFreq": 1.6,
+      "scale": 1,
+      "urgentColor": {
+        "1": 0.8,
+        "2": 0.52,
+        "3": 0.18,
+        "4": 1
+      },
+      "urgentThreshold": 2
+    },
+    "returnPrompt": {
+      "minAlpha": 0.9,
+      "outlineColor": {
+        "1": 1,
+        "2": 0.68,
+        "3": 0.22,
+        "4": 1
+      },
+      "outlineRadiusPx": 2,
+      "pulseHz": 0.6,
+      "scaleAmp": 0.08
+    },
+    "scale": 2,
+    "slideDur": 0.4,
+    "slideFromY": -30,
+    "x": 167,
+    "y": -16
+  },
+  "shopKeeper": {
+    "drawScale": 2,
+    "frameCount": 4,
+    "frameDur": 0.5,
+    "frameH": 68,
+    "frameW": 63,
+    "holdFrame": 1,
+    "offsetX": 0,
+    "offsetY": 0,
+    "pauseDur": 1.4,
+    "x": 247,
+    "y": 54
+  },
+  "shopOverlay": {
+    "bob": {
+      "ampPx": 3,
+      "enabled": true,
+      "freqHz": 0.45,
+      "pixelStep": 1,
+      "quantize": false
+    },
+    "hiddenY": -360,
+    "offsetX": -4,
+    "snapEps": 0.5,
+    "spring": {
+      "damping": 12,
+      "k": 64,
+      "maxVel": 1500
+    },
+    "text": {
+      "color": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "piano": {
+        "ampPx": 3,
+        "bounceDurSec": 0.26,
+        "enabled": true,
+        "perCharDelaySec": 0.35,
+        "pixelStep": 1,
+        "quantize": true,
+        "restDurSec": 0
+      },
+      "value": "SHOP",
+      "x": 385,
+      "y": 82
+    },
+    "visibleY": 0
+  },
+  "slot": {
+    "bgAnimX": 0,
+    "bgAnimY": 0,
+    "bgOffsetX": -21,
+    "bgOffsetY": -14,
+    "cellSize": 44,
+    "cols": 3,
+    "gutter": 2,
+    "lineHitSquash": {
+      "amp": 0.04,
+      "ampByLine": {
+        "1": 0.55,
+        "2": 0.75,
+        "3": 1,
+        "4": 1.5,
+        "5": 2
+      },
+      "anchorOffsetX": 0,
+      "anchorOffsetY": 0,
+      "dur": 0.4,
+      "screenShake": {
+        "ampPx": 0.7,
+        "axis": "xy",
+        "byLine": {
+          "1": 0.5,
+          "2": 0.7,
+          "3": 1,
+          "4": 1.25,
+          "5": 1.5
+        },
+        "dur": 0.3,
+        "freq": 22
+      },
+      "shake": {
+        "ampPx": 2,
+        "axis": "xy",
+        "byLine": {
+          "1": 0.55,
+          "2": 0.75,
+          "3": 1,
+          "4": 1.4,
+          "5": 1.8
+        },
+        "dur": 0.4,
+        "freq": 5
+      },
+      "startIndex": 1
+    },
+    "lockSpin": true,
+    "panelPad": 8,
+    "rightmostColOffsetPx": -1,
+    "ropeOffsetY": -32,
+    "rows": 3,
+    "scale": 0.58,
+    "spinImpact": {
+      "ampPx": 3.6,
+      "dur": 0.18
+    },
+    "spinPressFX": {
+      "emulateLineIndex": 3,
+      "jitter": {
+        "ampMul": 0.8,
+        "durMul": 0.8,
+        "freqMul": 1
+      },
+      "screenShake": {
+        "ampMul": 1.3,
+        "durMul": 1,
+        "freqMul": 1
+      },
+      "squash": {
+        "ampMul": 0.6,
+        "durMul": 1
+      }
+    },
+    "spinShake": {
+      "ampPx": 4,
+      "freqA": 1,
+      "freqB": 1.6,
+      "mixA": 0.7,
+      "phaseB": 0.8
+    },
+    "stickyOffsetY": 14,
+    "title": "slots",
+    "winOutlinePixelMul": 2,
+    "winPulse": {
+      "amp": 0.12
+    },
+    "winSymbolWobble": {
+      "ampPx": 3,
+      "decay": true,
+      "freq": 5,
+      "quantize": true
+    }
+  },
+  "slotBlink": {
+    "color": {
+      "1": 1,
+      "2": 0.4196078431,
+      "3": 0.368627451,
+      "4": 1
+    },
+    "enabled": true,
+    "maxAlpha": 0.15,
+    "minAlpha": 0.01,
+    "shake": {
+      "ampPx": 1,
+      "axis": "xy",
+      "enabled": true,
+      "freq": 6
+    },
+    "speedHz": 0.4,
+    "waveShape": "abs-sin"
+  },
+  "slotBookIcon": {
+    "enabled": true,
+    "offsetX": -61,
+    "offsetY": -2,
+    "outlineRadiusPx": 3,
+    "scale": 1,
+    "tooltipGapPx": 4,
+    "tooltipIconGapPx": 6,
+    "tooltipOffsetX": 0,
+    "tooltipOffsetY": -5,
+    "tooltipPadBottomPx": 2,
+    "tooltipPadLeftPx": 2,
+    "tooltipPadRightPx": 2,
+    "tooltipPadTopPx": 2,
+    "tooltipRowGapPx": 4
+  },
+  "spinCountDisplay": {
+    "align": "right",
+    "offsetX": 28,
+    "offsetY": -24,
+    "targetH": 8
+  },
+  "spinPriceDisplay": {
+    "align": "center",
+    "offsetX": -21,
+    "offsetY": -191,
+    "targetH": 8
+  },
+  "spinstick": {
+    "animSpeedSecPerFrame": 0.08,
+    "hitExpandPx": 2,
+    "hitExpandY": -26,
+    "hitOffsetX": -3,
+    "hitOffsetY": -15,
+    "offsetX": -40,
+    "offsetY": 6
+  },
+  "stageSelectOverlay": {
+    "difficultySelect": {
+      "enabled": true,
+      "gapPx": 35,
+      "offsetX": 0,
+      "offsetY": -60,
+      "scale": 1
+    },
+    "difficultyTitle": {
+      "outDur": 0.48,
+      "overshoot": 5,
+      "startY": -80,
+      "targetY": 25,
+      "totalDur": 0.72
+    },
+    "runSaveSlot": {
+      "appearAfterHardProgress": 0.18,
+      "appearSpeed": 1.6,
+      "bottomMargin": 42,
+      "difficultyTextColors": {
+        "easy": {
+          "1": 0.5607843137254902,
+          "2": 0.8117647058823529,
+          "3": 0.5294117647058824,
+          "4": 1
+        },
+        "hard": {
+          "1": 0.9098039215686274,
+          "2": 0.47058823529411764,
+          "3": 0.47058823529411764,
+          "4": 1
+        },
+        "normal": {
+          "1": 0.9098039215686274,
+          "2": 0.7843137254901961,
+          "3": 0.4588235294117647,
+          "4": 1
+        }
+      },
+      "infoTextOffsetY": -10,
+      "infoTextScale": 1.15,
+      "offsetX": 0,
+      "offsetY": 0,
+      "scale": 2.3,
+      "stageTextOffsetX": -11,
+      "subtitleCenterYFrac": 0.67,
+      "textLeftFrac": 0.245,
+      "textRightFrac": 0.945,
+      "titleCenterYFrac": 0.31,
+      "titleSpriteOffsetX": 30,
+      "titleSpriteOffsetY": -12,
+      "titleSpriteScale": 1.5,
+      "waveTextOffsetX": -2
+    },
+    "stage1Title": {
+      "enabled": true,
+      "offsetX": 0,
+      "offsetY": -4,
+      "scale": 1.15,
+      "text": "menu_stage_1_title",
+      "yPx": 194
+    },
+    "stage2Title": {
+      "enabled": true,
+      "offsetX": 0,
+      "offsetY": -4,
+      "scale": 1.15,
+      "text": "menu_stage_name_2",
+      "yPx": 194
+    },
+    "stage3Title": {
+      "enabled": true,
+      "offsetX": 0,
+      "offsetY": -4,
+      "scale": 1.15,
+      "text": "menu_stage_name_3",
+      "yPx": 194
+    },
+    "stage4Title": {
+      "enabled": true,
+      "offsetX": 0,
+      "offsetY": -4,
+      "scale": 1.15,
+      "text": "menu_stage_name_4",
+      "yPx": 194
+    },
+    "stageCards": {
+      "enabled": true,
+      "gapPx": 12,
+      "offsetX": 0,
+      "offsetY": -63
+    },
+    "stageNames": {
+      "1": "STAGE 1",
+      "2": "Deep Cave",
+      "3": "Wasteland",
+      "4": "Lost Ruins",
+      "5": "Crimson Hell",
+      "6": "Split Space"
+    },
+    "title": {
+      "enabled": true,
+      "offsetX": 0,
+      "offsetY": -37,
+      "spriteScale": 1.15,
+      "yFrac": 0.18
+    }
+  },
+  "suddenDeathAlert": {
+    "enabled": true,
+    "hiddenY": -360,
+    "holdSec": 4,
+    "ropeEnabled": true,
+    "ropeYOffsetPx": -10,
+    "spring": {
+      "damping": 14,
+      "k": 90,
+      "maxVel": 2000
+    },
+    "text": {
+      "colors": {
+        "base": {
+          "1": 0.95,
+          "2": 0.95,
+          "3": 0.97,
+          "4": 1
+        },
+        "boss": {
+          "1": 0.96,
+          "2": 0.58,
+          "3": 0.64,
+          "4": 1
+        },
+        "judge": {
+          "1": 0.98,
+          "2": 0.84,
+          "3": 0.55,
+          "4": 1
+        },
+        "numberBlink": {
+          "1": 0.95,
+          "2": 0.22,
+          "3": 0.26,
+          "4": 1
+        },
+        "powerGap": {
+          "1": 0.62,
+          "2": 0.88,
+          "3": 0.8,
+          "4": 1
+        }
+      },
+      "dangerLabelYOffsetPx": -2,
+      "dangerX": 474,
+      "dangerXOffsetEn": -4,
+      "dangerY": 92,
+      "iconGapPx": 2,
+      "iconScale": 1,
+      "iconStartGapPx": 4,
+      "integerScale": true,
+      "scale": 1,
+      "titleNumberBlink": {
+        "enabled": true,
+        "freqHz": 3,
+        "square": true
+      },
+      "titleX": 474,
+      "titleXOffsetEn": -2,
+      "titleY": 68
+    },
+    "visibleY": 0
+  },
+  "synergyButton": {
+    "alignRight": true,
+    "attachToWindow": true,
+    "followFiremanY": true,
+    "gapY": 4,
+    "hover": true,
+    "offsetX": 6.5,
+    "offsetY": -6,
+    "outlineColor": {
+      "1": 0.9294117647058824,
+      "2": 0.9019607843137255,
+      "3": 0.9529411764705882,
+      "4": 1
+    },
+    "outlineRadiusPx": 2,
+    "outlineThreshold": 0.5,
+    "panelLeftX": 493,
+    "pressDur": 0.12,
+    "scaleStep": 1
+  },
+  "synergyWindow": {
+    "alpha": 1,
+    "ease": "outCubic",
+    "emptyText": {
+      "highRes": true,
+      "text": "진영 시너지 없음",
+      "textKey": "synergy_window_empty",
+      "y": 110
+    },
+    "factionList": {
+      "barH": 4,
+      "barOffsetY": 2,
+      "barW": 72,
+      "barX": 560,
+      "bgColor": {
+        "1": 0.16,
+        "2": 0.12,
+        "3": 0.03,
+        "4": 0.85
+      },
+      "bloom": {
+        "color": {
+          "1": 0.89,
+          "2": 0.776,
+          "3": 0.353,
+          "4": 1
+        }
+      },
+      "bottomAir": 6,
+      "countColor": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "countX": 538,
+      "fillColor": {
+        "1": 0.89,
+        "2": 0.776,
+        "3": 0.353,
+        "4": 1
+      },
+      "gridColor": {
+        "1": 0.08,
+        "2": 0.045,
+        "3": 0.01,
+        "4": 0.95
+      },
+      "highRes": true,
+      "iconHoverBrightAlpha": 0.22,
+      "iconHoverPad": 2,
+      "iconOffsetY": 1,
+      "iconOutline": true,
+      "iconOutlineColor": {
+        "1": 0.08235294117647059,
+        "2": 0.08235294117647059,
+        "3": 0.10980392156862745,
+        "4": 1
+      },
+      "iconOutlineRadiusPx": 1.15,
+      "iconOutlineThreshold": 0.05,
+      "iconScale": 1,
+      "iconX": 513,
+      "previewColor": {
+        "1": 0.89,
+        "2": 0.776,
+        "3": 0.353,
+        "4": 1
+      },
+      "rowGap": 22,
+      "rowH": 16,
+      "scale": 1,
+      "scrollSpeed": 18,
+      "scrollbarH": 139,
+      "scrollbarW": 2,
+      "scrollbarX": 634,
+      "scrollbarY": 48,
+      "viewH": 143,
+      "viewTop": 46,
+      "wheelX": 498,
+      "x": -3,
+      "y": 56
+    },
+    "offsetX": 0,
+    "offsetY": 0,
+    "slideDur": 0.52,
+    "title": {
+      "barH": 24,
+      "barY": 16,
+      "color": {
+        "1": 1,
+        "2": 0.9,
+        "3": 0.5,
+        "4": 1
+      },
+      "highRes": true,
+      "scale": 1.5,
+      "text": "진영 시너지",
+      "textKey": "synergy_window_title",
+      "x": 510,
+      "y": 19
+    },
+    "tooltip": {
+      "descriptionLineGap": 3,
+      "effectDescriptionGap": 6,
+      "factionTextColors": {
+        "abyss": {
+          "1": 0.74,
+          "2": 0.54,
+          "3": 1,
+          "4": 1
+        },
+        "arcane": {
+          "1": 0.52,
+          "2": 0.82,
+          "3": 1,
+          "4": 1
+        },
+        "celestial": {
+          "1": 1,
+          "2": 0.88,
+          "3": 0.42,
+          "4": 1
+        },
+        "empire": {
+          "1": 0.55,
+          "2": 0.78,
+          "3": 1,
+          "4": 1
+        },
+        "engineer": {
+          "1": 0.9,
+          "2": 0.78,
+          "3": 0.6,
+          "4": 1
+        },
+        "forest": {
+          "1": 0.48,
+          "2": 0.88,
+          "3": 0.54,
+          "4": 1
+        },
+        "holy": {
+          "1": 1,
+          "2": 0.94,
+          "3": 0.7,
+          "4": 1
+        },
+        "outlaw": {
+          "1": 1,
+          "2": 0.52,
+          "3": 0.42,
+          "4": 1
+        },
+        "tribe": {
+          "1": 1,
+          "2": 0.68,
+          "3": 0.32,
+          "4": 1
+        },
+        "undead": {
+          "1": 0.52,
+          "2": 0.92,
+          "3": 0.82,
+          "4": 1
+        }
+      },
+      "fadeTime": 0.15,
+      "headerSeparatorGap": 5,
+      "hoverDelay": 0.12,
+      "risePx": 2
+    }
+  },
+  "tooltip": {
+    "cornerRadiusPx": 6,
+    "iconFoil": {
+      "alpha": 0.7,
+      "angleDeg": 20,
+      "colorGain": 1.35,
+      "cycleSec": 3.2,
+      "film": {
+        "amp": 0.1,
+        "freq": 2
+      },
+      "fresnelPow": 2,
+      "grain": {
+        "amp": 0.04,
+        "scale": 2
+      },
+      "mixBP": 0.72,
+      "saturation": 1.35,
+      "scale": 0.5,
+      "specular": 0.04
+    },
+    "padPx": 4
+  },
+  "tooltipCfg": {
+    "iconFoil": {
+      "$luaRef": "/ui/tooltip/iconFoil"
+    }
+  },
+  "tutorial": {
+    "absorbColor": {
+      "1": 0.78,
+      "2": 0.63,
+      "3": 0.9
+    },
+    "bodyLines": {
+      "1": {
+        "offsetX": 0,
+        "offsetY": 37
+      },
+      "2": {
+        "offsetX": 0,
+        "offsetY": 61
+      },
+      "3": {
+        "offsetX": 0,
+        "offsetY": 77
+      }
+    },
+    "contentOffsetX": 2,
+    "contentOffsetY": -9,
+    "continuePrompt": {
+      "gapY": 7,
+      "offsetX": 0,
+      "offsetY": 0
+    },
+    "coreCounterFocus": {
+      "h": 44,
+      "pad": 3,
+      "w": 48,
+      "x": 164,
+      "y": -18
+    },
+    "coreCounterTip": {
+      "gapY": 8,
+      "offsetX": 68,
+      "offsetY": 0
+    },
+    "coreSelectTip": {
+      "offsetX": 0,
+      "offsetY": 0,
+      "y": 8
+    },
+    "firemanFocus": {
+      "offsetY": 5,
+      "pad": 6
+    },
+    "goldFocus": {
+      "h": 22,
+      "w": 52,
+      "x": 242,
+      "y": 4
+    },
+    "goldTip": {
+      "gapY": 4,
+      "offsetX": 0,
+      "offsetY": 0
+    },
+    "numberColor": {
+      "1": 0.96,
+      "2": 0.78,
+      "3": 0.32
+    },
+    "positionTip": {
+      "lineGap": 14,
+      "offsetX": 0,
+      "offsetY": 0,
+      "padX": 8,
+      "padY": 8,
+      "textOffsetY": -1,
+      "topY": 12
+    },
+    "readyFocus": {
+      "padX": 6,
+      "padY": 6
+    },
+    "readyTip": {
+      "gapY": 8,
+      "lineGap": 14,
+      "offsetX": 0,
+      "offsetY": 0,
+      "padX": 8,
+      "padY": 8,
+      "textOffsetY": -1
+    },
+    "slotFocus": {
+      "extraH": 54,
+      "extraW": 64,
+      "offsetX": -20,
+      "offsetY": -24
+    },
+    "slotTip": {
+      "autoSize": true,
+      "gapX": -24,
+      "iconOffsetY": 2,
+      "iconScale": 1,
+      "lineGap": 14,
+      "minH": 0,
+      "minW": 0,
+      "offsetY": 24,
+      "padX": 8,
+      "padY": 8,
+      "textOffsetX": 0,
+      "textOffsetY": -1
+    },
+    "startPrompt": {
+      "offsetX": 0,
+      "offsetY": 102
+    },
+    "titleImage": {
+      "offsetX": 0,
+      "offsetY": -10,
+      "scale": 1
+    },
+    "traitColor": {
+      "1": 0.62,
+      "2": 0.86,
+      "3": 0.66
+    },
+    "unitFocus": {
+      "padX": 8,
+      "padY": 6
+    },
+    "unitNameColor": {
+      "1": 1,
+      "2": 0.82,
+      "3": 0.36
+    },
+    "welcomeSkip": {
+      "counterAlpha": 1,
+      "counterGapY": 2,
+      "counterScale": 1,
+      "lockedAlpha": 0.35
+    },
+    "winTip": {
+      "lineGap": 14,
+      "offsetX": 42,
+      "offsetY": 48,
+      "padX": 8,
+      "padY": 8,
+      "textOffsetY": -1,
+      "unitGap": 8,
+      "unitOffsetX": 0,
+      "unitOffsetY": 0
+    }
+  },
+  "unitSpawnBanner": {
+    "anchor": "battlefield_top",
+    "durationSec": 4.4,
+    "fadeInSec": 0.2,
+    "fadeOutSec": 0.9,
+    "gapPx": 6,
+    "offsetX": 0,
+    "offsetY": 60,
+    "scale": 1,
+    "singleLine": false,
+    "text1Scale": 1,
+    "text2Scale": 0.9,
+    "textOffsetX": 0,
+    "textOffsetY": 1,
+    "x": 16,
+    "y": 16
+  },
+  "upgrade": {
+    "tooltip": {
+      "costOffsetY": 0,
+      "costTextOffsetY": -1,
+      "descOffsetY": 0,
+      "nameOffsetY": 0,
+      "statOffsetY": 0.7
+    }
+  },
+  "victorySprite": {
+    "dur": 3,
+    "offsetX": 0,
+    "offsetY": 100,
+    "scale": 2
+  },
+  "virtual": {
+    "$luaRef": "/src.data.constants/virtual"
+  },
+  "virtualBase": {
+    "H": 360,
+    "W": 640
+  },
+  "waveBanner": {
+    "style": "omen"
+  },
+  "waveCounter": {
+    "centerNeighborGapPx": 0,
+    "colorCurrent": {
+      "1": 0.9,
+      "2": 0.92,
+      "3": 0.95,
+      "4": 1
+    },
+    "colorOther": {
+      "1": 0.6,
+      "2": 0.62,
+      "3": 0.66,
+      "4": 0.85
+    },
+    "easing": "easeOutCubic",
+    "offsetX": -8,
+    "offsetY": -5,
+    "outline": {
+      "basePx": 1,
+      "color": {
+        "1": 0.22745098039215686,
+        "2": 0.1607843137254902,
+        "3": 0.2235294117647059,
+        "4": 1
+      },
+      "enabled": true,
+      "scaleWith": true
+    },
+    "outlineOther": {
+      "basePx": 1,
+      "color": {
+        "1": 0.1568627450980392,
+        "2": 0.1411764705882353,
+        "3": 0.1803921568627451,
+        "4": 0.85
+      },
+      "enabled": true,
+      "scaleWith": true
+    },
+    "scaleCurrent": 2,
+    "scaleOther": 1,
+    "slideDuration": 0.3,
+    "spacing": 1,
+    "visibleSlots": 5,
+    "waveGapPx": 5
+  },
+  "waveLabel": {
+    "bgOffsetX": 0,
+    "bgOffsetY": 0,
+    "cornerRadiusPx": 4,
+    "hideAfterSec": 2.5,
+    "integerScale": true,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1,
+    "textOffsetX": 0,
+    "textOffsetY": -1
+  },
+  "windowIntegerScale": true
+}

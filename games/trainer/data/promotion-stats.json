@@ -1,0 +1,897 @@
+{
+  "subclassStats": {
+    "CrownRevenant": {
+      "aspd": 0.8,
+      "atk": 124,
+      "distance": 60,
+      "hp": 650
+    },
+    "FerretTamer": {
+      "aspd": 1,
+      "atk": 34,
+      "distance": 140,
+      "hp": 155
+    },
+    "Illusionist": {
+      "aspd": 0.95,
+      "atk": 66,
+      "distance": 150,
+      "hp": 210
+    },
+    "LegendarySpecter": {
+      "aspd": 0.9,
+      "atk": 86,
+      "distance": 60,
+      "hp": 430
+    },
+    "RarePaladin": {
+      "aspd": 1.1,
+      "atk": 60,
+      "distance": 60,
+      "hp": 340
+    },
+    "Ringmaster": {
+      "aspd": 1,
+      "atk": 50,
+      "distance": 140,
+      "hp": 275
+    },
+    "SpearRevenant": {
+      "aspd": 1.5,
+      "atk": 90,
+      "distance": 65,
+      "hp": 300
+    },
+    "Trickster": {
+      "aspd": 0.95,
+      "atk": 42,
+      "distance": 145,
+      "hp": 125
+    },
+    "검황": {
+      "aspd": 1.4,
+      "atk": 44,
+      "distance": 60,
+      "hp": 260
+    },
+    "게이즈": {
+      "aspd": 1.7,
+      "atk": 78,
+      "distance": 50,
+      "hp": 340
+    },
+    "경기병": {
+      "aspd": 1.2,
+      "atk": 32,
+      "distance": 55,
+      "hp": 170
+    },
+    "고대 창병": {
+      "aspd": 1.3,
+      "atk": 38,
+      "distance": 60,
+      "hp": 210
+    },
+    "광폭 기병": {
+      "aspd": 1.2,
+      "atk": 75,
+      "distance": 55,
+      "hp": 220
+    },
+    "근위병": {
+      "aspd": 1.25,
+      "atk": 26,
+      "distance": 55,
+      "hp": 240
+    },
+    "글래디에이터": {
+      "aspd": 1.5,
+      "atk": 58,
+      "distance": 60,
+      "hp": 250
+    },
+    "금단술사": {
+      "aspd": 1.2,
+      "atk": 62,
+      "distance": 140,
+      "hp": 160
+    },
+    "기사": {
+      "aspd": 1.3,
+      "atk": 25,
+      "distance": 50,
+      "hp": 300
+    },
+    "나이트메어": {
+      "aspd": 1.1,
+      "atk": 72,
+      "distance": 55,
+      "hp": 300
+    },
+    "대사제": {
+      "aspd": 1.3,
+      "atk": 30,
+      "distance": 115,
+      "hp": 160
+    },
+    "대주술사": {
+      "aspd": 1.2,
+      "atk": 36,
+      "distance": 140,
+      "hp": 140
+    },
+    "대천사": {
+      "aspd": 1.2,
+      "atk": 92,
+      "distance": 60,
+      "hp": 460
+    },
+    "데드아이": {
+      "aspd": 0.85,
+      "atk": 62,
+      "distance": 110,
+      "hp": 150
+    },
+    "도끼 기병": {
+      "aspd": 1.2,
+      "atk": 38,
+      "distance": 55,
+      "hp": 110
+    },
+    "도미니온": {
+      "aspd": 1.2,
+      "atk": 124,
+      "distance": 65,
+      "hp": 700
+    },
+    "돌격병": {
+      "aspd": 1.2,
+      "atk": 28,
+      "distance": 55,
+      "hp": 150
+    },
+    "듀라한": {
+      "aspd": 2.2,
+      "atk": 56,
+      "distance": 50,
+      "hp": 300
+    },
+    "드루이드": {
+      "aspd": 1.3,
+      "atk": 34,
+      "distance": 60,
+      "hp": 160
+    },
+    "랜서": {
+      "aspd": 1.4,
+      "atk": 52,
+      "distance": 60,
+      "hp": 220
+    },
+    "랜스마스터": {
+      "aspd": 1.1,
+      "atk": 110,
+      "distance": 90,
+      "hp": 380
+    },
+    "레이븐": {
+      "aspd": 1.7,
+      "atk": 60,
+      "distance": 150,
+      "hp": 210
+    },
+    "레인저": {
+      "aspd": 0.8,
+      "atk": 32,
+      "distance": 110,
+      "hp": 85
+    },
+    "리치": {
+      "aspd": 1.1,
+      "atk": 68,
+      "distance": 150,
+      "hp": 200
+    },
+    "리치로드": {
+      "aspd": 1.1,
+      "atk": 96,
+      "distance": 150,
+      "hp": 280
+    },
+    "리퍼": {
+      "aspd": 1.1,
+      "atk": 90,
+      "distance": 60,
+      "hp": 300
+    },
+    "마검사": {
+      "aspd": 1.6,
+      "atk": 50,
+      "distance": 50,
+      "hp": 280
+    },
+    "마그누스": {
+      "aspd": 0.6,
+      "atk": 135,
+      "distance": 55,
+      "hp": 500
+    },
+    "마도사": {
+      "aspd": 1.2,
+      "atk": 25,
+      "distance": 140,
+      "hp": 80
+    },
+    "망령병": {
+      "aspd": 1.4,
+      "atk": 68,
+      "distance": 60,
+      "hp": 220
+    },
+    "명궁": {
+      "aspd": 1.2,
+      "atk": 46,
+      "distance": 150,
+      "hp": 130
+    },
+    "명사수": {
+      "aspd": 1.5,
+      "atk": 24,
+      "distance": 150,
+      "hp": 110
+    },
+    "무법 기병": {
+      "aspd": 1.2,
+      "atk": 58,
+      "distance": 55,
+      "hp": 180
+    },
+    "무법자": {
+      "aspd": 1.5,
+      "atk": 34,
+      "distance": 55,
+      "hp": 180
+    },
+    "미라지": {
+      "aspd": 0.8,
+      "atk": 112,
+      "distance": 160,
+      "hp": 175
+    },
+    "바그": {
+      "aspd": 1.5,
+      "atk": 40,
+      "distance": 50,
+      "hp": 280
+    },
+    "바바리안": {
+      "aspd": 1.2,
+      "atk": 60,
+      "distance": 55,
+      "hp": 200
+    },
+    "바이킹": {
+      "aspd": 1.2,
+      "atk": 36,
+      "distance": 55,
+      "hp": 135
+    },
+    "발키리": {
+      "aspd": 1.5,
+      "atk": 104,
+      "distance": 70,
+      "hp": 480
+    },
+    "백골 창병": {
+      "aspd": 1.2,
+      "atk": 42,
+      "distance": 60,
+      "hp": 175
+    },
+    "백기사": {
+      "aspd": 1.4,
+      "atk": 64,
+      "distance": 50,
+      "hp": 430
+    },
+    "베테랑": {
+      "aspd": 1.2,
+      "atk": 30,
+      "distance": 60,
+      "hp": 210
+    },
+    "병사": {
+      "aspd": 1.6,
+      "atk": 15,
+      "distance": 50,
+      "hp": 120
+    },
+    "보병": {
+      "aspd": 1.2,
+      "atk": 21,
+      "distance": 55,
+      "hp": 90
+    },
+    "비술사": {
+      "aspd": 1.2,
+      "atk": 36,
+      "distance": 140,
+      "hp": 105
+    },
+    "빅터": {
+      "aspd": 1.2,
+      "atk": 40,
+      "distance": 60,
+      "hp": 180
+    },
+    "빙결여제": {
+      "aspd": 1.4,
+      "atk": 74,
+      "distance": 60,
+      "hp": 360
+    },
+    "사령기병": {
+      "aspd": 1.2,
+      "atk": 46,
+      "distance": 55,
+      "hp": 220
+    },
+    "사수 병사": {
+      "aspd": 1.8,
+      "atk": 24,
+      "distance": 50,
+      "hp": 150
+    },
+    "샐러맨더": {
+      "aspd": 1.1,
+      "atk": 48,
+      "distance": 140,
+      "hp": 165
+    },
+    "서리칼날": {
+      "aspd": 1.4,
+      "atk": 54,
+      "distance": 60,
+      "hp": 260
+    },
+    "석궁수": {
+      "aspd": 1.1,
+      "atk": 16,
+      "distance": 150,
+      "hp": 70
+    },
+    "성기사": {
+      "aspd": 1.5,
+      "atk": 32,
+      "distance": 50,
+      "hp": 240
+    },
+    "성배기사": {
+      "aspd": 1.2,
+      "atk": 88,
+      "distance": 50,
+      "hp": 780
+    },
+    "세라프": {
+      "aspd": 1.5,
+      "atk": 84,
+      "distance": 150,
+      "hp": 280
+    },
+    "셰이드": {
+      "aspd": 1.3,
+      "atk": 54,
+      "distance": 60,
+      "hp": 250
+    },
+    "소울리퍼": {
+      "aspd": 1.1,
+      "atk": 128,
+      "distance": 60,
+      "hp": 430
+    },
+    "수정술사": {
+      "aspd": 1.2,
+      "atk": 44,
+      "distance": 140,
+      "hp": 140
+    },
+    "수호자": {
+      "aspd": 1.3,
+      "atk": 46,
+      "distance": 60,
+      "hp": 220
+    },
+    "순찰자": {
+      "aspd": 1.6,
+      "atk": 12,
+      "distance": 150,
+      "hp": 60
+    },
+    "숲의 심장": {
+      "aspd": 1.2,
+      "atk": 94,
+      "distance": 60,
+      "hp": 680,
+      "speed": 65
+    },
+    "스파르타": {
+      "aspd": 0.8,
+      "atk": 64,
+      "distance": 60,
+      "hp": 380
+    },
+    "슬레이어": {
+      "aspd": 1.6,
+      "atk": 46,
+      "distance": 50,
+      "hp": 240
+    },
+    "실반": {
+      "aspd": 1.2,
+      "atk": 66,
+      "distance": 55,
+      "hp": 420,
+      "speed": 65
+    },
+    "심연술사": {
+      "aspd": 0.9,
+      "atk": 72,
+      "distance": 140,
+      "hp": 150
+    },
+    "심판관": {
+      "aspd": 1.1,
+      "atk": 84,
+      "distance": 60,
+      "hp": 520
+    },
+    "아크메이지": {
+      "aspd": 1,
+      "atk": 110,
+      "distance": 140,
+      "hp": 220
+    },
+    "아포칼립스": {
+      "aspd": 1.1,
+      "atk": 104,
+      "distance": 55,
+      "hp": 430
+    },
+    "암검사": {
+      "aspd": 1.2,
+      "atk": 76,
+      "distance": 50,
+      "hp": 240
+    },
+    "암흑사수": {
+      "aspd": 1.4,
+      "atk": 44,
+      "distance": 150,
+      "hp": 135
+    },
+    "야만 기병": {
+      "aspd": 1.15,
+      "atk": 50,
+      "distance": 55,
+      "hp": 150
+    },
+    "야생법사": {
+      "aspd": 1,
+      "atk": 42,
+      "distance": 50,
+      "hp": 130
+    },
+    "약탈자": {
+      "aspd": 1.5,
+      "atk": 20,
+      "distance": 55,
+      "hp": 95
+    },
+    "엔트": {
+      "aspd": 1.1,
+      "atk": 48,
+      "distance": 60,
+      "hp": 300
+    },
+    "엔트로드": {
+      "aspd": 1.1,
+      "atk": 58,
+      "distance": 60,
+      "hp": 480
+    },
+    "엘프 궁수": {
+      "aspd": 1.7,
+      "atk": 18,
+      "distance": 150,
+      "hp": 90
+    },
+    "엘프 기병": {
+      "aspd": 1.4,
+      "atk": 30,
+      "distance": 55,
+      "hp": 190
+    },
+    "엘프 보병": {
+      "aspd": 1.4,
+      "atk": 24,
+      "distance": 55,
+      "hp": 165
+    },
+    "엘프 현자": {
+      "aspd": 1.6,
+      "atk": 40,
+      "distance": 140,
+      "hp": 150
+    },
+    "엘프기사": {
+      "aspd": 1.5,
+      "atk": 32,
+      "distance": 50,
+      "hp": 320
+    },
+    "엘프법사": {
+      "aspd": 1.35,
+      "atk": 30,
+      "distance": 140,
+      "hp": 100
+    },
+    "엘프병사": {
+      "aspd": 1.6,
+      "atk": 26,
+      "distance": 50,
+      "hp": 160
+    },
+    "염투사": {
+      "aspd": 1.7,
+      "atk": 40,
+      "distance": 50,
+      "hp": 190
+    },
+    "예언자": {
+      "aspd": 1.2,
+      "atk": 112,
+      "distance": 150,
+      "hp": 320
+    },
+    "예지술사": {
+      "aspd": 1.2,
+      "atk": 80,
+      "distance": 150,
+      "hp": 220
+    },
+    "운디네": {
+      "aspd": 1.25,
+      "atk": 58,
+      "distance": 140,
+      "hp": 190
+    },
+    "워록": {
+      "aspd": 1.2,
+      "atk": 72,
+      "distance": 140,
+      "hp": 245
+    },
+    "원시법사": {
+      "aspd": 0.9,
+      "atk": 75,
+      "distance": 50,
+      "hp": 230
+    },
+    "월광사제": {
+      "aspd": 1.2,
+      "atk": 50,
+      "distance": 150,
+      "hp": 230
+    },
+    "윙드 후사르": {
+      "aspd": 1.4,
+      "atk": 44,
+      "distance": 55,
+      "hp": 400
+    },
+    "은빛사수": {
+      "aspd": 0.8,
+      "atk": 104,
+      "distance": 200,
+      "hp": 160
+    },
+    "이클립스": {
+      "aspd": 0.8,
+      "atk": 130,
+      "distance": 250,
+      "hp": 220
+    },
+    "장군": {
+      "aspd": 1.2,
+      "atk": 40,
+      "distance": 60,
+      "hp": 360
+    },
+    "장궁병": {
+      "aspd": 1.2,
+      "atk": 26,
+      "distance": 150,
+      "hp": 120
+    },
+    "정찰병": {
+      "aspd": 1.2,
+      "atk": 14,
+      "distance": 150,
+      "hp": 60
+    },
+    "주술사": {
+      "aspd": 1.2,
+      "atk": 25,
+      "distance": 140,
+      "hp": 80
+    },
+    "중기병": {
+      "aspd": 1.1,
+      "atk": 34,
+      "distance": 55,
+      "hp": 320
+    },
+    "창술사": {
+      "aspd": 1.1,
+      "atk": 68,
+      "distance": 80,
+      "hp": 290
+    },
+    "창위병": {
+      "aspd": 1.35,
+      "atk": 18,
+      "distance": 55,
+      "hp": 120
+    },
+    "창투사": {
+      "aspd": 1.3,
+      "atk": 30,
+      "distance": 60,
+      "hp": 130
+    },
+    "처형자": {
+      "aspd": 1.2,
+      "atk": 82,
+      "distance": 80,
+      "hp": 460
+    },
+    "척탄병": {
+      "aspd": 0.4,
+      "atk": 28,
+      "distance": 140,
+      "hp": 85
+    },
+    "천공병": {
+      "aspd": 1.4,
+      "atk": 68,
+      "distance": 65,
+      "hp": 320
+    },
+    "천사": {
+      "aspd": 1.3,
+      "atk": 66,
+      "distance": 60,
+      "hp": 320
+    },
+    "철기병": {
+      "aspd": 1.22,
+      "atk": 25,
+      "distance": 55,
+      "hp": 125
+    },
+    "철퇴병": {
+      "aspd": 1.4,
+      "atk": 16,
+      "distance": 50,
+      "hp": 100
+    },
+    "초승달 여왕": {
+      "aspd": 1.3,
+      "atk": 70,
+      "distance": 160,
+      "hp": 320
+    },
+    "초원 기병": {
+      "aspd": 0.7,
+      "atk": 48,
+      "distance": 55,
+      "hp": 210
+    },
+    "총포수": {
+      "aspd": 0.8,
+      "atk": 26,
+      "distance": 145,
+      "hp": 70
+    },
+    "치유술사": {
+      "aspd": 1.3,
+      "atk": 18,
+      "distance": 115,
+      "hp": 90
+    },
+    "캐노니어": {
+      "aspd": 0.8,
+      "atk": 52,
+      "distance": 160,
+      "hp": 125
+    },
+    "켄타우로스": {
+      "aspd": 0.8,
+      "atk": 68,
+      "distance": 60,
+      "hp": 300
+    },
+    "큐피드": {
+      "aspd": 1.4,
+      "atk": 58,
+      "distance": 150,
+      "hp": 190
+    },
+    "크로노워커": {
+      "aspd": 1.4,
+      "atk": 108,
+      "distance": 60,
+      "hp": 440,
+      "speed": 75
+    },
+    "타락천사": {
+      "aspd": 1,
+      "atk": 72,
+      "distance": 60,
+      "hp": 350
+    },
+    "템플러": {
+      "aspd": 1.4,
+      "atk": 44,
+      "distance": 50,
+      "hp": 420
+    },
+    "투기 창병": {
+      "aspd": 1.4,
+      "atk": 44,
+      "distance": 60,
+      "hp": 185
+    },
+    "투사": {
+      "aspd": 1.5,
+      "atk": 25,
+      "distance": 50,
+      "hp": 140
+    },
+    "파멸의 천사": {
+      "aspd": 0.9,
+      "atk": 108,
+      "distance": 65,
+      "hp": 560
+    },
+    "팬텀": {
+      "aspd": 2.6,
+      "atk": 72,
+      "distance": 50,
+      "hp": 520
+    },
+    "페이즈": {
+      "aspd": 1.4,
+      "atk": 78,
+      "distance": 55,
+      "hp": 320,
+      "speed": 75
+    },
+    "폭파대장": {
+      "aspd": 0.45,
+      "atk": 36,
+      "distance": 140,
+      "hp": 115
+    },
+    "프랑켄슈타인": {
+      "aspd": 1.2,
+      "atk": 65,
+      "distance": 60,
+      "hp": 280
+    },
+    "플레어": {
+      "aspd": 1.7,
+      "atk": 64,
+      "distance": 50,
+      "hp": 260
+    },
+    "하이 엘프": {
+      "aspd": 1.9,
+      "atk": 26,
+      "distance": 150,
+      "hp": 170
+    },
+    "하이 엘프 기병": {
+      "aspd": 1.5,
+      "atk": 38,
+      "distance": 55,
+      "hp": 340
+    },
+    "하이 엘프 보병": {
+      "aspd": 1.6,
+      "atk": 30,
+      "distance": 55,
+      "hp": 290
+    },
+    "해골 투사": {
+      "aspd": 1.5,
+      "atk": 38,
+      "distance": 50,
+      "hp": 180
+    },
+    "해골궁수": {
+      "aspd": 1.1,
+      "atk": 36,
+      "distance": 150,
+      "hp": 95
+    },
+    "해골술사": {
+      "aspd": 1.2,
+      "atk": 46,
+      "distance": 140,
+      "hp": 125
+    },
+    "해적": {
+      "aspd": 1.7,
+      "atk": 22,
+      "distance": 50,
+      "hp": 90
+    },
+    "해적왕": {
+      "aspd": 1.8,
+      "atk": 36,
+      "distance": 50,
+      "hp": 160
+    },
+    "화령술사": {
+      "aspd": 1.1,
+      "atk": 38,
+      "distance": 140,
+      "hp": 125
+    },
+    "화포수": {
+      "aspd": 0.8,
+      "atk": 38,
+      "distance": 160,
+      "hp": 95
+    },
+    "환수기병": {
+      "aspd": 1.3,
+      "atk": 54,
+      "distance": 55,
+      "hp": 280,
+      "speed": 70
+    },
+    "환영사수": {
+      "aspd": 0.8,
+      "atk": 72,
+      "distance": 160,
+      "hp": 115
+    },
+    "황제": {
+      "aspd": 1.25,
+      "atk": 34,
+      "distance": 60,
+      "hp": 180
+    },
+    "후사르": {
+      "aspd": 1.4,
+      "atk": 34,
+      "distance": 55,
+      "hp": 260
+    },
+    "흑마법사": {
+      "aspd": 1.2,
+      "atk": 48,
+      "distance": 140,
+      "hp": 175
+    },
+    "흑위병": {
+      "aspd": 1.1,
+      "atk": 56,
+      "distance": 75,
+      "hp": 300
+    }
+  }
+}

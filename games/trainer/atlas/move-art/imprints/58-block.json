@@ -1,0 +1,215 @@
+{
+ "frames": [
+  {
+   "filename": "58-block 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 50
+   },
+   "duration": 50
+  },
+  {
+   "filename": "58-block 1",
+   "frame": {
+    "x": 56,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 50
+   },
+   "duration": 50
+  },
+  {
+   "filename": "58-block 2",
+   "frame": {
+    "x": 112,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 50
+   },
+   "duration": 50
+  },
+  {
+   "filename": "58-block 3",
+   "frame": {
+    "x": 0,
+    "y": 50,
+    "w": 56,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 50
+   },
+   "duration": 50
+  },
+  {
+   "filename": "58-block 4",
+   "frame": {
+    "x": 56,
+    "y": 50,
+    "w": 56,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 50
+   },
+   "duration": 50
+  },
+  {
+   "filename": "58-block 5",
+   "frame": {
+    "x": 112,
+    "y": 50,
+    "w": 56,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 50
+   },
+   "duration": 50
+  },
+  {
+   "filename": "58-block 6",
+   "frame": {
+    "x": 0,
+    "y": 100,
+    "w": 56,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 50
+   },
+   "duration": 50
+  },
+  {
+   "filename": "58-block 7",
+   "frame": {
+    "x": 56,
+    "y": 100,
+    "w": 56,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 50
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "58-block.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 168,
+   "h": 150
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "58-block",
+    "from": 0,
+    "to": 7,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "imprints-middle/58-block",
+   "name": "58-block",
+   "fps": 20,
+   "loop": false,
+   "frames": 8,
+   "frameSize": [
+    56,
+    50
+   ],
+   "pivot": [
+    28,
+    25
+   ],
+   "columns": 3
+  }
+ }
+}

@@ -1,0 +1,39 @@
+/* Common message face, with a wide text inset and two distinct blue rims. */
+.game-notice:is(#notice,#status):not(:empty){
+  box-sizing:border-box;
+  margin:0;
+  padding:.48em .9em;
+  border:.2em solid #3d506f;
+  border-radius:.52em;
+  background:#fcfcfd;
+  box-shadow:inset 0 0 0 .15em #adc2e6,0 .09em 0 #29374e;
+  color:#2d3037;
+  font-weight:700;
+  line-height:1.35;
+  text-align:left;
+  text-shadow:0 1px #e1e5ed;
+  overflow-wrap:anywhere;
+  pointer-events:none;
+}
+.game-notice:empty{opacity:0}
+#board .game-notice{
+  /* Centre on the grass and leave a clear lane beside the sortie key. */
+  left:993px;top:auto;bottom:225px;transform:translateX(-50%);
+  width:max-content;max-width:650px;font-size:25px;
+}
+@media(min-width:651px),(orientation:landscape){
+  #board:is(.meter-open,.meter-sliding) .game-notice{left:790px;max-width:480px}
+}
+#selector .game-notice,#status.game-notice{
+  left:50%;width:min(92%,800px);transform:translateX(-50%);
+  font-size:clamp(13px,1.4vw,19px);
+}
+#selector .game-notice{bottom:1%}
+@media(max-width:650px) and (orientation:portrait){
+  #board .game-notice{
+    max-width:calc(900px * var(--fit));font-size:14px;
+    transform:translateX(-50%) scale(var(--inverse-fit));transform-origin:bottom center;
+  }
+  #board.field-view .game-notice{max-width:min(92vw,calc(900px * var(--fit)))}
+  #selector .game-notice,#status.game-notice{font-size:15px}
+}

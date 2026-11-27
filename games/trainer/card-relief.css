@@ -1,0 +1,45 @@
+/* The two nine-slice strips preserve the reference bevel at normal display size. */
+:root{
+ --card-rim:url('ui/reference-card-rim.png') 6 stretch;
+ --card-well:url('ui/reference-card-well.png') 7 stretch;
+ --card-title:#24a8ca;
+ --card-title-light:#85e2f1;
+ --card-title-edge:#b6eff5;
+ --card-title-base:#16809d;
+ --card-ink:#325568;
+ --card-shade:#243f51;
+ --card-title-shadow:-1px 0 var(--card-ink),0 -1px var(--card-ink),1px 0 var(--card-ink),0 1px var(--card-ink),1px 2px var(--card-shade),2px 2px var(--card-shade);
+}
+#fate-stand .prep-stones .stand-face,
+#panel.core-select .core-paper,
+#panel.stone-pick .stone-face,
+#panel.fate-panel .fate-card:not([data-phase=used],[data-phase=ready],[data-phase=held]),
+#panel.fate-panel .fate-card:is([data-phase=ready],[data-phase=held])::before{
+ border:5px solid transparent;border-image:var(--card-rim);background:#f8f8f9;background-clip:padding-box;
+ box-shadow:none;border-radius:0;
+}
+#fate-stand .prep-stones .stand-face,#panel.core-select .core-paper{padding:1px;gap:2px}
+#fate-stand .offer-name,#panel.core-select .core-paper .core-name,
+#panel.stone-pick .stone-face>b,#panel.fate-panel .fate-card-head{
+ color:#f6fcff;background:var(--card-title);border:0;border-radius:2px;
+ box-shadow:inset 1px 1px var(--card-title-light),inset -1px -1px var(--card-title-edge),inset 0 -3px var(--card-title-base);
+ text-shadow:var(--card-title-shadow)
+}
+#panel.fate-panel .fate-card-head h3{text-shadow:var(--card-title-shadow)}
+#fate-stand .offer-art,#fate-stand .offer-desc,#panel.core-select .core-icon,
+#panel.core-select .core-desc,#panel.stone-pick .stone-face::before,#panel.stone-pick .stone-preview,
+#panel.fate-panel .fate-progress{
+ border:5px solid transparent;border-image:var(--card-well);box-shadow:none;background-clip:padding-box
+}
+#fate-stand .offer-desc,#panel.core-select .core-desc,#panel.stone-pick .stone-preview,#panel.fate-panel .fate-progress{
+ background-color:#fafaff;color:#535568;text-shadow:0 1px #d4d3df
+}
+
+#fate-stand .stand-slot[aria-pressed=true],
+#panel.core-select .core-card:enabled:is(:hover,:focus-visible),
+#panel.stone-pick button:enabled:is(:hover,:focus-visible),
+#panel.fate-panel .fate-card:is([data-phase=ready],[data-phase=held]){
+ --card-title:#cf3965;--card-title-light:#ff90ae;--card-title-edge:#ffd0dc;--card-title-base:#a62d52;
+}
+#panel.core-select .core-card:is(:focus-visible,:enabled:hover)::before{--mark:linear-gradient(#ed3e69,#ed3e69)}
+#fate-stand .prep-stones .stand-slot[aria-pressed=true] .stand-face{outline-color:#ed3e69}

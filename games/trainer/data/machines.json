@@ -1,0 +1,103 @@
+{
+  "BLAST_CORES": {
+    "ArsonistLighter": true,
+    "BlastCart": true,
+    "Burstberry": true,
+    "HotChili": true,
+    "OracleHandMirror": true,
+    "PowderKeg": true,
+    "SporeShroom": true,
+    "UpdraftFeather": true
+  },
+  "BLAST_SYMBOLS": {
+    "A": true,
+    "D": true,
+    "H": true,
+    "M": true,
+    "S": true,
+    "W": true
+  },
+  "NUDGE_CORES": {
+    "CycleBell": true,
+    "GoldenCrest": true,
+    "GreedyPearl": true,
+    "JesterCandle": true,
+    "ReboundAxis": true,
+    "ResonoscopeChain": true,
+    "ReverseAxis": true,
+    "SpareBattery": true
+  },
+  "ORDER": {
+    "1": "nudge",
+    "2": "blast"
+  },
+  "defs": {
+    "blast": {
+      "assist": "blast",
+      "descKey": "machine_blast_desc",
+      "id": "blast",
+      "nameKey": "machine_blast_name",
+      "skin": {
+        "body": "src/sprites/background/mainbackground/blast/monsterbody.png",
+        "bodyOffsetX": -6,
+        "button": "src/sprites/background/button/blastbutton.png",
+        "eyes": {
+          "left": {
+            "x": 100,
+            "y": 28
+          },
+          "right": {
+            "x": 78,
+            "y": 28
+          }
+        },
+        "head": "src/sprites/background/mainbackground/blast/monsterhead.png",
+        "headOffsetY": -8,
+        "keepHeadColours": true,
+        "laugh": "src/sprites/background/mainbackground/blast/monsterheadlaugh.png",
+        "left": "src/sprites/background/mainbackground/blast/slotleftbackground.png",
+        "shadow": "src/sprites/background/mainbackground/monsterheadshadow.png",
+        "slot": "src/sprites/background/mainbackground/blast/slotbackground.png",
+        "slotOffsetX": -2,
+        "swap": {
+          "1": "4c3641",
+          "2": "2d2029",
+          "3": "514749",
+          "4": "948b87",
+          "5": "3d3135"
+        }
+      }
+    },
+    "nudge": {
+      "assist": "nudge",
+      "descKey": "machine_nudge_desc",
+      "id": "nudge",
+      "nameKey": "machine_nudge_name",
+      "skin": {
+        "body": "src/sprites/background/mainbackground/monsterbody.png",
+        "eyes": {
+          "left": {
+            "x": 101,
+            "y": 24
+          },
+          "right": {
+            "x": 78,
+            "y": 24
+          }
+        },
+        "head": "src/sprites/background/mainbackground/monsterhead.png",
+        "laugh": "src/sprites/background/mainbackground/monsterheadlaugh.png",
+        "left": "src/sprites/background/mainbackground/slotleftbackground.png",
+        "shadow": "src/sprites/background/mainbackground/monsterheadshadow.png",
+        "slot": "src/sprites/background/mainbackground/slotbackground.png",
+        "swap": {
+          "1": "57404f",
+          "2": "342730",
+          "3": "6b505b",
+          "4": "765961",
+          "5": "3e3546"
+        }
+      }
+    }
+  }
+}

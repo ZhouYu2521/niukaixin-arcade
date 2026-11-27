@@ -1,0 +1,380 @@
+{
+  "archer": {
+    "forceCells": [
+      {
+        "row": 1,
+        "col": 1,
+        "symbol": "W"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "symbol": "S"
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "symbol": "W"
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "symbol": "A"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "symbol": "A"
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "symbol": "A"
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "symbol": "S"
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "symbol": "W"
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "symbol": "S"
+      }
+    ],
+    "stopTimes": [
+      1.85,
+      2.55,
+      3.25
+    ]
+  },
+  "warrior": {
+    "forceCells": [
+      {
+        "row": 1,
+        "col": 1,
+        "symbol": "A"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "symbol": "W"
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "symbol": "S"
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "symbol": "S"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "symbol": "W"
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "symbol": "A"
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "symbol": "A"
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "symbol": "W"
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "symbol": "S"
+      }
+    ],
+    "stopTimes": [
+      1.45,
+      1.9,
+      2.35
+    ]
+  },
+  "mage_spear": {
+    "forceCells": [
+      {
+        "row": 1,
+        "col": 1,
+        "symbol": "S"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "symbol": "W"
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "symbol": "A"
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "symbol": "M"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "symbol": "S"
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "symbol": "W"
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "symbol": "A"
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "symbol": "M"
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "symbol": "S"
+      }
+    ],
+    "stopTimes": [
+      1.45,
+      1.9,
+      2.35
+    ]
+  },
+  "nudge_setup": {
+    "forceCells": [
+      {
+        "row": 1,
+        "col": 1,
+        "symbol": "S"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "symbol": "W"
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "symbol": "A"
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "symbol": "W"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "symbol": "A"
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "symbol": "W"
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "symbol": "S"
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "symbol": "M"
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "symbol": "M"
+      }
+    ],
+    "stopTimes": [
+      1.25,
+      1.65,
+      2.05
+    ]
+  },
+  "core_no_win": {
+    "forceCells": [
+      {
+        "row": 1,
+        "col": 1,
+        "symbol": "W"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "symbol": "S"
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "symbol": "A"
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "symbol": "S"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "symbol": "A"
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "symbol": "W"
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "symbol": "W"
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "symbol": "M"
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "symbol": "S"
+      }
+    ],
+    "stopTimes": [
+      1.45,
+      1.9,
+      2.35
+    ]
+  },
+  "post_core_archer": {
+    "forceCells": [
+      {
+        "row": 1,
+        "col": 1,
+        "symbol": "W"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "symbol": "S"
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "symbol": "W"
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "symbol": "A"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "symbol": "A"
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "symbol": "A"
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "symbol": "S"
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "symbol": "W"
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "symbol": "S"
+      }
+    ],
+    "stopTimes": [
+      1.45,
+      1.9,
+      2.35
+    ]
+  },
+  "post_core_spears": {
+    "forceCells": [
+      {
+        "row": 1,
+        "col": 1,
+        "symbol": "S"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "symbol": "A"
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "symbol": "S"
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "symbol": "S"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "symbol": "W"
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "symbol": "S"
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "symbol": "S"
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "symbol": "A"
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "symbol": "S"
+      }
+    ],
+    "stopTimes": [
+      1.45,
+      1.9,
+      2.35
+    ]
+  }
+}

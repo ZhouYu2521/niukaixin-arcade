@@ -1,0 +1,55 @@
+/* Printed collectible cards: a dark silhouette, a raised white rim and recessed art. */
+#fate-stand:has(.prep-layout){
+ width:min(800px,94vw);max-height:92dvh;overflow:auto;padding:0;
+ border:3px solid #3e4151;outline:2px solid #adb4c3;background:#d9e1e7;
+ box-shadow:inset 2px 2px white,inset -3px -3px #97a2b1,6px 7px #263744
+}
+#fate-stand:has(.prep-layout)>header{
+ padding:7px 17px;background:#276577;border-bottom:3px solid #424c5b;
+ box-shadow:inset 0 3px #68b0bd;text-shadow:2px 2px #263d50
+}
+#fate-stand:has(.prep-layout) .fate-body{padding:10px clamp(10px,3vw,25px) 12px}
+.prep-layout{display:grid;gap:12px}
+.prep-layout h3{margin:0;font-size:17px;color:#495567;text-shadow:1px 1px white}
+.prep-layout .prep-favorites{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:12px;background:#f1f4f7;border:2px solid #96a4b2;box-shadow:inset 2px 2px white;padding:7px 10px}
+.prep-layout .favorite-face{width:38px;height:38px;aspect-ratio:auto}
+.prep-layout .favorite-slots{gap:8px}
+.prep-layout .favorite-slots button{gap:2px;padding:0;font-size:12px}
+.prep-layout .prep-favorites>p{margin:0;font-size:13px;line-height:1.5}
+.prep-stones{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:baseline}
+#fate-stand .prep-stones .fate-intro{margin:0;text-align:right;color:#495568;font-size:14px}
+#fate-stand .prep-stones .stand-slots{grid-column:1/-1;align-items:stretch;gap:clamp(7px,2vw,18px);margin:4px 0 7px}
+#fate-stand .prep-stones .stand-slot,#fate-stand .prep-stones .stand-empty{width:min(29%,196px);height:clamp(172px,30vh,245px);aspect-ratio:auto}
+#fate-stand .prep-stones .stand-face{
+ display:grid;grid-template-rows:auto minmax(0,1fr) minmax(40px,auto) auto;gap:3px;padding:4px;
+ background:#e6e5ec;border:2px solid #42414e;
+ box-shadow:inset 2px 2px #fff,inset -2px -2px #9b9ba8,3px 4px #444654;
+ color:#525366;text-shadow:1px 1px white
+}
+#fate-stand .offer-name{
+ display:block;padding:3px 6px;text-align:left;color:#56432f;background:#ffca49;border:1px solid #bd8a36;
+ box-shadow:inset 1px 2px #ffec92,inset 0 -2px #ecae35;font-size:clamp(14px,2vw,18px);text-shadow:1px 1px #fff2b2
+}
+#fate-stand .offer-art{position:relative;display:grid;place-items:center;min-height:0;
+ background:#d4e2e8;border:2px solid #7b8293;box-shadow:inset 2px 2px #b4c3cb,inset -2px -2px #eef5f8}
+#fate-stand .offer-art img{position:absolute;left:12%;top:6%;width:76%;height:88%;object-fit:contain}
+#fate-stand .offer-art small{position:absolute;right:4px;bottom:3px;padding:0 4px;background:#eff4f7;border:1px solid #8a94a4;font-weight:bold}
+#fate-stand .offer-desc{display:grid;place-items:center;padding:5px;background:#fff;border:2px solid #a7a6b4;box-shadow:inset 1px 1px #e3e3e8;color:#4d5061;font-size:clamp(12px,1.6vw,15px);line-height:1.35}
+#fate-stand .prep-stones .stand-face b{position:static;display:flex;align-items:center;justify-content:center;gap:4px;font-size:15px;background:#406275}
+#fate-stand .stand-face b img{position:static;width:16px;height:16px;object-fit:contain}
+#fate-stand .prep-stones [aria-pressed=true] .stand-face{outline:3px solid #cb486a;outline-offset:1px}
+#fate-stand .stand-slot.short b{color:#ffb5be}
+#fate-stand .prep-stones .stand-info{grid-column:1/-1;display:flex;align-items:baseline;gap:8px;margin:0;padding:6px 9px;border-left:4px solid #647f90;background:#edf2f5;color:#536176;font-size:13px}
+#fate-stand .stand-info .fate-odds{display:block}
+.prep-dock{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:5px 10px}
+.prep-dock .machine-help{grid-column:1/-1;margin:0;font-size:13px}
+#fate-stand:has(.prep-layout) .fate-footer{margin:10px 0 0;padding:8px 0 0;border-top:3px double #98a4b3}
+@media(max-width:550px){
+ .prep-layout .prep-favorites{grid-template-columns:1fr auto}.prep-layout .prep-favorites>p{grid-column:1/-1}
+ #fate-stand .prep-stones .stand-info{display:block}
+ .prep-stones{grid-template-columns:1fr}
+ #fate-stand .prep-stones .fate-intro{text-align:left}
+ #fate-stand .prep-stones .stand-slot,#fate-stand .prep-stones .stand-empty{width:31%;height:180px}
+ #fate-stand .offer-name{padding-inline:2px;font-size:13px}
+ .prep-dock{grid-template-columns:1fr}
+}

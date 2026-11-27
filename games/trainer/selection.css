@@ -1,0 +1,107 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:grid;place-items:center;background:#035466;color:white;font-family:"PingFang SC","Microsoft Yahei",system-ui,sans-serif}
+[hidden]{display:none!important}
+#selector{position:relative;width:min(100vw,177.68svh);aspect-ratio:1672/941;container-type:inline-size;background:url(ui/select/panel.webp) center/100% 100%}
+#selector.difficulty{background-image:url(ui/select/sea.webp)}
+button{cursor:pointer;font:inherit;color:inherit}
+#selector button{border:0;margin:0;padding:0;background:transparent;touch-action:manipulation}
+#selector button>span{display:block;position:absolute;inset:0;background-size:100% 100%;background-repeat:no-repeat}
+button:focus-visible{outline:3px solid #ffdb59;outline-offset:3px}
+#selector :is(#return,#records,#page,#save){position:absolute}
+#return{left:5%;top:11%;width:8.7%;height:14%}
+#return span,#page span{background-image:url(ui/select/back.webp)}
+.difficulty #return,#records{top:10.7%;width:7%;height:11.8%}
+.difficulty #return{left:6.1%}
+#records{right:5.9%}#records span{background-image:url(ui/select/trophy.webp)}
+#cards{position:absolute;inset:24.25% 18.65% 16.25% 18.78%;display:grid;grid-template-columns:repeat(3,1fr);gap:1.6%}
+#selector .map-card,#choices button{position:relative;width:100%;height:100%}
+.map-card>span{background-image:url(ui/select/card.webp)}
+.scenery{position:absolute;left:6.8%;top:4.7%;width:86%;height:72%;object-fit:cover;image-rendering:pixelated}
+:where(#selector) strong{display:grid;place-items:center;position:absolute;font-size:2.45cqw;font-weight:850;letter-spacing:.08em;color:#514f65;text-shadow:1px 2px #ecebf7}
+.map-card strong{inset:80.2% 6% 5.3%}
+.map-card.chosen strong,#choices .chosen strong{background:url(ui/select/pink.webp) center/100% 100%;color:#fff;text-shadow:2px 3px #942542}
+.map-card.chosen span:after{content:"";position:absolute;inset:2.4% 3.5% 21.8%;pointer-events:none;--bar:linear-gradient(#ffad16 0 0);background:var(--bar) left top,var(--bar) left top,var(--bar) right top,var(--bar) right top,var(--bar) left bottom,var(--bar) left bottom,var(--bar) right bottom,var(--bar) right bottom;background-size:10% 2%,2.8% 8%;background-repeat:no-repeat}
+.medals{position:absolute;display:flex;left:11%;top:6%;height:12%}.medals img{height:100%}
+#page{right:10.85%;top:44%;width:6.5%;height:13.5%}
+#maps[data-page="0"] #page span{background-image:url(ui/select/next.webp)}
+#pages{position:absolute;left:45.6%;top:86.4%;width:8.8%;height:2.1%;border-radius:2cqw;background:#636980;padding:.22cqw}
+#pages i{display:block;width:50%;height:100%;border-radius:inherit;background:#fff;transition:translate .25s}
+[data-page="1"] #pages i{translate:100%}
+h1{margin:0}
+#heading{pointer-events:none;position:absolute;top:8.2%;width:100%;text-align:center;font-size:5.4cqw;color:#f9f8ff;text-shadow:.16cqw .26cqw #827fa3,.32cqw .5cqw #34314c}
+#choices{position:absolute;top:30.5%;bottom:40%;left:23.6%;right:23.6%;display:grid;grid-template-columns:repeat(3,1fr);gap:11.6%}
+.rank-face{
+ position:absolute;inset:3% 9% 21%;display:grid;place-items:center;
+ background:#d7e7ec;border:3px solid #697b91;
+ box-shadow:inset 0 0 0 3px #fff,inset 0 -8px #a3bac8,3px 4px #235368;
+}
+.rank-face img{height:90%;width:90%;object-fit:contain;image-rendering:pixelated}
+.chosen .rank-face{border-color:#f8a735;background:#f2f4ec}
+#choices strong{inset:70% 0 0;background:url(ui/select/grey.webp) center/100% 100%;padding-bottom:3%}
+#choices small{position:absolute;top:104%;left:-22%;width:144%;color:#ffdf87;text-shadow:2px 2px #223747;font-size:1.65cqw;pointer-events:none;font-weight:750;visibility:hidden}
+#choices .chosen small{visibility:visible}
+.earned{position:absolute;right:0;top:2%;width:24%}
+#save{left:23.1%;top:74.6%;width:54%;height:17.6%}
+#save span{background-image:url(ui/select/save.webp);color:#514f65;font-size:2.1cqw;text-shadow:1px 2px #f7f5ff}
+#save b,#save em{position:absolute;top:43%;font-style:normal;font-weight:800}
+#save b{left:21%}#save em{right:6%}
+button:disabled{cursor:default}
+#notice{position:absolute;bottom:.4%;left:0;width:100%;margin:0;text-align:center;color:#ffe39b;font-size:1.5cqw;text-shadow:2px 2px #203e52;pointer-events:none}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+dialog{background:#e6e5f2;color:#514e67;border:5px ridge #e3ddf4;text-align:center;box-shadow:5px 6px #283849;min-width:min(320px,90vw)}
+dialog::backdrop{background:#002b3bbe}
+dialog h2{margin:.4em}dialog button{margin:5px;padding:6px 18px;border:3px outset #e6def5;background:#087ca0;color:white}
+@media(prefers-reduced-motion:no-preference){#cards,#choices,#heading{animation:enter .32s ease-out both}@keyframes enter{from{opacity:0;translate:0 8px}}}
+@media(max-aspect-ratio:3/4){
+ #selector{width:100%;min-height:100svh;aspect-ratio:auto;background:#065c6c url(ui/select/sea.webp) center/cover}
+ #maps h1,#heading{position:absolute;clip-path:none;overflow:visible;top:10%;width:100%;height:auto;text-align:center;font-size:9cqw;text-shadow:2px 4px #34314c}
+ #return,.difficulty #return,#records{top:2%;width:13%;height:8%}
+ #cards{inset:23% 6% 29%;gap:2%}
+ .map-card strong{font-size:3.7cqw;letter-spacing:0}
+ #page{top:76%;right:9%;width:13%;height:8%}#pages{top:79%;left:40%;width:20%;height:1.3%}
+ #choices{top:32%;bottom:43%;left:4%;right:4%;gap:3%}
+ #choices strong{font-size:5cqw}#choices small{font-size:3.4cqw;white-space:normal;left:0;width:100%}
+ #save{left:4%;width:92%;height:12%;top:75%}#save span{font-size:3.6cqw}#notice{bottom:2%;font-size:3.7cqw}
+}
+
+.map-card:disabled .scenery{filter:grayscale(1) brightness(.24) contrast(.87)}
+.map-card:disabled>span{background-blend-mode:multiply;background-color:#888397}
+.map-card:disabled strong{color:#f2eff7;text-shadow:2px 2px #50495b}
+
+#choices button:disabled .rank-face{background:#b8c6ce;border-color:#7b8998}
+#choices button:disabled .rank-face img{filter:grayscale(.9);opacity:.6}
+#choices button:disabled strong{color:#55576a}
+#choices button:disabled > span::after{
+ content:"";position:absolute;right:12%;top:48%;
+ width:24%;aspect-ratio:1;image-rendering:pixelated;
+ background:url(original/src/sprites/icons/stoneicon/000lock.png) center/contain no-repeat;
+}
+
+.prep-machines{display:flex;align-items:stretch;justify-content:center;gap:12px}
+.prep-machines button{display:grid;justify-items:center;padding:6px 12px;color:inherit;font:inherit}
+/* The regular cabinet occupies (0,112,470,648) within the full battle HUD. */
+.prep-machine-art{display:block;width:64px;height:88px;background:url(battle/forest/cabinet.webp) 0 -15.2px/215.7px 134.9px no-repeat;image-rendering:pixelated}
+.prep-machine-art[data-machine=blast]{background-image:url(battle/forest/blast-cabinet.webp);background-size:100% 100%;background-position:center}
+.prep-machines [aria-pressed=true]{outline:3px solid #ed3e69}
+.prep-machines button{min-width:110px;background:#e5e9f1;border:3px solid #9295aa;box-shadow:inset 2px 2px white,2px 3px #565b72;color:#555769;text-shadow:1px 1px white}
+.prep-machines button:disabled{filter:grayscale(1);opacity:.7}
+.machine-help{margin:14px 0;text-align:center;color:#555769;text-shadow:1px 1px white}
+
+.run-options{position:absolute;top:19%;right:4%;display:flex;gap:.5em}
+.run-options button{position:static;font:inherit;font-size:clamp(12px,1.6cqw,24px);color:#fff8dd}
+.run-options button span{display:block;background:#205167;border:3px ridge #bdd3df;padding:.3em .65em}
+#details ol{max-height:45vh;overflow:auto;text-align:left}
+#selector .run-options button>span{position:static}
+.run-options{top:22%;right:15%}
+
+.prep-machine-art{position:relative}
+.prep-machine-art::after{
+ content:"";position:absolute;left:8px;top:71px;width:13px;height:7px;
+ background:#8997a5;border-bottom:2px solid #506275;box-shadow:15px 0 #8997a5,30px 0 #8997a5;
+}
+.prep-machine-art[data-machine=blast]::after{
+ left:22px;width:17px;background:#d7375b;border-color:#753049;box-shadow:inset 0 1px #ffa1b1;
+}
+#fate-stand .prep-machines button{background:#deebef;border:3px solid #698596;box-shadow:inset 2px 2px white,inset -2px -3px #afc2cc,2px 4px #4b6279}
+#fate-stand .prep-machines button:enabled:is(:hover,:focus-visible){border-color:#bd4669;background:#f4e4eb}
+#selector .run-options span{border:2px solid #466377;background:#34798c;box-shadow:inset 1px 2px #8cd1da,0 3px #263f55;text-shadow:1px 2px #35475c}

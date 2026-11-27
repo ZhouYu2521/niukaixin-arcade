@@ -1,0 +1,29 @@
+/* A field entrance and its matching section tab share the same pictogram. */
+#keys .side-key-face,#keys #fateStone .fate-key-face,#panel .section-tabs .side-key-face{
+ --cap:#64788a;--lip:#b6c8d2;--base:#415465;
+ background:var(--cap);color:#fafbfc;border:2px solid #384857;border-radius:4px;
+ box-shadow:inset 0 2px var(--lip),inset 0 -4px var(--base),1px 2px #283b48;
+ text-shadow:1px 2px #37495d;
+}
+#keys #ready .side-key-face{--cap:#c13d63;--lip:#f699b0;--base:#8e304d}
+#keys .side-key-face{gap:2px}
+#panel .section-tabs .side-key-face{
+ position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+ font:700 clamp(9px,1cqw,14px)/1 system-ui;pointer-events:none;
+}
+#panel .section-tabs [aria-current] .side-key-face{--cap:#197e94;--lip:#81d0d9;--base:#21566a}
+#panel .section-tabs .side-key-face img{width:48%;height:49%;object-fit:contain}
+#panel .section-tabs small{position:absolute;right:2px;top:1px;background:#324f68;color:white;padding:1px 2px}
+.field-glyph{display:inline-block;position:relative;flex:none;width:1em;height:1em;font-size:31px;filter:drop-shadow(1px 2px #334352)}
+.field-glyph::before,.field-glyph::after{content:"";position:absolute}
+.glyph-ready::before{left:10%;top:5%;width:10%;height:90%;background:#f6eee1}
+.glyph-ready::after{inset:9% 4% 34% 19%;background:#fff1cf;clip-path:polygon(0 0,65% 0,65% 14%,100% 14%,100% 28%,85% 28%,85% 42%,70% 42%,70% 56%,85% 56%,85% 70%,100% 70%,100% 86%,52% 86%,52% 100%,0 100%)}
+.glyph-shop::before{inset:32% 12% 6%;background:#294a5a;border:3px solid #d9e9e8;border-bottom-width:5px}
+.glyph-shop::after{inset:8% 3% 49%;background:repeating-linear-gradient(90deg,#e25a7c 0 20%,#fff0da 20% 40%);clip-path:polygon(12% 0,88% 0,88% 20%,94% 20%,94% 45%,100% 45%,100% 88%,82% 88%,82% 100%,62% 100%,62% 88%,42% 88%,42% 100%,22% 100%,22% 88%,0 88%,0 45%,6% 45%,6% 20%,12% 20%)}
+#panel .section-tabs .field-glyph{font-size:clamp(13px,2.4cqw,23px)}
+@media(max-width:650px) and (orientation:portrait){
+ #keys #ready{background:transparent;border:0;box-shadow:none}
+ #keys #ready::before{content:none}
+ #keys #ready .side-key-face{inset:0;flex-direction:row;gap:3px;font-size:14px}
+ #keys :is(#ready,#shop) .field-glyph{font-size:21px}
+}

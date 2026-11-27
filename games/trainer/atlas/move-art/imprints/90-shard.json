@@ -1,0 +1,259 @@
+{
+ "frames": [
+  {
+   "filename": "90-shard 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 50
+   },
+   "duration": 50
+  },
+  {
+   "filename": "90-shard 1",
+   "frame": {
+    "x": 56,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 50
+   },
+   "duration": 50
+  },
+  {
+   "filename": "90-shard 2",
+   "frame": {
+    "x": 112,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 50
+   },
+   "duration": 50
+  },
+  {
+   "filename": "90-shard 3",
+   "frame": {
+    "x": 0,
+    "y": 50,
+    "w": 56,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 50
+   },
+   "duration": 50
+  },
+  {
+   "filename": "90-shard 4",
+   "frame": {
+    "x": 56,
+    "y": 50,
+    "w": 56,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 50
+   },
+   "duration": 50
+  },
+  {
+   "filename": "90-shard 5",
+   "frame": {
+    "x": 112,
+    "y": 50,
+    "w": 56,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 50
+   },
+   "duration": 50
+  },
+  {
+   "filename": "90-shard 6",
+   "frame": {
+    "x": 0,
+    "y": 100,
+    "w": 56,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 50
+   },
+   "duration": 50
+  },
+  {
+   "filename": "90-shard 7",
+   "frame": {
+    "x": 56,
+    "y": 100,
+    "w": 56,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 50
+   },
+   "duration": 50
+  },
+  {
+   "filename": "90-shard 8",
+   "frame": {
+    "x": 112,
+    "y": 100,
+    "w": 56,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 50
+   },
+   "duration": 50
+  },
+  {
+   "filename": "90-shard 9",
+   "frame": {
+    "x": 0,
+    "y": 150,
+    "w": 56,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 50
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "90-shard.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 168,
+   "h": 200
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "90-shard",
+    "from": 0,
+    "to": 9,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "imprints-middle/90-shard",
+   "name": "90-shard",
+   "fps": 20,
+   "loop": true,
+   "frames": 10,
+   "frameSize": [
+    56,
+    50
+   ],
+   "pivot": [
+    28,
+    25
+   ],
+   "columns": 3
+  }
+ }
+}

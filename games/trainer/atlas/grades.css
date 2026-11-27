@@ -1,0 +1,60 @@
+:is(.rank-1, .entry:has(.rank-1), .specimen:has(.rank-1), #kitrows article:has(.rank-1)) {
+  --grade-color: #657784;
+  --grade-paper: #e4e9ec;
+}
+:is(.rank-2, .entry:has(.rank-2), .specimen:has(.rank-2), #kitrows article:has(.rank-2)) {
+  --grade-color: #28744c;
+  --grade-paper: #d9f1df;
+}
+:is(.rank-3, .entry:has(.rank-3), .specimen:has(.rank-3), #kitrows article:has(.rank-3)) {
+  --grade-color: #2c66a5;
+  --grade-paper: #dcecff;
+}
+:is(.rank-4, .entry:has(.rank-4), .specimen:has(.rank-4), #kitrows article:has(.rank-4)) {
+  --grade-color: #906015;
+  --grade-paper: #ffe9ad;
+}
+:is(.rank-5, .entry:has(.rank-5), .specimen:has(.rank-5), #kitrows article:has(.rank-5)) {
+  --grade-color: #734798;
+  --grade-paper: #eee0ff;
+  --grade-stripe: linear-gradient(to bottom, #408497 0 33%, #8256a1 33% 67%, #ae5285 67%);
+}
+:is(.rank-special, .entry:has(.rank-special), .specimen:has(.rank-special), #kitrows article:has(.rank-special)) {
+  --grade-color: #963478;
+  --grade-paper: #f7ddef;
+}
+body .dex-grade {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  gap: 4px;
+  width: max-content;
+  white-space: nowrap;
+  padding: 2px 5px;
+  border: 1px solid var(--grade-color);
+  border-bottom-width: 3px;
+  background: var(--grade-color);
+  color: white;
+  font: 700 12px/1.2 system-ui, sans-serif;
+  letter-spacing: 0;
+  text-shadow: 1px 1px #34354b;
+}
+body .dex-grade i {
+  margin: 0;
+  font: 900 12px/1 monospace;
+  color: white;
+  letter-spacing: -1px;
+}
+#list .entry:has(.dex-grade), #tree .specimen:has(.dex-grade), #kitrows article:has(.dex-grade) > a:first-child {
+  background-image: var(--grade-stripe, linear-gradient(var(--grade-color), var(--grade-color)));
+  background-color: var(--grade-paper);
+  background-size: 7px 100%;
+  background-position: right;
+  background-repeat: no-repeat;
+}
+#position .dex-grade, #performer .dex-grade { margin-inline-start: 6px }
+#list .entry > span { flex-wrap: wrap }
+#kitrows .dex-grade { margin: 3px auto }
+
+#summary .dex-grade { margin: 4px 0 4px 8px }
+#list .entry[aria-current=true]:has(.dex-grade) { box-shadow: inset 3px 0 #bf315a }

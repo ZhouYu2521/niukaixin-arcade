@@ -1,0 +1,6024 @@
+{
+  "footReviewed": {
+    "1": "Bat Matron",
+    "10": "Lizard Brute",
+    "11": "Lizard Warlord",
+    "12": "Moon Priestess",
+    "13": "Raven",
+    "14": "Razorscale Elder",
+    "15": "RingmasterFerret",
+    "16": "Shade",
+    "17": "Sky Spearman",
+    "18": "Spine Tyrant",
+    "19": "마그누스",
+    "2": "Beholder",
+    "20": "혈꼬리 (Bloodtail)",
+    "21": "Executioner",
+    "22": "Valkyrie",
+    "3": "Cave Basilisk",
+    "4": "Cave Devourer",
+    "5": "Crimson Raptor",
+    "6": "Doom Dragon",
+    "7": "Eclipse",
+    "8": "Eye Bat",
+    "9": "Ferret"
+  },
+  "footX": {
+    "Dark Lord": 15.5,
+    "Demon Lord": 19.5,
+    "Dullahan": 16,
+    "Frostblade": 17,
+    "Grail Knight": 16.5,
+    "Guardian": 16,
+    "High Demon": 19.5,
+    "Phantom": 17,
+    "Seraph": 19,
+    "Slayer": 16,
+    "Starlight Paladin": 12,
+    "Undead Butcher": 16.5,
+    "White Knight": 16,
+    "빅터": 16,
+    "화포수": 17,
+    "황야의 피리꾼 (Wasteland Piper)": 25.5
+  },
+  "unitSprites": {
+    "1": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.085,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.12,
+          "y": 144
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.2,
+          "y": 192
+        },
+        "idle": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.2,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.15,
+          "y": 48
+        }
+      },
+      "bodyBounds": {
+        "h": 18,
+        "w": 10,
+        "x": 19,
+        "y": 24
+      },
+      "classCardBodyHeight": 32,
+      "classCardBodyWidth": 32,
+      "frameH": 48,
+      "frameW": 48,
+      "names": {
+        "1": "도미니온",
+        "2": "Dominion",
+        "3": "도미니온 (Dominion)"
+      },
+      "paths": {
+        "1": "src/sprites/units/PrinceMan/05Prism/03PrismPrinceMan_01_01.png"
+      },
+      "pixelScaleBase": 32
+    },
+    "10": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 96
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "환수기병",
+        "2": "Beast Cavalry",
+        "3": "환수기병 (Beast Cavalry)"
+      },
+      "paths": {
+        "1": "src/sprites/units/HorseMan/05Prism/01PrismHorseMan.png"
+      }
+    },
+    "100": {
+      "animations": {
+        "attack": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 192
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "우주 기사 (Space Knight)",
+        "2": "우주 기사",
+        "3": "Space Knight"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Star Wanderers/04Space Knight.png",
+        "2": "sprites/enemy/Star Wanderers/04Space Knight.png"
+      }
+    },
+    "101": {
+      "animations": {
+        "attack": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 160
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "우주 기병 (Space Cavalry)",
+        "2": "우주 기병",
+        "3": "Space Cavalry"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Star Wanderers/05Space Cavalry.png",
+        "2": "sprites/enemy/Star Wanderers/05Space Cavalry.png"
+      }
+    },
+    "102": {
+      "animations": {
+        "attack": {
+          "frames": 11,
+          "loop": false,
+          "speed": 0.09,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 11,
+          "loop": false,
+          "speed": 0.11,
+          "y": 128
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 192
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "우주 마법사 (Space Wizard)",
+        "2": "우주 마법사",
+        "3": "Space Wizard"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Star Wanderers/06Space Wizard.png",
+        "2": "sprites/enemy/Star Wanderers/06Space Wizard.png"
+      }
+    },
+    "103": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "attack3": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 224
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 192
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "초승달 약탈자 (Crescent Raider)",
+        "2": "초승달 약탈자",
+        "3": "Crescent Raider"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Star Wanderers/07Crescent Raider.png",
+        "2": "sprites/enemy/Star Wanderers/07Crescent Raider.png"
+      }
+    },
+    "104": {
+      "animations": {
+        "attack": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 192
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "수정 근위병 (Crystal Guard)",
+        "2": "수정 근위병",
+        "3": "Crystal Guard"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Star Wanderers/08Crystal Guard.png",
+        "2": "sprites/enemy/Star Wanderers/08Crystal Guard.png"
+      }
+    },
+    "105": {
+      "animations": {
+        "attack": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "attack3": {
+          "frames": 13,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 224
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 192
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "별빛 성기사 (Starlight Paladin)",
+        "2": "별빛 성기사",
+        "3": "Starlight Paladin"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Star Wanderers/09Starlight Paladin.png",
+        "2": "sprites/enemy/Star Wanderers/09Starlight Paladin.png"
+      }
+    },
+    "106": {
+      "animations": {
+        "attack": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 192
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "별의 여사제 (Star Priestess)",
+        "2": "별의 여사제",
+        "3": "Star Priestess"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Star Wanderers/10Star Priestess.png",
+        "2": "sprites/enemy/Star Wanderers/10Star Priestess.png"
+      }
+    },
+    "107": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "shield": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.18,
+          "y": 96
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "쌍성 군주 (Twin Star Lords)",
+        "2": "쌍성 군주",
+        "3": "Twin Star Lords"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Star Wanderers/boss/01Twin Star Lords.png",
+        "2": "sprites/enemy/Star Wanderers/boss/01Twin Star Lords.png"
+      }
+    },
+    "108": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "shield": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.18,
+          "y": 96
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "Twin Star Lords 2"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Star Wanderers/boss/01Twin Star Lords_2.png",
+        "2": "sprites/enemy/Star Wanderers/boss/01Twin Star Lords_2.png"
+      }
+    },
+    "109": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 80
+        },
+        "attack2": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.22,
+          "y": 120
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 40
+        }
+      },
+      "frameH": 40,
+      "frameW": 40,
+      "names": {
+        "1": "별의 심판관 (Star Judge)",
+        "2": "별의 심판관",
+        "3": "Star Judge"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Star Wanderers/boss/02Star Judge.png",
+        "2": "sprites/enemy/Star Wanderers/boss/02Star Judge.png"
+      }
+    },
+    "11": {
+      "animations": {
+        "attack": {
+          "frames": 12,
+          "loop": false,
+          "speed": 0.08,
+          "y": 224
+        },
+        "attack2": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 192
+        },
+        "attack3": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "death": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.15,
+          "y": 288
+        },
+        "down": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.1,
+          "y": 128
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 256
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 32
+        },
+        "spawn": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.1,
+          "y": 0
+        },
+        "up": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.1,
+          "y": 96
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 64
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "망자 검병",
+        "2": "Undead Swordman",
+        "3": "망자 검병 (Undead Swordman)"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/05Prism/03PrismMage_02_01S2.png"
+      }
+    },
+    "110": {
+      "animations": {
+        "attack": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.12,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.12,
+          "y": 144
+        },
+        "attack3": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.12,
+          "y": 192
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.24,
+          "y": 240
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.24,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.18,
+          "y": 48
+        }
+      },
+      "frameH": 48,
+      "frameW": 48,
+      "names": {
+        "1": "우주 제왕 (Cosmic Sovereign)",
+        "2": "우주 제왕",
+        "3": "Cosmic Sovereign"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Star Wanderers/boss/03Cosmic Sovereign.png",
+        "2": "sprites/enemy/Star Wanderers/boss/03Cosmic Sovereign.png"
+      },
+      "shadowSize": {
+        "height": 7,
+        "width": 23
+      }
+    },
+    "111": {
+      "animations": {
+        "attack": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.1,
+          "y": 80
+        },
+        "attack2": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.1,
+          "y": 120
+        },
+        "attack3": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.1,
+          "y": 160
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.1,
+          "y": 200
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 5,
+          "loop": true,
+          "speed": 0.1,
+          "y": 40
+        }
+      },
+      "frameH": 40,
+      "frameW": 40,
+      "names": {
+        "1": "맹독아귀 (Venom Maw)",
+        "2": "맹독아귀",
+        "3": "Venom Maw"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Eyes/boss/02VenomMaw.png",
+        "2": "sprites/enemy/Eyes/boss/02VenomMaw.png"
+      }
+    },
+    "112": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.1,
+          "y": 80
+        },
+        "attack2": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.1,
+          "y": 120
+        },
+        "death": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.1,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 5,
+          "loop": true,
+          "speed": 0.1,
+          "y": 40
+        }
+      },
+      "frameH": 40,
+      "frameW": 40,
+      "names": {
+        "1": "암굴 바실리스크 (Cave Basilisk)",
+        "2": "암굴 바실리스크",
+        "3": "Cave Basilisk"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Eyes/boss/03CaveBasilisk.png",
+        "2": "sprites/enemy/Eyes/boss/03CaveBasilisk.png"
+      }
+    },
+    "113": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.14,
+          "y": 80
+        },
+        "attack2": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.14,
+          "y": 120
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.27,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.27,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.18,
+          "y": 40
+        }
+      },
+      "frameH": 40,
+      "frameW": 40,
+      "names": {
+        "1": "역가시 폭군 (Spine Tyrant)",
+        "2": "역가시 폭군",
+        "3": "Spine Tyrant"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Lizard/boss/02SpineTyrant.png",
+        "2": "sprites/enemy/Lizard/boss/02SpineTyrant.png"
+      }
+    },
+    "114": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.1,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.1,
+          "y": 96
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.1,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "칼비늘 장로 (Razorscale Elder)",
+        "2": "칼비늘 장로",
+        "3": "Razorscale Elder"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Lizard/boss/03RazorscaleElder.png",
+        "2": "sprites/enemy/Lizard/boss/03RazorscaleElder.png"
+      }
+    },
+    "12": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "death": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.15,
+          "y": 224
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 192
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 32
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 96
+        },
+        "spawn": {
+          "frames": 12,
+          "loop": false,
+          "speed": 0.1,
+          "y": 0
+        },
+        "up": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.1,
+          "y": 128
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 64
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "망자 도살자",
+        "2": "Undead Butcher",
+        "3": "망자 도살자 (Undead Butcher)"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/05Prism/03PrismMage_02_01S1.png"
+      }
+    },
+    "13": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 192
+        },
+        "attack3": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 256
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 224
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 32
+        },
+        "jump": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.12,
+          "y": 96
+        },
+        "spawn": {
+          "frames": 11,
+          "loop": false,
+          "speed": 0.1,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 64
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "언데드 흉물",
+        "2": "Undead Abomination",
+        "3": "언데드 흉물 (Undead Abomination)"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/05Prism/03PrismMage_02_01S3.png"
+      }
+    },
+    "14": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 192
+        },
+        "attack3": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 256
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 224
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 32
+        },
+        "jump": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.12,
+          "y": 96
+        },
+        "spawn": {
+          "frames": 11,
+          "loop": false,
+          "speed": 0.1,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 64
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "언데드 거한",
+        "2": "Undead Brute",
+        "3": "언데드 거한 (Undead Brute)"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/05Prism/02PrismMage_02S3.png"
+      }
+    },
+    "15": {
+      "animations": {
+        "attack": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "bite": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 192
+        },
+        "death": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.15,
+          "y": 256
+        },
+        "down": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.1,
+          "y": 96
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 224
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 32
+        },
+        "spawn": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.1,
+          "y": 0
+        },
+        "up": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.1,
+          "y": 128
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 64
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "부패자",
+        "2": "Rotter",
+        "3": "부패자 (Rotter)"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/05Prism/02PrismMage_02S2.png"
+      }
+    },
+    "16": {
+      "animations": {
+        "attack": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "bite": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 192
+        },
+        "death": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.15,
+          "y": 256
+        },
+        "down": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.1,
+          "y": 96
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 224
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 32
+        },
+        "spawn": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.1,
+          "y": 0
+        },
+        "up": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.1,
+          "y": 128
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 64
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "망자",
+        "2": "Undead",
+        "3": "망자 (Undead)"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/05Prism/02PrismMage_02S1.png"
+      }
+    },
+    "17": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "예언자",
+        "2": "Oracle",
+        "3": "예언자 (Oracle)"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/05Prism/03PrismMage_01_01.png"
+      }
+    },
+    "18": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "예지술사",
+        "2": "Diviner",
+        "3": "예지술사 (Diviner)"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/05Prism/02PrismMage_01.png"
+      }
+    },
+    "19": {
+      "animations": {
+        "attack": {
+          "frames": 11,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "attack2": {
+          "frames": 13,
+          "loop": false,
+          "speed": 0.08,
+          "y": 200
+        },
+        "attack3": {
+          "frames": 15,
+          "loop": false,
+          "speed": 0.08,
+          "y": 120
+        },
+        "attack4": {
+          "frames": 16,
+          "loop": false,
+          "speed": 0.08,
+          "y": 80
+        },
+        "death": {
+          "frames": 13,
+          "loop": false,
+          "speed": 0.15,
+          "y": 280
+        },
+        "hit": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 240
+        },
+        "idle": {
+          "frames": 5,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 40
+        }
+      },
+      "classCardBodyHeight": 32,
+      "classCardBodyWidth": 32,
+      "frameH": 40,
+      "frameW": 40,
+      "names": {
+        "1": "리치로드",
+        "2": "Lich Lord",
+        "3": "리치로드 (Lich Lord)"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/05Prism/03PrismMage_02_01.png"
+      },
+      "pixelScaleBase": 32
+    },
+    "2": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.085,
+          "y": 80
+        },
+        "attack2": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.12,
+          "y": 120
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.2,
+          "y": 200
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.16,
+          "y": 160
+        },
+        "idle": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.2,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.15,
+          "y": 40
+        }
+      },
+      "bodyBounds": {
+        "h": 16,
+        "w": 10,
+        "x": 15,
+        "y": 19
+      },
+      "classCardBodyHeight": 32,
+      "classCardBodyWidth": 32,
+      "frameH": 40,
+      "frameW": 40,
+      "names": {
+        "1": "대천사",
+        "2": "Archangel",
+        "3": "대천사 (Archangel)"
+      },
+      "paths": {
+        "1": "src/sprites/units/PrinceMan/05Prism/02PrismPrinceMan_01.png"
+      },
+      "pixelScaleBase": 32
+    },
+    "20": {
+      "animations": {
+        "attack": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "attack3": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.15,
+          "y": 192
+        },
+        "hit": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "리치",
+        "2": "Lich",
+        "3": "리치 (Lich)"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/05Prism/02PrismMage_02.png"
+      }
+    },
+    "21": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.15,
+          "y": 96
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "금단술사",
+        "2": "Forbidden Mage",
+        "3": "금단술사 (Forbidden Mage)"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/05Prism/01PrismMage.png"
+      }
+    },
+    "22": {
+      "animations": {
+        "attack": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack3": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "classCardBodyHeight": 32,
+      "classCardBodyWidth": 32,
+      "frameH": 32,
+      "frameW": 64,
+      "names": {
+        "1": "랜스마스터",
+        "2": "Lance Master",
+        "3": "랜스마스터 (Lance Master)"
+      },
+      "paths": {
+        "1": "src/sprites/units/SpearMan/05Prism/03PrismSpearMan_02_01.png"
+      }
+    },
+    "23": {
+      "animations": {
+        "attack": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "발키리",
+        "2": "Valkyrie",
+        "3": "발키리 (Valkyrie)"
+      },
+      "paths": {
+        "1": "src/sprites/units/SpearMan/05Prism/03PrismSpearMan_01_01.png"
+      }
+    },
+    "24": {
+      "animations": {
+        "attack": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack3": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "창술사",
+        "2": "Spear Adept",
+        "3": "창술사 (Spear Adept)"
+      },
+      "paths": {
+        "1": "src/sprites/units/SpearMan/05Prism/02PrismSpearMan_02.png"
+      }
+    },
+    "25": {
+      "animations": {
+        "attack": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "천공병",
+        "2": "Sky Spearman",
+        "3": "천공병 (Sky Spearman)"
+      },
+      "paths": {
+        "1": "src/sprites/units/SpearMan/05Prism/02PrismSpearMan_01.png"
+      }
+    },
+    "26": {
+      "animations": {
+        "attack": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 14,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "attack3": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 224
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 192
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "랜서",
+        "2": "Lancer",
+        "3": "랜서 (Lancer)"
+      },
+      "paths": {
+        "1": "src/sprites/units/SpearMan/05Prism/01PrismSpearMan.png"
+      }
+    },
+    "27": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "이클립스",
+        "2": "Eclipse",
+        "3": "이클립스 (Eclipse)"
+      },
+      "paths": {
+        "1": "src/sprites/units/ArcherMan/05Prism/03PrismArcherMan_02_01.png"
+      }
+    },
+    "28": {
+      "animations": {
+        "attack": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.11,
+          "y": 80
+        },
+        "attack2": {
+          "frames": 11,
+          "loop": false,
+          "speed": 0.11,
+          "y": 120
+        },
+        "death": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.21,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.28,
+          "y": 0
+        },
+        "walk": {
+          "frames": 7,
+          "loop": true,
+          "speed": 0.14,
+          "y": 40
+        }
+      },
+      "classCardBodyHeight": 32,
+      "classCardBodyWidth": 32,
+      "frameH": 40,
+      "frameW": 40,
+      "names": {
+        "1": "세라프",
+        "2": "Seraph",
+        "3": "세라프 (Seraph)"
+      },
+      "paths": {
+        "1": "src/sprites/units/ArcherMan/05Prism/03PrismArcherMan_01_01.png"
+      },
+      "pixelScaleBase": 32
+    },
+    "29": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "은빛사수",
+        "2": "Silver Sniper",
+        "3": "은빛사수 (Silver Sniper)"
+      },
+      "paths": {
+        "1": "src/sprites/units/ArcherMan/05Prism/02PrismArcherMan_02.png"
+      }
+    },
+    "3": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.085,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 12,
+          "loop": false,
+          "speed": 0.12,
+          "y": 144
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.2,
+          "y": 192
+        },
+        "idle": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.2,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.15,
+          "y": 48
+        }
+      },
+      "bodyBounds": {
+        "h": 18,
+        "w": 11,
+        "x": 19,
+        "y": 24
+      },
+      "classCardBodyHeight": 32,
+      "classCardBodyWidth": 32,
+      "frameH": 48,
+      "frameW": 48,
+      "names": {
+        "1": "파멸의 천사",
+        "2": "Angel of Ruin",
+        "3": "파멸의 천사 (Angel of Ruin)"
+      },
+      "paths": {
+        "1": "src/sprites/units/PrinceMan/05Prism/03PrismPrinceMan_02_01.png"
+      },
+      "pixelScaleBase": 32
+    },
+    "30": {
+      "animations": {
+        "attack": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 11,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "큐피드",
+        "2": "Cupid",
+        "3": "큐피드 (Cupid)"
+      },
+      "paths": {
+        "1": "src/sprites/units/ArcherMan/05Prism/02PrismArcherMan_01.png"
+      }
+    },
+    "31": {
+      "animations": {
+        "attack": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.15,
+          "y": 96
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "명궁",
+        "2": "Sharpshooter",
+        "3": "명궁 (Sharpshooter)"
+      },
+      "paths": {
+        "1": "src/sprites/units/ArcherMan/05Prism/01PrismArcherMan.png"
+      }
+    },
+    "32": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "성배기사",
+        "2": "Grail Knight",
+        "3": "성배기사 (Grail Knight)"
+      },
+      "paths": {
+        "1": "src/sprites/units/SwordMan/05Prism/03PrismSwordMan_02_01.png"
+      }
+    },
+    "33": {
+      "animations": {
+        "attack": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.075,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.1,
+          "y": 96
+        },
+        "attack3": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.1,
+          "y": 128
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.1875,
+          "y": 160
+        },
+        "idle": {
+          "frames": 5,
+          "loop": true,
+          "speed": 0.1875,
+          "y": 0
+        },
+        "walk": {
+          "frames": 5,
+          "loop": true,
+          "speed": 0.125,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "팬텀",
+        "2": "Phantom",
+        "3": "팬텀 (Phantom)"
+      },
+      "paths": {
+        "1": "src/sprites/units/SwordMan/05Prism/03PrismSwordMan_01_01.png"
+      }
+    },
+    "34": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "백기사",
+        "2": "White Knight",
+        "3": "백기사 (White Knight)"
+      },
+      "paths": {
+        "1": "src/sprites/units/SwordMan/05Prism/02PrismSwordMan_02.png"
+      }
+    },
+    "35": {
+      "animations": {
+        "attack": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.075,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.1,
+          "y": 96
+        },
+        "attack3": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.1,
+          "y": 128
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.1875,
+          "y": 160
+        },
+        "idle": {
+          "frames": 5,
+          "loop": true,
+          "speed": 0.1875,
+          "y": 0
+        },
+        "walk": {
+          "frames": 5,
+          "loop": true,
+          "speed": 0.125,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "듀라한",
+        "2": "Dullahan",
+        "3": "듀라한 (Dullahan)"
+      },
+      "paths": {
+        "1": "src/sprites/units/SwordMan/05Prism/02PrismSwordMan_01.png"
+      }
+    },
+    "36": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 96
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "슬레이어",
+        "2": "Slayer",
+        "3": "슬레이어 (Slayer)"
+      },
+      "paths": {
+        "1": "src/sprites/units/SwordMan/05Prism/01PrismSwordMan.png"
+      }
+    },
+    "37": {
+      "animationAliases": {
+        "attack1": "attack"
+      },
+      "animations": {
+        "attack": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 80
+        },
+        "attack2": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 120
+        },
+        "attack3": {
+          "frames": 11,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "death": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.15,
+          "y": 200
+        },
+        "idle": {
+          "frames": 5,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 40
+        }
+      },
+      "bodyBounds": {
+        "h": 29,
+        "w": 18,
+        "x": 11,
+        "y": 8
+      },
+      "frameH": 40,
+      "frameW": 40,
+      "names": {
+        "1": "소울리퍼",
+        "2": "Soul Reaper",
+        "3": "소울리퍼 (Soul Reaper)"
+      },
+      "paths": {
+        "1": "src/sprites/units/PrinceMan/04Legend/03LegendPrinceMan_02_01.png"
+      }
+    },
+    "38": {
+      "animations": {
+        "attack": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 12,
+          "loop": false,
+          "speed": 0.08,
+          "y": 144
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 192
+        },
+        "idle": {
+          "frames": 8,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 8,
+          "loop": true,
+          "speed": 0.1,
+          "y": 48
+        }
+      },
+      "bodyBounds": {
+        "h": 31,
+        "w": 14,
+        "x": 16,
+        "y": 16
+      },
+      "classCardBodyHeight": 32,
+      "classCardBodyWidth": 32,
+      "frameH": 48,
+      "frameW": 48,
+      "names": {
+        "1": "CrownRevenant"
+      },
+      "paths": {
+        "1": "src/sprites/units/PrinceMan/04Legend/03LegendPrinceMan_01_01.png"
+      }
+    },
+    "39": {
+      "animationAliases": {
+        "attack": "attack1"
+      },
+      "animations": {
+        "attack1": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 80
+        },
+        "attack2": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 120
+        },
+        "attack3": {
+          "frames": 12,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "attack4": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 200
+        },
+        "death": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.15,
+          "y": 280
+        },
+        "hit": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 240
+        },
+        "idle": {
+          "frames": 5,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 40
+        }
+      },
+      "bodyBounds": {
+        "h": 20,
+        "w": 13,
+        "x": 13,
+        "y": 19
+      },
+      "frameH": 40,
+      "frameW": 40,
+      "names": {
+        "1": "리퍼",
+        "2": "Reaper",
+        "3": "리퍼 (Reaper)"
+      },
+      "paths": {
+        "1": "src/sprites/units/PrinceMan/04Legend/02LegendPrinceMan_02.png"
+      }
+    },
+    "4": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.085,
+          "y": 80
+        },
+        "attack2": {
+          "frames": 12,
+          "loop": false,
+          "speed": 0.12,
+          "y": 120
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.2,
+          "y": 160
+        },
+        "idle": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.2,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.15,
+          "y": 40
+        }
+      },
+      "bodyBounds": {
+        "h": 16,
+        "w": 10,
+        "x": 15,
+        "y": 19
+      },
+      "classCardBodyHeight": 32,
+      "classCardBodyWidth": 32,
+      "frameH": 40,
+      "frameW": 40,
+      "names": {
+        "1": "타락천사",
+        "2": "Fallen Angel",
+        "3": "타락천사 (Fallen Angel)"
+      },
+      "paths": {
+        "1": "src/sprites/units/PrinceMan/05Prism/02PrismPrinceMan_02.png"
+      },
+      "pixelScaleBase": 32
+    },
+    "40": {
+      "animations": {
+        "attack": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 144
+        },
+        "attack2": {
+          "frames": 12,
+          "loop": false,
+          "speed": 0.08,
+          "y": 192
+        },
+        "death": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.15,
+          "y": 288
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 240
+        },
+        "idle": {
+          "frames": 8,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 96
+        },
+        "walk": {
+          "frames": 8,
+          "loop": true,
+          "speed": 0.1,
+          "y": 48
+        }
+      },
+      "bodyBounds": {
+        "h": 26,
+        "w": 13,
+        "x": 17,
+        "y": 21
+      },
+      "classCardBodyHeight": 32,
+      "classCardBodyWidth": 32,
+      "frameH": 48,
+      "frameW": 48,
+      "names": {
+        "1": "LegendarySpecter",
+        "2": "Specter",
+        "3": "스펙터 (Specter)"
+      },
+      "paths": {
+        "1": "src/sprites/units/PrinceMan/04Legend/02LegendPrinceMan_01.png"
+      }
+    },
+    "41": {
+      "animations": {
+        "attack": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 96
+        },
+        "idle": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "셰이드",
+        "2": "Shade",
+        "3": "셰이드 (Shade)"
+      },
+      "paths": {
+        "1": "src/sprites/units/PrinceMan/04Legend/01LegendPrinceMan.png"
+      }
+    },
+    "42": {
+      "animations": {
+        "attack": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "아포칼립스",
+        "2": "Apocalypse",
+        "3": "아포칼립스 (Apocalypse)"
+      },
+      "paths": {
+        "1": "src/sprites/units/HorseMan/04Legend/03LegendHorseMan_01_01.png"
+      }
+    },
+    "43": {
+      "animations": {
+        "attack": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "초승달 여왕",
+        "2": "Crescent Queen",
+        "3": "초승달 여왕 (Crescent Queen)"
+      },
+      "paths": {
+        "1": "src/sprites/units/HorseMan/04Legend/03LegendHorseMan_02_01.png"
+      }
+    },
+    "44": {
+      "animations": {
+        "attack": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "attack3": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "attack4": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 192
+        },
+        "attack5": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 224
+        },
+        "attack6": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 256
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 320
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 288
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "월광사제",
+        "2": "Moon Priestess",
+        "3": "월광사제 (Moon Priestess)"
+      },
+      "paths": {
+        "1": "src/sprites/units/HorseMan/04Legend/02LegendHorseMan_02.png"
+      }
+    },
+    "45": {
+      "animations": {
+        "attack": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "attack3": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "attack4": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 192
+        },
+        "death": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.15,
+          "y": 256
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 224
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "나이트메어",
+        "2": "Nightmare",
+        "3": "나이트메어 (Nightmare)"
+      },
+      "paths": {
+        "1": "src/sprites/units/HorseMan/04Legend/02LegendHorseMan_01.png"
+      }
+    },
+    "46": {
+      "animations": {
+        "attack": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.15,
+          "y": 160
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "사령기병",
+        "2": "Dread Cavalry",
+        "3": "사령기병 (Dread Cavalry)"
+      },
+      "paths": {
+        "1": "src/sprites/units/HorseMan/04Legend/01LegendHorseMan.png"
+      }
+    },
+    "47": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack5": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "워록",
+        "2": "Warlock",
+        "3": "워록 (Warlock)"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/04Legend/03LegendMage_02_01.png"
+      }
+    },
+    "48": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.12,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "아크메이지",
+        "2": "Archmage",
+        "3": "아크메이지 (Archmage)"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/04Legend/03LegendMage_01_01.png"
+      }
+    },
+    "49": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.12,
+          "y": 128
+        },
+        "attack4": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.15,
+          "y": 192
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "흑마법사",
+        "2": "Dark Mage",
+        "3": "흑마법사 (Dark Mage)"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/04Legend/02LegendMage_02.png"
+      }
+    },
+    "5": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.085,
+          "y": 80
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.2,
+          "y": 160
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.16,
+          "y": 120
+        },
+        "idle": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.2,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.15,
+          "y": 40
+        }
+      },
+      "bodyBounds": {
+        "h": 16,
+        "w": 9,
+        "x": 15,
+        "y": 19
+      },
+      "classCardBodyHeight": 32,
+      "classCardBodyWidth": 32,
+      "frameH": 40,
+      "frameW": 40,
+      "names": {
+        "1": "천사",
+        "2": "Angel",
+        "3": "천사 (Angel)"
+      },
+      "paths": {
+        "1": "src/sprites/units/PrinceMan/05Prism/01PrismPrinceMan.png"
+      },
+      "pixelScaleBase": 32
+    },
+    "50": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.15,
+          "y": 192
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "심연술사",
+        "2": "Abyss Mage",
+        "3": "심연술사 (Abyss Mage)"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/04Legend/02LegendMage_01.png"
+      }
+    },
+    "51": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.15,
+          "y": 96
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "해골술사",
+        "2": "Bone Mage",
+        "3": "해골술사 (Bone Mage)"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/04Legend/01LegendMage.png"
+      }
+    },
+    "52": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "SpearRevenant",
+        "2": "Revenant",
+        "3": "레버넌트 (Revenant)"
+      },
+      "paths": {
+        "1": "src/sprites/units/SpearMan/04Legend/03LegendSpearMan_02_01.png"
+      }
+    },
+    "53": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "classCardBodyWidth": 32,
+      "frameH": 32,
+      "frameW": 48,
+      "names": {
+        "1": "처형자",
+        "2": "Executioner",
+        "3": "처형자 (Executioner)"
+      },
+      "paths": {
+        "1": "src/sprites/units/SpearMan/04Legend/03LegendSpearMan_01_01.png"
+      },
+      "shadowFromIdleFoot": true
+    },
+    "54": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "망령병",
+        "2": "Wraith Spearman",
+        "3": "망령병 (Wraith Spearman)"
+      },
+      "paths": {
+        "1": "src/sprites/units/SpearMan/04Legend/02LegendSpearMan_02.png"
+      }
+    },
+    "55": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.15,
+          "y": 224
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 192
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "shield": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.12,
+          "y": 160
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "흑위병",
+        "2": "Black Guard",
+        "3": "흑위병 (Black Guard)"
+      },
+      "paths": {
+        "1": "src/sprites/units/SpearMan/04Legend/02LegendSpearMan_01.png"
+      }
+    },
+    "56": {
+      "animations": {
+        "attack": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 96
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "백골 창병",
+        "2": "Bone Spearman",
+        "3": "백골 창병 (Bone Spearman)"
+      },
+      "paths": {
+        "1": "src/sprites/units/SpearMan/04Legend/01LegendSpearMan.png"
+      }
+    },
+    "57": {
+      "animations": {
+        "attack": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "미라지",
+        "2": "Mirage",
+        "3": "미라지 (Mirage)"
+      },
+      "paths": {
+        "1": "src/sprites/units/ArcherMan/04Legend/03LegendArcherMan_02_01.png"
+      }
+    },
+    "58": {
+      "animations": {
+        "attack": {
+          "frames": 12,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "attack3": {
+          "frames": 14,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "death": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.15,
+          "y": 224
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 192
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "레이븐",
+        "2": "Raven",
+        "3": "레이븐 (Raven)"
+      },
+      "paths": {
+        "1": "src/sprites/units/ArcherMan/04Legend/03LegendArcherMan_01_01.png"
+      }
+    },
+    "59": {
+      "animations": {
+        "attack": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "환영사수",
+        "2": "Illusion Archer",
+        "3": "환영사수 (Illusion Archer)"
+      },
+      "paths": {
+        "1": "src/sprites/units/ArcherMan/04Legend/02LegendArcherMan_02.png"
+      }
+    },
+    "6": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "크로노워커",
+        "2": "Chrono Walker",
+        "3": "크로노워커 (Chrono Walker)"
+      },
+      "paths": {
+        "1": "src/sprites/units/HorseMan/05Prism/03PrismHorseMan_02_01.png"
+      }
+    },
+    "60": {
+      "animations": {
+        "attack": {
+          "frames": 12,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "attack3": {
+          "frames": 14,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "death": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.15,
+          "y": 224
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 192
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "암흑사수",
+        "2": "Dark Archer",
+        "3": "암흑사수 (Dark Archer)"
+      },
+      "paths": {
+        "1": "src/sprites/units/ArcherMan/04Legend/02LegendArcherMan_01.png"
+      }
+    },
+    "61": {
+      "animations": {
+        "attack": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 96
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "해골궁수",
+        "2": "Skeleton Archer",
+        "3": "해골궁수 (Skeleton Archer)"
+      },
+      "paths": {
+        "1": "src/sprites/units/ArcherMan/04Legend/01LegendArcherMan.png"
+      }
+    },
+    "62": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "빙결여제",
+        "2": "Frost Empress",
+        "3": "빙결여제 (Frost Empress)"
+      },
+      "paths": {
+        "1": "src/sprites/units/PrinceMan/03Rare/03RarePrinceMan_02_01.png"
+      }
+    },
+    "63": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "attack3": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 224
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 192
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "서리칼날",
+        "2": "Frostblade",
+        "3": "서리칼날 (Frostblade)"
+      },
+      "paths": {
+        "1": "src/sprites/units/PrinceMan/03Rare/02RarePrinceMan_02.png"
+      }
+    },
+    "64": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "attack3": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 192
+        },
+        "attack4": {
+          "frames": 11,
+          "loop": false,
+          "speed": 0.08,
+          "y": 224
+        },
+        "attack5": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 256
+        },
+        "death": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.15,
+          "y": 320
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 288
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 96
+        },
+        "shout": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.12,
+          "y": 32
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 64
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "심판관",
+        "2": "Arbiter",
+        "3": "심판관 (Arbiter)"
+      },
+      "paths": {
+        "1": "src/sprites/units/PrinceMan/03Rare/03RarePrinceMan_01_01.png"
+      }
+    },
+    "65": {
+      "animations": {
+        "attack": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "attack3": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 192
+        },
+        "attack4": {
+          "frames": 11,
+          "loop": false,
+          "speed": 0.08,
+          "y": 224
+        },
+        "attack5": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 256
+        },
+        "death": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.15,
+          "y": 320
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 288
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.12,
+          "y": 96
+        },
+        "shout": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.12,
+          "y": 32
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 64
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "RarePaladin",
+        "2": "Paladin",
+        "3": "팔라딘 (Paladin)"
+      },
+      "paths": {
+        "1": "src/sprites/units/PrinceMan/03Rare/02RarePrinceMan_01.png"
+      }
+    },
+    "66": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 96
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "수호자",
+        "2": "Guardian",
+        "3": "수호자 (Guardian)"
+      },
+      "paths": {
+        "1": "src/sprites/units/PrinceMan/03Rare/01RarePrinceMan.png"
+      }
+    },
+    "67": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "skill": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.12,
+          "y": 96
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "켄타로우스",
+        "2": "Centaur",
+        "3": "켄타로우스 (Centaur)",
+        "4": "켄타우로스",
+        "5": "켄타우로스 (Centaur)"
+      },
+      "paths": {
+        "1": "src/sprites/units/HorseMan/03Rare/03RareHorseMan_01_01.png"
+      }
+    },
+    "68": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "skill": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.12,
+          "y": 96
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "윙드 후사르",
+        "2": "Winged Hussar",
+        "3": "윙드 후사르 (Winged Hussar)"
+      },
+      "paths": {
+        "1": "src/sprites/units/HorseMan/03Rare/03RareHorseMan_02_01.png"
+      }
+    },
+    "69": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "skill": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.12,
+          "y": 96
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "초원 기병",
+        "2": "Steppe Cavalry",
+        "3": "초원 기병 (Steppe Cavalry)"
+      },
+      "paths": {
+        "1": "src/sprites/units/HorseMan/03Rare/02RareHorseMan_01.png"
+      }
+    },
+    "7": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "페이즈",
+        "2": "Phase",
+        "3": "페이즈 (Phase)"
+      },
+      "paths": {
+        "1": "src/sprites/units/HorseMan/05Prism/02PrismHorseMan_02.png"
+      }
+    },
+    "70": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "skill": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.12,
+          "y": 96
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "후사르",
+        "2": "Hussar",
+        "3": "후사르 (Hussar)"
+      },
+      "paths": {
+        "1": "src/sprites/units/HorseMan/03Rare/02RareHorseMan_02.png"
+      }
+    },
+    "71": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 96
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "경기병",
+        "2": "Light Cavalry",
+        "3": "경기병 (Light Cavalry)"
+      },
+      "paths": {
+        "1": "src/sprites/units/HorseMan/03Rare/01RareHorseMan.png"
+      }
+    },
+    "72": {
+      "animations": {
+        "attack": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.16,
+          "y": 96
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.16,
+          "y": 160
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 128
+        },
+        "idle": {
+          "frames": 8,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 42,
+      "names": {
+        "1": "화염 정령",
+        "2": "Flame Spirit",
+        "3": "화염 정령 (Flame Spirit)"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/03Rare/03RareMage_02_01Summoner.png"
+      }
+    },
+    "73": {
+      "animations": {
+        "attack": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.16,
+          "y": 128
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 96
+        },
+        "idle": {
+          "frames": 8,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "불 정령",
+        "2": "Fire Spirit",
+        "3": "불 정령 (Fire Spirit)"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/03Rare/02RareMage_02Summoner.png"
+      }
+    },
+    "74": {
+      "animations": {
+        "attack": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "attack3": {
+          "frames": 13,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "death": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.15,
+          "y": 224
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 192
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "샐러맨더",
+        "2": "Salamander"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/03Rare/03RareMage_02_01.png",
+        "2": "sprites/units/Mage/03Rare/03RareMage_02_01.png"
+      }
+    },
+    "75": {
+      "animations": {
+        "attack": {
+          "frames": 12,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 16,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "운디네",
+        "2": "Undine"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/03Rare/03RareMage_01_01.png",
+        "2": "sprites/units/Mage/03Rare/03RareMage_01_01.png"
+      }
+    },
+    "76": {
+      "animations": {
+        "attack": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "attack3": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 224
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 192
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "화령술사",
+        "2": "Flamecaller"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/03Rare/02RareMage_02.png",
+        "2": "sprites/units/Mage/03Rare/02RareMage_02.png"
+      }
+    },
+    "77": {
+      "animations": {
+        "attack": {
+          "frames": 12,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "attack3": {
+          "frames": 16,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "death": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.15,
+          "y": 224
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 192
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "수정술사",
+        "2": "Crystal Mage"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/03Rare/02RareMage_01.png",
+        "2": "sprites/units/Mage/03Rare/02RareMage_01.png"
+      }
+    },
+    "78": {
+      "animations": {
+        "attack": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.15,
+          "y": 160
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "비술사",
+        "2": "Arcanist"
+      },
+      "paths": {
+        "1": "src/sprites/units/Mage/03Rare/01RareMage.png",
+        "2": "sprites/units/Mage/03Rare/01RareMage.png"
+      }
+    },
+    "79": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.12,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "글래디에이터",
+        "2": "Gladiator"
+      },
+      "paths": {
+        "1": "src/sprites/units/SpearMan/03Rare/03RareSpearMan_02_01.png",
+        "2": "sprites/units/SpearMan/03Rare/03RareSpearMan_02_01.png"
+      }
+    },
+    "8": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "숲의 심장",
+        "2": "Wildheart",
+        "3": "숲의 심장 (Wildheart)"
+      },
+      "paths": {
+        "1": "src/sprites/units/HorseMan/05Prism/03PrismHorseMan_01_01.png"
+      }
+    },
+    "80": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.12,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "스파르타",
+        "2": "Spartan"
+      },
+      "paths": {
+        "1": "src/sprites/units/SpearMan/03Rare/03RareSpearMan_01_01.png",
+        "2": "sprites/units/SpearMan/03Rare/03RareSpearMan_01_01.png"
+      }
+    },
+    "81": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.12,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "투기 창병",
+        "2": "Arena Spearman"
+      },
+      "paths": {
+        "1": "src/sprites/units/SpearMan/03Rare/02RareSpearMan_02.png",
+        "2": "sprites/units/SpearMan/03Rare/02RareSpearMan_02.png"
+      }
+    },
+    "82": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.12,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "고대 창병",
+        "2": "Ancient Spearman"
+      },
+      "paths": {
+        "1": "src/sprites/units/SpearMan/03Rare/02RareSpearMan_01.png",
+        "2": "sprites/units/SpearMan/03Rare/02RareSpearMan_01.png"
+      }
+    },
+    "83": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 96
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "창투사",
+        "2": "Spear Fighter"
+      },
+      "paths": {
+        "1": "src/sprites/units/SpearMan/03Rare/01RareSpearMan.png",
+        "2": "sprites/units/SpearMan/03Rare/01RareSpearMan.png"
+      }
+    },
+    "84": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 5,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "임프 (Imp)",
+        "2": "임프",
+        "3": "Imp"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Demon/01Imp.png",
+        "2": "sprites/enemy/Demon/01Imp.png"
+      }
+    },
+    "85": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.15,
+          "y": 192
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "불씨 임프 (Ember Imp)",
+        "2": "불씨 임프",
+        "3": "Ember Imp"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Demon/02Ember Imp.png",
+        "2": "sprites/enemy/Demon/02Ember Imp.png"
+      }
+    },
+    "86": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 160
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 5,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "악동 임프 (Rascal Imp)",
+        "2": "악동 임프",
+        "3": "Rascal Imp"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Demon/03Rascal Imp.png",
+        "2": "sprites/enemy/Demon/03Rascal Imp.png"
+      }
+    },
+    "87": {
+      "animations": {
+        "attack": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.15,
+          "y": 192
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "서큐버스 (Succubus)",
+        "2": "서큐버스",
+        "3": "Succubus"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Demon/04Succubus.png",
+        "2": "sprites/enemy/Demon/04Succubus.png"
+      }
+    },
+    "88": {
+      "animations": {
+        "attack": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 192
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "발톱 악마 (Clawed Demon)",
+        "2": "발톱 악마",
+        "3": "Clawed Demon"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Demon/05ClawedDemon.png",
+        "2": "sprites/enemy/Demon/05ClawedDemon.png"
+      }
+    },
+    "89": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 120
+        },
+        "death": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.15,
+          "y": 200
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 80
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 40
+        }
+      },
+      "frameH": 40,
+      "frameW": 40,
+      "names": {
+        "1": "상급 악마 (High Demon)",
+        "2": "상급 악마",
+        "3": "High Demon"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Demon/06HighDemon.png",
+        "2": "sprites/enemy/Demon/06HighDemon.png"
+      }
+    },
+    "9": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 64
+        },
+        "attack2": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 128
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "실반",
+        "2": "Sylvan",
+        "3": "실반 (Sylvan)"
+      },
+      "paths": {
+        "1": "src/sprites/units/HorseMan/05Prism/02PrismHorseMan_01.png"
+      }
+    },
+    "90": {
+      "animations": {
+        "attack": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "attack3": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.15,
+          "y": 224
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 192
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "지옥 파수꾼 (Hell Warden)",
+        "2": "지옥 파수꾼",
+        "3": "Hell Warden"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Demon/07HellWarden.png",
+        "2": "sprites/enemy/Demon/07HellWarden.png"
+      }
+    },
+    "91": {
+      "animations": {
+        "attack": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "attack3": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "death": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.15,
+          "y": 224
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 192
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "지옥 마녀 (Hell Witch)",
+        "2": "지옥 마녀",
+        "3": "Hell Witch"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Demon/08Hell Witch.png",
+        "2": "sprites/enemy/Demon/08Hell Witch.png"
+      }
+    },
+    "92": {
+      "animations": {
+        "attack": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "attack3": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "death": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.15,
+          "y": 224
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 192
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "지옥 집행관 (Hell Enforcer)",
+        "2": "지옥 집행관",
+        "3": "Hell Enforcer"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Demon/09Hell Enforcer.png",
+        "2": "sprites/enemy/Demon/09Hell Enforcer.png"
+      }
+    },
+    "93": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 120
+        },
+        "attack2": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.08,
+          "y": 160
+        },
+        "attack3": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 200
+        },
+        "death": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.15,
+          "y": 280
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 240
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.12,
+          "y": 80
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 40
+        }
+      },
+      "frameH": 40,
+      "frameW": 40,
+      "names": {
+        "1": "마왕 (Demon Lord)",
+        "2": "마왕",
+        "3": "Demon Lord"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Demon/10Demon Lord.png",
+        "2": "sprites/enemy/Demon/10Demon Lord.png"
+      }
+    },
+    "94": {
+      "animations": {
+        "attack": {
+          "frames": 11,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 20,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 192
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 160
+        },
+        "idle": {
+          "frames": 8,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 8,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 40,
+      "names": {
+        "1": "암흑 군주 (Dark Lord)",
+        "2": "암흑 군주",
+        "3": "Dark Lord"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Demon/boss/01DarkLord.png",
+        "2": "sprites/enemy/Demon/boss/01DarkLord.png"
+      }
+    },
+    "95": {
+      "animations": {
+        "attack": {
+          "frames": 7,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 14,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 6,
+          "loop": false,
+          "speed": 0.15,
+          "y": 192
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 160
+        },
+        "idle": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 8,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 96,
+      "names": {
+        "1": "해골 드래곤 (Skeleton Dragon)",
+        "2": "해골 드래곤",
+        "3": "Skeleton Dragon"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Demon/boss/02Skeleton Dragon.png",
+        "2": "sprites/enemy/Demon/boss/02Skeleton Dragon.png"
+      },
+      "shadowFootAnchor": {
+        "x": 33.5,
+        "y": 31
+      },
+      "shadowOffsetYPx": 1,
+      "shadowSize": {
+        "height": 11,
+        "width": 33
+      }
+    },
+    "96": {
+      "animations": {
+        "attack": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 16,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 8,
+          "loop": false,
+          "speed": 0.15,
+          "y": 192
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 160
+        },
+        "idle": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 4,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 8,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 64,
+      "names": {
+        "1": "파멸 드래곤 (Doom Dragon)",
+        "2": "파멸 드래곤",
+        "3": "Doom Dragon"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Demon/boss/03Doom Dragon.png",
+        "2": "sprites/enemy/Demon/boss/03Doom Dragon.png"
+      },
+      "shadowFootAnchor": {
+        "x": 35.5,
+        "y": 31
+      },
+      "shadowOffsetYPx": 1,
+      "shadowSize": {
+        "height": 11,
+        "width": 33
+      }
+    },
+    "97": {
+      "animations": {
+        "attack": {
+          "frames": 9,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 11,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 192
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "우주 암살자 (Space Assassin)",
+        "2": "우주 암살자",
+        "3": "Space Assassin"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Star Wanderers/01Space Assassin.png",
+        "2": "sprites/enemy/Star Wanderers/01Space Assassin.png"
+      }
+    },
+    "98": {
+      "animations": {
+        "attack": {
+          "frames": 10,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 12,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 192
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "우주 수호자 (Space Guardian)",
+        "2": "우주 수호자",
+        "3": "Space Guardian"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Star Wanderers/02Space Guardian.png",
+        "2": "sprites/enemy/Star Wanderers/02Space Guardian.png"
+      }
+    },
+    "99": {
+      "animations": {
+        "attack": {
+          "frames": 12,
+          "loop": false,
+          "speed": 0.08,
+          "y": 96
+        },
+        "attack2": {
+          "frames": 17,
+          "loop": false,
+          "speed": 0.08,
+          "y": 128
+        },
+        "death": {
+          "frames": 5,
+          "loop": false,
+          "speed": 0.15,
+          "y": 192
+        },
+        "hit": {
+          "frames": 2,
+          "loop": false,
+          "speed": 0.12,
+          "y": 160
+        },
+        "idle": {
+          "frames": 4,
+          "loop": true,
+          "speed": 0.15,
+          "y": 0
+        },
+        "jump": {
+          "frames": 3,
+          "loop": false,
+          "speed": 0.12,
+          "y": 64
+        },
+        "walk": {
+          "frames": 6,
+          "loop": true,
+          "speed": 0.1,
+          "y": 32
+        }
+      },
+      "frameH": 32,
+      "frameW": 32,
+      "names": {
+        "1": "우주 사냥꾼 (Space Hunter)",
+        "2": "우주 사냥꾼",
+        "3": "Space Hunter"
+      },
+      "paths": {
+        "1": "src/sprites/enemy/Star Wanderers/03Space Hunter.png",
+        "2": "sprites/enemy/Star Wanderers/03Space Hunter.png"
+      }
+    }
+  }
+}

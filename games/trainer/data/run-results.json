@@ -1,0 +1,82 @@
+{
+  "config": {
+    "spriteOffsetX": 0,
+    "unitNameY": 237,
+    "sharedInfoY": 241,
+    "endlessCaptionY": 25,
+    "endlessTitleLift": 5,
+    "playTimeValueY": 205,
+    "playTimeLabelY": 185,
+    "bestUnitLabelY": 150,
+    "waveY": 148,
+    "rightColRatio": 0.58,
+    "leftColRatio": 0.425,
+    "windowOffsetY": -20,
+    "buttonGap": 14,
+    "buttonYOffset": -95,
+    "rewardYOffset": 30,
+    "rewardY": 320,
+    "rewardBlockOffsetX": -2,
+    "rewardIconOffsetX": 0,
+    "spriteOffsetY": -10,
+    "titleY": 105,
+    "rewardIconOffsetY": -3
+  },
+  "shadow": {
+    "maxHeightPx": 10,
+    "cavalryOffsetXPx": -2,
+    "heightRatio": 0.3,
+    "maxWidthPx": 30,
+    "minWidthPx": 11,
+    "widthMul": 0.78,
+    "yOffsetPx": 4,
+    "strength": 0.9,
+    "dyingStrength": 0.35,
+    "minHeightPx": 6
+  },
+  "text": {
+    "campaign_best_label": "最佳时间",
+    "endless_best_label": "最高波次",
+    "endless_new_record": "新纪录！",
+    "gameover_retry": "再次挑战",
+    "gameover_menu": "主菜单",
+    "upgrade_title": "升级",
+    "bestUnit": "最佳单位",
+    "victory_title": "胜利",
+    "defeat_title": "失败",
+    "wave_label_fmt": "第 %d 波",
+    "play_time_label": "游玩时间"
+  },
+  "assets": {
+    "gameOverDefeatScreen": {
+      "w": 640,
+      "h": 360,
+      "path": "src/sprites/background/menu/gamendscreendefeat.png"
+    },
+    "originiteIcon": {
+      "w": 16,
+      "h": 16,
+      "path": "src/sprites/icons/menu/originite.png"
+    },
+    "gameOverNextButton": {
+      "w": 44,
+      "h": 48,
+      "path": "src/sprites/background/menu/gamendscreennext.png"
+    },
+    "gameOverScreen": {
+      "w": 640,
+      "h": 360,
+      "path": "src/sprites/background/menu/gamendscreen.png"
+    },
+    "gameOverUpgradeButton": {
+      "w": 44,
+      "h": 48,
+      "path": "src/sprites/background/menu/gamendscreenupgrade.png"
+    },
+    "gameOverAgainButton": {
+      "w": 44,
+      "h": 48,
+      "path": "src/sprites/background/menu/gamendscreenagain.png"
+    }
+  }
+}

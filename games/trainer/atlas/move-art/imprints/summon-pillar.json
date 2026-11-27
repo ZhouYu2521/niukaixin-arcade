@@ -1,0 +1,391 @@
+{
+ "frames": [
+  {
+   "filename": "summon-pillar 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 110
+   },
+   "duration": 63
+  },
+  {
+   "filename": "summon-pillar 1",
+   "frame": {
+    "x": 48,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 110
+   },
+   "duration": 63
+  },
+  {
+   "filename": "summon-pillar 2",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 110
+   },
+   "duration": 63
+  },
+  {
+   "filename": "summon-pillar 3",
+   "frame": {
+    "x": 144,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 110
+   },
+   "duration": 63
+  },
+  {
+   "filename": "summon-pillar 4",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 110
+   },
+   "duration": 63
+  },
+  {
+   "filename": "summon-pillar 5",
+   "frame": {
+    "x": 240,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 110
+   },
+   "duration": 63
+  },
+  {
+   "filename": "summon-pillar 6",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 110
+   },
+   "duration": 63
+  },
+  {
+   "filename": "summon-pillar 7",
+   "frame": {
+    "x": 0,
+    "y": 110,
+    "w": 48,
+    "h": 110
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 110
+   },
+   "duration": 63
+  },
+  {
+   "filename": "summon-pillar 8",
+   "frame": {
+    "x": 48,
+    "y": 110,
+    "w": 48,
+    "h": 110
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 110
+   },
+   "duration": 63
+  },
+  {
+   "filename": "summon-pillar 9",
+   "frame": {
+    "x": 96,
+    "y": 110,
+    "w": 48,
+    "h": 110
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 110
+   },
+   "duration": 63
+  },
+  {
+   "filename": "summon-pillar 10",
+   "frame": {
+    "x": 144,
+    "y": 110,
+    "w": 48,
+    "h": 110
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 110
+   },
+   "duration": 63
+  },
+  {
+   "filename": "summon-pillar 11",
+   "frame": {
+    "x": 192,
+    "y": 110,
+    "w": 48,
+    "h": 110
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 110
+   },
+   "duration": 63
+  },
+  {
+   "filename": "summon-pillar 12",
+   "frame": {
+    "x": 240,
+    "y": 110,
+    "w": 48,
+    "h": 110
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 110
+   },
+   "duration": 63
+  },
+  {
+   "filename": "summon-pillar 13",
+   "frame": {
+    "x": 288,
+    "y": 110,
+    "w": 48,
+    "h": 110
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 110
+   },
+   "duration": 63
+  },
+  {
+   "filename": "summon-pillar 14",
+   "frame": {
+    "x": 0,
+    "y": 220,
+    "w": 48,
+    "h": 110
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 110
+   },
+   "duration": 63
+  },
+  {
+   "filename": "summon-pillar 15",
+   "frame": {
+    "x": 48,
+    "y": 220,
+    "w": 48,
+    "h": 110
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 110
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 110
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "summon-pillar.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 336,
+   "h": 330
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "summon-pillar",
+    "from": 0,
+    "to": 15,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "forest-scene/summon-pillar",
+   "name": "Summon pillar",
+   "fps": 16,
+   "loop": true,
+   "frames": 16,
+   "frameSize": [
+    48,
+    110
+   ],
+   "pivot": [
+    24,
+    103
+   ],
+   "columns": 7
+  }
+ }
+}

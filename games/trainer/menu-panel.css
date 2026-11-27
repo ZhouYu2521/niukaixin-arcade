@@ -1,0 +1,27 @@
+dialog.menu-panel {
+  width:min(540px,92vw); max-height:88svh; padding:5px;
+  color:#51586d; background:#dce2eb; border:3px solid #4a5c70;
+  box-shadow:inset 2px 2px #fff,inset -2px -2px #95a1b4,5px 6px #234151;
+  text-shadow:1px 1px #fff;
+}
+dialog.menu-panel::backdrop {background:#0a3043ac}
+.menu-panel header {
+  display:flex;align-items:center;justify-content:space-between;
+  padding:8px 14px;background:#1c8da9;border-bottom:4px solid #226276;
+  box-shadow:inset 0 3px #54cbe1;color:#fff;text-shadow:2px 2px #365769;
+}
+.menu-panel header h2 {margin:0;font-size:clamp(19px,2.2vw,25px);letter-spacing:.04em}
+.menu-panel :is(#content,#details) {
+  margin:6px 0 0;background:#f6f6fb;border:2px solid #adb8c9;
+}
+.menu-panel #details {padding:6px 16px;text-align:left;line-height:1.5}
+.menu-panel #details>p {margin:0;padding:8px 0}
+.menu-panel #details>p+p {border-top:1px solid #d5dbe6}
+.menu-panel form {display:flex;justify-content:flex-end;flex-wrap:wrap;padding:8px 6px 4px;gap:8px}
+.menu-panel button {
+  margin:0;padding:5px 12px;background:#bd355f;color:white;border:2px solid #78405a;
+  box-shadow:inset 0 2px #f589a5,inset 0 -3px #9c2c50;text-shadow:1px 2px #653a50;
+}
+.menu-panel #back,.menu-panel form button:first-child {
+  background:#64788b;border-color:#445568;box-shadow:inset 0 2px #a4b8c4,inset 0 -3px #495f72;
+}

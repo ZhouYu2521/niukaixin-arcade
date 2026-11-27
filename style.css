@@ -18,3 +18,6 @@ h2 { margin: 0 0 20px; font-size: clamp(22px,3vw,34px); }
 .poster strong { margin-bottom: 9%; font-size: clamp(32px,4vw,52px); }
 @media (max-width: 650px) { .fighter { width: min(82vw,55vh); right: 3%; bottom: 29%; } }
 @media (prefers-reduced-motion: no-preference) { .copy { animation: appear .55s ease-out both; } @keyframes appear { from { opacity: 0; transform: translateY(10px); } } }
+.posters { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,240px),360px)); gap: clamp(16px,3vw,48px); }
+.poster.trainer { background: linear-gradient(0deg,#10142c80,transparent 58%),url("./games/trainer/ui/camp.webp") 47% center / cover; }
+.poster.trainer img { width: 88%; top: auto; bottom: 10%; }

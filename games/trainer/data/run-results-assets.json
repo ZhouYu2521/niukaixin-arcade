@@ -1,0 +1,1004 @@
+[
+  {
+    "path": "src/sprites/background/menu/gamendscreen.png",
+    "width": 640,
+    "height": 360,
+    "sha256": "d90a3a91da7d2b4f9d655a33a501ee39f5239e3b1f8dd3a6185d4073b4e3f7c2"
+  },
+  {
+    "path": "src/sprites/background/menu/gamendscreenagain.png",
+    "width": 44,
+    "height": 48,
+    "sha256": "bf5f935f54f65306d8e1b5943764231541c39afb1ab9e0243c5772bbc828d99b"
+  },
+  {
+    "path": "src/sprites/background/menu/gamendscreendefeat.png",
+    "width": 640,
+    "height": 360,
+    "sha256": "87ff5436b725339a9b65b4b5a1ef955043b8cc834ed51df830f71702d4e5c3bf"
+  },
+  {
+    "path": "src/sprites/background/menu/gamendscreennext.png",
+    "width": 44,
+    "height": 48,
+    "sha256": "f7da4edc394e5497c466a9b065d32b18d217a48dc7e1d9551ec7f38b935c6365"
+  },
+  {
+    "path": "src/sprites/background/menu/gamendscreenupgrade.png",
+    "width": 44,
+    "height": 48,
+    "sha256": "a0c4d6acc6384b9753fa0b86d63c9ae656db3d9adc801dda6735121a82b6c2af"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/hourglass.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "e49559cc7f275809466a3e08741ff380d8281af6cfc62d64e126789f712477b9"
+  },
+  {
+    "path": "src/sprites/icons/menu/originite.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "5fce0d57d69b6d09ac37a0dfe95922b2247bb9f531d6e27509987058b5ecb342"
+  },
+  {
+    "path": "src/sprites/icons/menu/trophy.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "243a88b0aa8b475de832c117dfa8879b0f6b23a2abb75759705ae27691bbbef4"
+  },
+  {
+    "path": "src/sprites/icons/menu/trophy_bronze.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "662928fc5c342e9f2d411e2653c11ca55b9b18bdc3c89834e5e6c98b30103900"
+  },
+  {
+    "path": "src/sprites/icons/menu/trophy_plain.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "2732f01845c22e83b70f45f8ca334f0f92cd91875a89a90a1f5c27918a5d49b1"
+  },
+  {
+    "path": "src/sprites/icons/menu/trophy_silver.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "38ab650aa6b6638802211e95d3f3d4cfd65ae19e4765d44a555296ddbd09a4e4"
+  },
+  {
+    "path": "src/sprites/mainmenu/crownbutton.png",
+    "width": 44,
+    "height": 48,
+    "sha256": "ceb5f2df56280c49267394a46dc395c9c5ab885795b3a3eb84e463f9b9c621f1"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/01Normal/01NormalArcherMan.png",
+    "width": 352,
+    "height": 224,
+    "sha256": "f62c354f1df90ba72e0d82949feed9e10d8d48cd4cd76d44d0db0a6a8023ee5f"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/01Normal/02NormalArcherMan_01.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "78ae3161328bb9fbe4856a24c4d1aecac73def265fde0b1ee8e333168255da23"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/01Normal/02NormalArcherMan_02.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "76a3515e5b0948787efd467ce651dcca9ac8cd2597f7e02bfcf8bf171aa2fafb"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/01Normal/03NormalArcherMan_01_01.png",
+    "width": 352,
+    "height": 224,
+    "sha256": "d39dc255e3330b9864003b30241c8fdeb6f3a1b92d58f556f92e31b944456bf1"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/01Normal/03NormalArcherMan_02_01.png",
+    "width": 288,
+    "height": 224,
+    "sha256": "619212b1ee7a447fd5467fb78038ce080bb4cdda30f945b742009204cf2ca61c"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/02Advance/01AdvanceArcherMan.png",
+    "width": 352,
+    "height": 224,
+    "sha256": "806af8ba98b25079c3dea5965b6baf3d53eb5e0330c2dfdf6f267f2f2086d68d"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/02Advance/02AdvanceArcherMan_01.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "57685c35d373d16ac4ef92d8207cebf91de5da88d3819e8e07f1d37db665d45f"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/02Advance/02AdvanceArcherMan_02.png",
+    "width": 224,
+    "height": 224,
+    "sha256": "c03b2ca9953b081342f209340b3aee7975c49f37b5b7fdaa651f3313be03831f"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/02Advance/03AdvanceArcherMan_01_01.png",
+    "width": 416,
+    "height": 224,
+    "sha256": "7f0fe47462bf84d6f23aba394ec1f067a7dca87ed600a64238870b6baf113f0b"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/02Advance/03AdvanceArcherMan_02_01.png",
+    "width": 224,
+    "height": 224,
+    "sha256": "ef413c60dea16cabfd4f8b2512c12df2942b7a0e221e8b843cf9f5dabcc3baf0"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/03Rare/01RareArcherMan.png",
+    "width": 224,
+    "height": 224,
+    "sha256": "44a2f1491010cc4274a5abec49f764d3ff20504fb9737238f6ec0bcbad9e41f1"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/03Rare/02RareArcherMan_01.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "4b64d2caa47a561a2b6f88884c56dc95a5dd4209aa85af0f78c3fd2bc5ffc113"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/03Rare/02RareArcherMan_02.png",
+    "width": 288,
+    "height": 224,
+    "sha256": "214d98d74cbd1ef8be5280565865aea010b2229e2935e695e7ef8ef4bd573165"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/03Rare/03RareArcherMan_01_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "a3faad0f0b584724bd4ea526888046191c2ab3d59c4718ef9a63b2b34a3912ca"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/03Rare/03RareArcherMan_02_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "9ccdcfbf1305b0b11b3807b6de8f98f570e7a2ff6732410897b130c8d1420e49"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/04Legend/01LegendArcherMan.png",
+    "width": 320,
+    "height": 128,
+    "sha256": "6905ddb9df8b4bf49f81004bbfa22950fc13f7e268edfaa7bc40fcddf624e080"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/04Legend/02LegendArcherMan_01.png",
+    "width": 448,
+    "height": 256,
+    "sha256": "da207e13fe6a00de4fa049ea2877a68f43a3e91721b624c21b227648d406bda9"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/04Legend/02LegendArcherMan_02.png",
+    "width": 320,
+    "height": 160,
+    "sha256": "3d17c52f9db0a004d7c1e6b7c8e7ed790b28ed17b01f1595565c62d8001a98ee"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/04Legend/03LegendArcherMan_01_01.png",
+    "width": 448,
+    "height": 256,
+    "sha256": "e21346d1cc45f694049b04ea9a98613d3b8cefb2d30493df52e2a15dc1a69d5a"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/04Legend/03LegendArcherMan_02_01.png",
+    "width": 320,
+    "height": 160,
+    "sha256": "295d30e197ba3b6a26df8dd54e8bf17de4e61063c4fa4bc583e5bfc0bafd7044"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/05Prism/01PrismArcherMan.png",
+    "width": 320,
+    "height": 128,
+    "sha256": "3f5647e5f5dc9cabbc92ae256bc47459e39dafad454ad5039f14fb657cf220d5"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/05Prism/02PrismArcherMan_01.png",
+    "width": 352,
+    "height": 160,
+    "sha256": "2ea02d958e5ecfd4264deb3db95395b66972f5471cea433c5267a517f810ce3a"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/05Prism/02PrismArcherMan_02.png",
+    "width": 256,
+    "height": 160,
+    "sha256": "d97c78106b72774d35153cec5c0f532449191ec5f4f8014c640e2dc3963b8617"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/05Prism/03PrismArcherMan_01_01.png",
+    "width": 440,
+    "height": 200,
+    "sha256": "2191589f1cfb637357964dc846069999fb34b79566e8bbc95e968ef34a838185"
+  },
+  {
+    "path": "src/sprites/units/ArcherMan/05Prism/03PrismArcherMan_02_01.png",
+    "width": 256,
+    "height": 160,
+    "sha256": "d4cf4868c5b682a53df6a2cc9290dcabb09de7e67aa8d87e6d10f58b9fb0235a"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/01Normal/01MiniHorseMan.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "de0a7490e5774e861e58b6c3f5d9e9799d1c3889c3efcda9faf45f51c6e9233c"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/01Normal/02MiniHorseMan_01.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "513a7658aa1620fa991ce628d344b2d39a896c412521dc179301b6553b247015"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/01Normal/02MiniHorseMan_02.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "db05da63b1ecb85eece44e09c82b5bcf026e65b36fee19893838008f4eb36d99"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/01Normal/03MiniHorseMan_01_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "55c8661020761dc397eff5f91f15f2a9b6a459a1938ac531a6ed90c9919ecb99"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/01Normal/03MiniHorseMan_02_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "5bc58181ef7e9002f16bbc1e28b0453a0ce325641520504e61ef7dcb9f2f1299"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/02Advance/01AdvanceHorseMan.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "7e2a7817e40fc71a81abaeb0dc1e823150a2c9102bb2f8ae111da0c10f56eda5"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/02Advance/02AdvanceHorseMan_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "e8b13fd95a656bb3262200219dbe336c5e95426eda7a1213a0d61407d9a7a5e6"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/02Advance/02AdvanceHorseMan_02.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "486cfa1e84c5017c245d63dff5fdf09f8c6b2376c9b1dca9e846946ac1922dad"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/02Advance/03AdvanceHorseMan_01_01.png",
+    "width": 224,
+    "height": 224,
+    "sha256": "b64a76d11d55bed0db8f6a3b2a86766243d9be66d6fa29b8df62d50d6920c2be"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/02Advance/03AdvanceHorseMan_02_01.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "b6cf79c978107f97e85ce9953acf176c8868db268e83cf13c6962862ae9548e3"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/03Rare/01RareHorseMan.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "04828abb8f72bf7c4ffd9ed95639176db7b87067045c079a44b9af0dfeeaf695"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/03Rare/02RareHorseMan_01.png",
+    "width": 224,
+    "height": 160,
+    "sha256": "ae9ee83d0f9b04f7e5ed32089b6a7947139e9457f91823173863a908c34501c1"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/03Rare/02RareHorseMan_02.png",
+    "width": 224,
+    "height": 160,
+    "sha256": "405733646c86f1cdfdd6d41ceb7b19fd9b8d6044df8b1c7054ac0485b509accf"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/03Rare/03RareHorseMan_01_01.png",
+    "width": 224,
+    "height": 160,
+    "sha256": "760a797bdb364ac61fac8b8535c4630293806ec968705ce1cc6ed1b9ee1b321f"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/03Rare/03RareHorseMan_02_01.png",
+    "width": 224,
+    "height": 160,
+    "sha256": "1f86dd0e427becc740bbc3e472984be3ae1f50cc5b3929ffdbe0b8fe9d8c5d66"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/04Legend/01LegendHorseMan.png",
+    "width": 288,
+    "height": 192,
+    "sha256": "c86d5bc56acea78f7733c4f8396965d5f35141ca70a6ac683d2ab34ba3c1cc35"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/04Legend/02LegendHorseMan_01.png",
+    "width": 320,
+    "height": 288,
+    "sha256": "2fc7b6c815095f3c52a10b282d974550e7007c56b2f776db5be1343ec777d7c9"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/04Legend/02LegendHorseMan_02.png",
+    "width": 256,
+    "height": 352,
+    "sha256": "bf0c1ab3aa96266345232f9a1a7feeeec5a28d095cc3a4d88ad2d07b0f442fb9"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/04Legend/03LegendHorseMan_01_01.png",
+    "width": 288,
+    "height": 160,
+    "sha256": "e4cabc3f922fed439830a0162059172f244d556dbdd655a2efa21bb8269dadbe"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/04Legend/03LegendHorseMan_02_01.png",
+    "width": 288,
+    "height": 160,
+    "sha256": "7da4394d2f61ad82a62951553cd19a340b4fe399e096dde7f65ae598a4f29417"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/05Prism/01PrismHorseMan.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "3b1566ca5d265b0091eea980e90f213059970e0fb0313fc5aa3b6572e0ce73ea"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/05Prism/02PrismHorseMan_01.png",
+    "width": 224,
+    "height": 160,
+    "sha256": "33988b6490d122f7b00da4a6df4de3fa810ec16a97418276700432b894c823a5"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/05Prism/02PrismHorseMan_02.png",
+    "width": 288,
+    "height": 160,
+    "sha256": "768b0ec15a7aaf53f68364a201dfd3b8f217a324dbff1ec82c86d71745331477"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/05Prism/03PrismHorseMan_01_01.png",
+    "width": 224,
+    "height": 160,
+    "sha256": "af03400c1c5e72a3147b91392ff5a77847a980fce797a1f275c07043379c7c42"
+  },
+  {
+    "path": "src/sprites/units/HorseMan/05Prism/03PrismHorseMan_02_01.png",
+    "width": 288,
+    "height": 160,
+    "sha256": "1ddccd376a2f37055408a35e1c478205ab18384696f25c9bcaf59d58dcc8a5a5"
+  },
+  {
+    "path": "src/sprites/units/Jester/01SpecialJester.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "96162e64cb96288aaa627c6435210cba25e9674f27aa926de57ec51ea75f8180"
+  },
+  {
+    "path": "src/sprites/units/Jester/02SpecialJester_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "ee0f6ded6977960021c29a5426d6720d31b984c755e023bb1eac65931375553a"
+  },
+  {
+    "path": "src/sprites/units/Jester/02SpecialJester_02.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "fcf218f85c9136db506d6e5c44c4906c189a5a8f2da4c413f6fa7f47e769f246"
+  },
+  {
+    "path": "src/sprites/units/Jester/03SpecialJester_01_01.png",
+    "width": 288,
+    "height": 192,
+    "sha256": "31856a7543b82bf4d275ff5d7cbfa8293eee054b0346c32c05451d801076bc38"
+  },
+  {
+    "path": "src/sprites/units/Jester/03SpecialJester_02_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "3c07037ec577a97f0b1c4b46af2c78d103d7e0bcff6d1dfb9b9b3b5161652661"
+  },
+  {
+    "path": "src/sprites/units/Mage/01Normal/01NormalMage.png",
+    "width": 352,
+    "height": 256,
+    "sha256": "cd6ea9c5c2b43b60563098322fb96503d6cb91871cd1497f983d41c14480be65"
+  },
+  {
+    "path": "src/sprites/units/Mage/01Normal/02NormalMage_01.png",
+    "width": 352,
+    "height": 288,
+    "sha256": "9bf2d945edd5bc8f5ad5949953bc464b8a9556d69db097d914e85dbc886b0a03"
+  },
+  {
+    "path": "src/sprites/units/Mage/01Normal/02NormalMage_02.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "103f7cc88898983d1ceb0053ea2a54ce99cc27b8b185d27125c5e521f357f0f3"
+  },
+  {
+    "path": "src/sprites/units/Mage/01Normal/03NormalMage_01_01.png",
+    "width": 352,
+    "height": 224,
+    "sha256": "e8587b30f08b343c74808ddfa2610cf09e3a5351073a5c5dba55dc7982b2ce5a"
+  },
+  {
+    "path": "src/sprites/units/Mage/01Normal/03NormalMage_02_01.png",
+    "width": 352,
+    "height": 288,
+    "sha256": "cf40f4e31898a64a72125490579d7dc430ecbc806fdfc7a7ebe1d62d1d1fbf47"
+  },
+  {
+    "path": "src/sprites/units/Mage/02Advance/01AdvanceMage.png",
+    "width": 288,
+    "height": 224,
+    "sha256": "5d5a08ed92f773beffa78d96aab5c7a1ce9298a92dd35107572a751c09f7468e"
+  },
+  {
+    "path": "src/sprites/units/Mage/02Advance/02AdvanceMage_01.png",
+    "width": 352,
+    "height": 256,
+    "sha256": "3f3fbf2340e0ef16847e51837d5093228ac510e755346ad4b2f6eed26249c57e"
+  },
+  {
+    "path": "src/sprites/units/Mage/02Advance/02AdvanceMage_02.png",
+    "width": 384,
+    "height": 224,
+    "sha256": "528e5fb0c6e3735c351f3d2c9647bbf053607b8abd42075b3fc21c05f3b2fd13"
+  },
+  {
+    "path": "src/sprites/units/Mage/02Advance/03AdvanceMage_01_01.png",
+    "width": 352,
+    "height": 256,
+    "sha256": "da3681e672415da050bec0904f1588da016958fde83d1e408b75905918eb2918"
+  },
+  {
+    "path": "src/sprites/units/Mage/02Advance/03AdvanceMage_02_01.png",
+    "width": 384,
+    "height": 224,
+    "sha256": "3d28e1e5fcc6a9167fda7ae0bac28565346535e37a40a0a91a42d7ab1fd289d2"
+  },
+  {
+    "path": "src/sprites/units/Mage/03Rare/01RareMage.png",
+    "width": 256,
+    "height": 192,
+    "sha256": "d0c4e00cb050c274e72fb0079c9e0aa8fd9a14ba2de1669f17e98f2e7801ba97"
+  },
+  {
+    "path": "src/sprites/units/Mage/03Rare/02RareMage_01.png",
+    "width": 512,
+    "height": 256,
+    "sha256": "b1ea68a9b204f8cb6d070babb74e1e6b3b5652e2c3513f0e5dbb4a33c8c3e582"
+  },
+  {
+    "path": "src/sprites/units/Mage/03Rare/02RareMage_02.png",
+    "width": 320,
+    "height": 256,
+    "sha256": "faaa1edb0205ed8f736843d1b8d2c6d62c588c2cf819bb5923102bf40bbd1fa2"
+  },
+  {
+    "path": "src/sprites/units/Mage/03Rare/03RareMage_01_01.png",
+    "width": 512,
+    "height": 160,
+    "sha256": "6a57d6af4e38f953a22062fcadcb6faa59c8c66b5c2ceec648b8809131171546"
+  },
+  {
+    "path": "src/sprites/units/Mage/03Rare/03RareMage_02_01.png",
+    "width": 416,
+    "height": 256,
+    "sha256": "3028c6f9969e6db9d11e1deb1a97bee7a227f2ade32c7a117129dd0548cf5cda"
+  },
+  {
+    "path": "src/sprites/units/Mage/04Legend/01LegendMage.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "7050a942b2485d2c9b748e8000de29563349204d9a6d96e9805b205fb12a8838"
+  },
+  {
+    "path": "src/sprites/units/Mage/04Legend/02LegendMage_01.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "bb79347a282191d7f39421365ab0a0148f6dbd9ff6cb352d9087b9866f13dd6d"
+  },
+  {
+    "path": "src/sprites/units/Mage/04Legend/02LegendMage_02.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "357e272a06adfa9bc118f211017722d73b1bc200541354645329049a7afe6af1"
+  },
+  {
+    "path": "src/sprites/units/Mage/04Legend/03LegendMage_01_01.png",
+    "width": 320,
+    "height": 160,
+    "sha256": "7a0b3bbcb9d0459e472f7b9fc87e6c8fe481902791c020e8f45be11631a00d42"
+  },
+  {
+    "path": "src/sprites/units/Mage/04Legend/03LegendMage_02_01.png",
+    "width": 256,
+    "height": 160,
+    "sha256": "c7f258b7f0cf518c7b543615addbf26a549b832d9ed6b31640449e674c79174d"
+  },
+  {
+    "path": "src/sprites/units/Mage/05Prism/01PrismMage.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "f778fcb6f15b2abc5859b2fb93a9f4f45bf3d657f7ef0b45247bd8eb9d5ffca7"
+  },
+  {
+    "path": "src/sprites/units/Mage/05Prism/02PrismMage_01.png",
+    "width": 256,
+    "height": 160,
+    "sha256": "f45d08d37318ce7d5a1054670446c1af31e030c400fe1c9881bd9e158e3b9969"
+  },
+  {
+    "path": "src/sprites/units/Mage/05Prism/02PrismMage_02.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "e53b26acb732c882fc38377a4306a2bcd7877a72b21a106379a61afcdceaa8a4"
+  },
+  {
+    "path": "src/sprites/units/Mage/05Prism/03PrismMage_01_01.png",
+    "width": 320,
+    "height": 160,
+    "sha256": "d919932aca6d5d3f3e50d3868dd5f84489573a5b0309df15ff06b88b2400d925"
+  },
+  {
+    "path": "src/sprites/units/Mage/05Prism/03PrismMage_02_01.png",
+    "width": 640,
+    "height": 320,
+    "sha256": "e89856f6c11a385e9ff3252005f56b0d876db64b58618336a90734c585b830be"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/01Normal/01MiniPrinceMan.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "be2d3962f5646b535bace5e74bf3d18e36d440eba137edab30c380d69f85323a"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/01Normal/02MiniPrinceMan_01.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "a9b388f9dba1365cfb8178ce26e840ba28f98f5995dd0e286593672eb52ca66d"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/01Normal/02MiniPrinceMan_02.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "e5ae5afb9b8adabe8bc5cedb788e30e49ae3afd0c3ea80ee7951e4785f902dcc"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/01Normal/03MiniPrinceMan_01_01.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "81bf6f5bb35833faefb819ca09dd0fda34680d10e100781047fa018a84a3ee38"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/01Normal/03MiniPrinceMan_02_01.png",
+    "width": 320,
+    "height": 256,
+    "sha256": "db5326925088d1bfa7e0f64ac6f1a88f9b273bd95b17b0430ee599ba176d73c7"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/02Advance/01AdvancePrinceMan.png",
+    "width": 352,
+    "height": 224,
+    "sha256": "ef5c3c05695f0e2c261162fc3b7b5a0cfc205bca3b578b7aa86d78ba591abfa8"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/02Advance/02AdvancePrinceMan_01.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "1fbd9e4e671e33601c0977833933fe164d0069fef818ebe8420e7eab1faed773"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/02Advance/02AdvancePrinceMan_02.png",
+    "width": 192,
+    "height": 224,
+    "sha256": "e4b60a1f9405d13681eb57f66c09c63b5b64530cc95f2044d8b57e800c0ea51b"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/02Advance/03AdvancePrinceMan_01_01.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "47180beee217b657cfd56a45f59011b0fe7990754f6d99710bde3ccf730b46e4"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/02Advance/03AdvancePrinceMan_02_01.png",
+    "width": 352,
+    "height": 224,
+    "sha256": "75f132f199608081a360fffa6db9e3eba4d7116db1fddf59c6ab69cd551fa378"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/03Rare/01RarePrinceMan.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "cdecd44f3839042ae5f9a08f3090612f64f2c3217feaf78251b06d22a6aa7d3b"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/03Rare/02RarePrinceMan_01.png",
+    "width": 352,
+    "height": 352,
+    "sha256": "022c0eb18492b22a96a81359b99231e7ef66ccaf1c951283f8bde98b833354c0"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/03Rare/02RarePrinceMan_02.png",
+    "width": 320,
+    "height": 256,
+    "sha256": "39afeb6b5b58e09ede2ad1133fb227b709a33c3f9b1433faae195e8efce41d8e"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/03Rare/03RarePrinceMan_01_01.png",
+    "width": 352,
+    "height": 352,
+    "sha256": "f23425bc5c45415276a325c7ba76575b469bda4812f7a2548751b7424baef1d3"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/03Rare/03RarePrinceMan_02_01.png",
+    "width": 256,
+    "height": 160,
+    "sha256": "a8b6cf9229b3472d2ab9e9c6c33940de8a382e48bd3bf34d7563069a5f188264"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/04Legend/01LegendPrinceMan.png",
+    "width": 256,
+    "height": 160,
+    "sha256": "1efece0699c231790b66278cba82392bb660017d5b460e1a83990e2bb3409bfa"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/04Legend/02LegendPrinceMan_01.png",
+    "width": 576,
+    "height": 336,
+    "sha256": "cc548944555a95fc09f621c808d08231a4e679f8e6479e52141aa7e5bacaac8f"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/04Legend/02LegendPrinceMan_02.png",
+    "width": 480,
+    "height": 320,
+    "sha256": "0ab5a88f598f6a231154511d3860c4f043e29d4f2df5c4d6ddff56a884d58c84"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/04Legend/03LegendPrinceMan_01_01.png",
+    "width": 576,
+    "height": 240,
+    "sha256": "ea6ad415d163342acc1a0c008c61a159c82cd89bd8d59b92baff345ef978f523"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/04Legend/03LegendPrinceMan_02_01.png",
+    "width": 440,
+    "height": 240,
+    "sha256": "8a662daf03b97e03f21503798d8cf0c0348e51f0458f4fd740abb34e5f69b123"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/05Prism/01PrismPrinceMan.png",
+    "width": 240,
+    "height": 200,
+    "sha256": "7a876edb8784a5cb8cc8efd930b3da84d16dfcec660c2d848a069c7039f278f6"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/05Prism/02PrismPrinceMan_01.png",
+    "width": 360,
+    "height": 240,
+    "sha256": "fa7e0dd13f61cdbbdf1c9413c7a0393306c2630df8d2a09ad77cdcfed33a11c2"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/05Prism/02PrismPrinceMan_02.png",
+    "width": 480,
+    "height": 200,
+    "sha256": "454e51e141cb16c8525ba3d31be39909e0e32dfa1acc76c725b0bd67d53c7253"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/05Prism/03PrismPrinceMan_01_01.png",
+    "width": 432,
+    "height": 240,
+    "sha256": "2c596d9a992897f05f81b6f2e0f14b8eacf7120d1bd60fc4d5d3cf82c8a56efe"
+  },
+  {
+    "path": "src/sprites/units/PrinceMan/05Prism/03PrismPrinceMan_02_01.png",
+    "width": 576,
+    "height": 240,
+    "sha256": "ecebef950be77d7d492e6874939334ce7f3fe8759414a31edea4ae4aafba6fec"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/01Normal/01NormalSpearMan.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "1d66d0eb3eceec0682c6e306814a1f597546a999e9180168cf7164c0682ab7c1"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/01Normal/02NormalSpearMan_01.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "f5b8074ca84da244c522633cce8f297da7c01c7429c61d871d79467c7026e1b0"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/01Normal/02NormalSpearMan_02.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "d0841337c195d628a26d4d434099bbd2e7c709376fb2fbbda709198c2f1d00ea"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/01Normal/03NormalSpearMan_01_01.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "205898739b6da0b91a24072745d6688a5a56e89221b2c0ee8b2d11164aaa6bb8"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/01Normal/03NormalSpearMan_02_01.png",
+    "width": 192,
+    "height": 256,
+    "sha256": "14f87228125f65e809e3722a5d3276260e378daf7e5c92bbf6b1cd232d4f8cb1"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/02Advance/01AdvanceSpearMan.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "ff0069e5acce5a0dff508f1dc5dbabd19769ea2fb302862d3d11f5c3134168ae"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/02Advance/02AdvanceSpearMan_01.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "3a161e6480a8d8958959d6807a4d03e773528f7a8baeb7f5b302a1dd239592ca"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/02Advance/02AdvanceSpearMan_02.png",
+    "width": 224,
+    "height": 256,
+    "sha256": "044ae4c401b5bb62498335dd0595afbb46d29b74e64f302d6261401d5f9a8ac1"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/02Advance/03AdvanceSpearMan_01_01.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "bf2f414f1ec453f403d614c7ae9f0c18fc39bc63a9a3e1052cd03b46cc2ac728"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/02Advance/03AdvanceSpearMan_02_01.png",
+    "width": 192,
+    "height": 256,
+    "sha256": "8671c34a0aaf032b4daa6d8022f07360c8e5c31ee9806ea3b118fd543141c7cf"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/03Rare/01RareSpearMan.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "14842cef9ec0c5a3ecfa319625cabdfafb561950ca140077169a3c4ebdfd420c"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/03Rare/02RareSpearMan_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "97e97088548c23c5aed79c7b3afd797fe22379d227afdcd5ca2dc11a5c377c18"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/03Rare/02RareSpearMan_02.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "11c2077cb257dd5e6aac7b4910161ac6d1abb4a8db99f735958d2e2f294051e2"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/03Rare/03RareSpearMan_01_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "8628e336b94cfb80cc3f7e821438189f0672ce857f01aae82d0a94718d979a1f"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/03Rare/03RareSpearMan_02_01.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "9895ac8abc6712fa45603df20890e1cee66627520c8bb398582f6742681a1397"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/04Legend/01LegendSpearMan.png",
+    "width": 192,
+    "height": 128,
+    "sha256": "266a9bf27446ec26d024f47f2c6a7352477821a0cdb8c8ac184555593c65b08c"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/04Legend/02LegendSpearMan_01.png",
+    "width": 224,
+    "height": 256,
+    "sha256": "1d5479d53b7f5ea9b000ab438ade4da69aaf8e4a07644185ccfd3e032151ef4f"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/04Legend/02LegendSpearMan_02.png",
+    "width": 192,
+    "height": 160,
+    "sha256": "ff9775cff0b6d380b38cad2b96fc0fb81628501a005811304eb76bb5f85534c2"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/04Legend/03LegendSpearMan_01_01.png",
+    "width": 336,
+    "height": 160,
+    "sha256": "b934765fab2bf0a8854dd8a02027d56628d0d425ff0dca7c365dd19007d54f11"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/04Legend/03LegendSpearMan_02_01.png",
+    "width": 192,
+    "height": 160,
+    "sha256": "73edcfb8c045c7c45f11faf2784d5d229da0a9ed211ff016d55929635ebfa10c"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/05Prism/01PrismSpearMan.png",
+    "width": 448,
+    "height": 256,
+    "sha256": "d658393706c43e9a7c08302d34f1a2e62d6260b9d7005b3e62b069e1c3ef79b3"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/05Prism/02PrismSpearMan_01.png",
+    "width": 288,
+    "height": 160,
+    "sha256": "f8ae5511a0014bf22913cd2c6c9983277bb47490bb6a380af50d3fe05d122f34"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/05Prism/02PrismSpearMan_02.png",
+    "width": 256,
+    "height": 192,
+    "sha256": "4dddd920d946117a55a7011ec7eb38bac3ef82c60c9659f021948039be192f8d"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/05Prism/03PrismSpearMan_01_01.png",
+    "width": 288,
+    "height": 160,
+    "sha256": "72e356f4263d480b8a72278ee66ecd1be7e6b2999523ea315423d74ae1982359"
+  },
+  {
+    "path": "src/sprites/units/SpearMan/05Prism/03PrismSpearMan_02_01.png",
+    "width": 576,
+    "height": 192,
+    "sha256": "2761038b3617cbea3eb7881223fff4f3782a8db5ca76f3645b0e2feed8b2d950"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/01Normal/01NormalSwordMan.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "06d5d9ef9d5b45a26f736be650a9a1bb62b9d4c7322a3a51c732f8f75883772e"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/01Normal/02NormalSwordMan_01.png",
+    "width": 192,
+    "height": 224,
+    "sha256": "7b0e121eb8d15f7c388165783cdfe58ffd63d32ceebf2e010c4bed4f60efad35"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/01Normal/02NormalSwordMan_02.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "c990338a251322414cbef7903e81652174a29550085cf3e56ad0b286e87d84ec"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/01Normal/03NormalSwordMan_01_01.png",
+    "width": 192,
+    "height": 224,
+    "sha256": "06e6ee6ee093659c0b9254e3c8aab578e026a8c7dc380a3c729bde3fb7cc2966"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/01Normal/03NormalSwordMan_02_01.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "347daf1acbc21c096c9cd3bf86b0044a725e3220addb9b693707d30af26ddbec"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/02Advance/01AdvanceSwordMan.png",
+    "width": 320,
+    "height": 224,
+    "sha256": "8cd4b6ab7c3a3a3c140d76d57fab6f5cbd35b2757bc9484fe38e0493179309a4"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/02Advance/02AdvanceSwordMan_01.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "399460ab4dceace02d5b99eb392cb0d6d504ded915dbba7d9184cc2f89a72f8f"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/02Advance/02AdvanceSwordMan_02.png",
+    "width": 192,
+    "height": 224,
+    "sha256": "a2e5d0b7c7f788aafb425048087a01711e2f3af0fbd2222f9428a22e1baf48da"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/02Advance/03AdvanceSwordMan_01_01.png",
+    "width": 384,
+    "height": 256,
+    "sha256": "56dbe3c77c3c3414b2ef74bb7c186699b25ae77832397762d90357a6de3731d7"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/02Advance/03AdvanceSwordMan_02_01.png",
+    "width": 192,
+    "height": 224,
+    "sha256": "630da69d971492daace5a4e312f20d8394e4c2fe57126bf2185561e92671b4e5"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/03Rare/01RareSwordMan.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "17c0462181e7eee9689e5f67cd9866a8a40a8e4ebb8c90a5e1d6519e22f3e4dd"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/03Rare/02RareSwordMan_01.png",
+    "width": 192,
+    "height": 224,
+    "sha256": "960f83278cad1a02b45b87f2bac0d1ff33513644c51a4be36e72438405de0de4"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/03Rare/02RareSwordMan_02.png",
+    "width": 480,
+    "height": 288,
+    "sha256": "337d8b7bc26670cd07376d51608fc1357e6b22d753d16e0b1876a43e73fce490"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/03Rare/03RareSwordMan_01_01.png",
+    "width": 224,
+    "height": 224,
+    "sha256": "df93d551f0b24ebd6e37d2e52c0bafb1dd0e40b9aca823d01a14624768c472b0"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/03Rare/03RareSwordMan_02_01.png",
+    "width": 440,
+    "height": 256,
+    "sha256": "fe326447755b88a898bfdd8b19847951b4d58742231ad79e491d98eb70a0f7b3"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/04Legend/01LegendSwordMan.png",
+    "width": 192,
+    "height": 224,
+    "sha256": "79b3d9de789957829293fd1148f3cc1ed58a83070c70b7ba7e831b6b2fc5250a"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/04Legend/02LegendSwordMan_01.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "15a132fa01dbe6b166f3e9830eb395c1ffe6d3b7143317862edbc560754e8537"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/04Legend/02LegendSwordMan_02.png",
+    "width": 224,
+    "height": 192,
+    "sha256": "0220afd07d44a272f50c10396f720c81385345de0580ba80d27ba17cbc502385"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/04Legend/03LegendSwordMan_01_01.png",
+    "width": 256,
+    "height": 224,
+    "sha256": "2ac7c9d44bff95d2664679e3d63c35f4edc883494a7a55599086d0c97475bad2"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/04Legend/03LegendSwordMan_02_01.png",
+    "width": 660,
+    "height": 224,
+    "sha256": "49284dfc75051e12ad6be90527a57e6940242ad2cef8ff9863382ebfc218c57a"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/05Prism/01PrismSwordMan.png",
+    "width": 224,
+    "height": 128,
+    "sha256": "7109bc6094b6d03890f8e9bb1f35c0bdc9fdab49213bd9f0fffa759cd36df3d8"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/05Prism/02PrismSwordMan_01.png",
+    "width": 320,
+    "height": 192,
+    "sha256": "1ed9d52b1c07ed03a7b9e70d0bbd3ccfadf1f934f02ab5a4a369a34d31cabe53"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/05Prism/02PrismSwordMan_02.png",
+    "width": 224,
+    "height": 160,
+    "sha256": "5a507821ccec7aa1e33aa02e4b786fb18c06eac84c3d652bbb35b987ec8d3f71"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/05Prism/03PrismSwordMan_01_01.png",
+    "width": 320,
+    "height": 192,
+    "sha256": "8da9a34a6d03b996f6de69a292b03bd818f884f99351446ae7071e776b06416b"
+  },
+  {
+    "path": "src/sprites/units/SwordMan/05Prism/03PrismSwordMan_02_01.png",
+    "width": 224,
+    "height": 160,
+    "sha256": "029d884a862f96df1c94238def2eddc7f6ddeaae3083f58b9a8720d850e87fa6"
+  }
+]

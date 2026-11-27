@@ -1,0 +1,1604 @@
+[
+  {
+    "path": "src/sprites/background/mainbackground/Imprintbackground.png",
+    "width": 640,
+    "height": 360,
+    "sha256": "74ad10535f29975b6f98f83371596ac494e76c9ceb56fc82b7e642906e8c9845"
+  },
+  {
+    "path": "src/sprites/background/mainbackground/Imprintslot.png",
+    "width": 152,
+    "height": 46,
+    "sha256": "2d492832956fd3f5c165aa6469506302f00b2dd71bf0d765341ef19400766362"
+  },
+  {
+    "path": "src/sprites/background/mainbackground/skillframe.png",
+    "width": 36,
+    "height": 43,
+    "sha256": "3ca68d9b3b692f251612a8c9c1945aab11511739ee5fbddf930e4ef6967445ca"
+  },
+  {
+    "path": "src/sprites/background/mainbackground/skillframeshadow.png",
+    "width": 36,
+    "height": 43,
+    "sha256": "2930f439ba078d78ad344913700bc1a273dd0b49dd54b1f9593a63be7b4a53c7"
+  },
+  {
+    "path": "src/sprites/icons/archer_tooltip.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "cf74ee7d04c7a8c600e1121584673ef6344d39d979869cd8a17cc7c93599537a"
+  },
+  {
+    "path": "src/sprites/icons/duelist_tooltip.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "f6c7ef17ac5b133efa9316ce0cb0e872439399e86c828b6399bc00ad15d3d2ff"
+  },
+  {
+    "path": "src/sprites/icons/horse_tooltip.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "b91fae001114efa58cd2d52de4feee64401dbe4e8fdd562af9dc04b2b7749aa8"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/00locked.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "cbcb0c8750aabd9bb0150186746d90280fe1ad7dedb898efc2ef4d7bb87ff970"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/01Amplify.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "56294739855a79e0f9a11dc34a2a716615e6abb7900b9d9207860f427e09c5be"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/01Brace.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "f10658d62b01ffd06a43651eb389566fb403e2f580e735ca8c0e075ca1ee20f3"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/01Diffusion.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "8c0aede4da7469eeb631991f5dd62edb957c8df71e00da3549e3622e530db687"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/01Fortify.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "57adc7415ddc641b61b2a3c717bc193538dc4c6a722ba69a24025b3be2489963"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/01Overdrive.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "7b93be0e11066fd741b30d49efeed1cac8a8a6747b92e0f74218a6b100ee4ae4"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/01Pierce.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "2a470d51cb70c3106cd642b11cd680a71768c1a44fcfb1d76bc962382d8a7ce6"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/01Relentless.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "e91554099a1b6cdadeb1a4acfc9f3c7b768c3e310bb5a0f922a7057b2bdc2644"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/01Volley.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "a886c13bb9c0badd8794b504f475c53b4c7eb9ba31407cb128b80c9d92dbc303"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/02Bash.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "206ff770a374fa6bf044ee4825ffc32dc8e25ab40a203ad5a2fcb6238fcd2cdc"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/02Blind.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "bc894285c5a15d4c051446fceccee21b1b0d43160223683ed4ffb7a35f8e0e32"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/02Block.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "45ed66dbbbfe7ee3ab103583717345f0a33361c78e26c641ec2092fe80da06c2"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/02Knockback.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "6a1ff00a563ba00f563eee6852f97a86294505f546ac89930751c6fb0a6cbf88"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/02Lifesteal.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "6de62736a29f9b15416d4a052aee3ac77ad6d725a0977824ddac0dcf991a7718"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/02Poison.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "20a59e5bba529128882a00280cbc5de61081dae863ef4fdc998205f1f96b6995"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/03Chain.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "aac3364bf4da741c65f25af374dbdd5f836a00ebc1bb8aa1c83918dd052e714f"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/03Chill.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "fe6d48d9d109afd5c4bf73525a66b0b93dc17b7a7dab7d137e0c734fe810f12d"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/03Enlarge.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "a8bbc7910c7cad2f6aad4a1de2c0b86515c5c87eecbb0f46158027cd17875974"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/03Execute.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "94dd11bfdc9ec88adc2c095a3ddb5b39662dfc66de0897ea8c8032d70255b7e5"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/03Fear.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "49f9d00114d6e1deb749a8cfa2e3e089d6bd0e9bc1d8c20b6eda6c67465c3c5e"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/03SelfDestruct.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "a104320428e4965f538c2cfa309c85a6dca31f7f13f9d5f954277b42b07109b1"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/04Earthquake.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "124eceef4a1c9890509f6181911e75637df0192920dafa858855e4d0bf386dcf"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/04Meteor.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "63a088bd3b98171ed03f5e5b86da464f48af1c3f373e3d975204268a18058a28"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/04PantherFury.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ae12e779f969dcd429c981685d0314401fdbaeb3966e9c8949bc8d17f7b8593d"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/04Revival.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "e7d221751e2cde850c33f5a07718e0801373fc2a1b14f96f7fdddc242cf61382"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/04Rewind.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "d55b11bab24f38a54442edebf72190034c6ef6d6cb1ef5a5312bb46ada6e6d49"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/04ShadowClone.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "bd591ab527251b05093b9603d91804db6f3cdf092ee1ab99800d2ff4793dbfdb"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/04SkywardStrike.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "2bdda69cab488633019eb15b9b3eaed815025bb8ac6be50ac3d61a3f57221bcf"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/04SoulSplit.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c530d14a2362b4cce0d5119881f5bcabf582171567e1a48815973ec89d9ba86f"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/05ColossusDescent.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b9270a121630755526d47ba8236c02faa1f98dea6c587fd758d260d2cc047087"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/05Majesty.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ac154807f47c8df9c3ee841ae6f2c6e74b3a55662ce8535fb5303f8148630075"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/05Overlord.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "adca107e9061ee767bec2eaba87a5e14927dd9ae16872346ae2423f84d2c6082"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/05Ruin.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "a400ebb1ae44479197c4d3804c0e6127844e09ab09a57482a9ca28a9907b9f88"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/05Timeless.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "a7f09f51c77639d5ae1822362d51f74a6a174fd5c7e4660bf0d8a3f46f1dacf1"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/05UndyingSoul.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "16ac1cf6628ff16fd8a84f2e03ff3bd42b542379affba097d0bde2b13e111105"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/47Shrink.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4f1008967db49da9a643392cc18ad5bed1c76b97c29f0ceae16390e61178287a"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/Ability_icons3_27.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "8e3d9d4dd0408a92a87a3800906d5f5ef0b839c32d67f363d3225c9bbffc6542"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/angry.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "4d9bfbc1600d53c9e4172d73b280f50aabc00f0ed049c7d2475056d069a0e5f7"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/blindx.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "0c492a0f84e1f73f24d7ca38191deaf59feef0b0a52d8165047b1bac7acc0509"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/blockshield.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "decda78dd097d8a11c3f260dff85648657e68b81e9bac39f1900ac51a2407b63"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/blood.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "5e3c0d5a61a0abc19fbe044e6dc71b45a6f519b897cd0e8542db71ac902a6610"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/close.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "7a6ee21e369aacb66d08cb824ea3af12323bdbb697dd5a07204e6b40ba62444d"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/cross.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "8688962fb801cee4929e14da5dba3dc7dcf58bf7884286a4f481f9a029aeaca0"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/diffusion.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "71ccf0c3f2fea79c046eb800a078a90c64df6d5d21c3ac992468975ee247f77f"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/dizzy.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "a3f59b2f4775f769d00699b7abc13242d721284eaf5060f6662c16ca6a6e2018"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/earthquake.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "94ab51199e8d307df3900d294a676151120ecd2b40eb0032a95c982ac35a3997"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/enlarge.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "782fe258887213ac04bd74a22fe9c106aff4cd8f9534df372533a409a838856b"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/execute.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "9b6481d2a41b2573729f9ddc39fb50d82adea44c55ae3dd49f004b5d1d5b5f55"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/explosion.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "32006562af2ff27a6bc41c28bd2095986715641ccdb4d90994bd7d29234a36e7"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/eye.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "5f16edb5333e408143adff71f3612ad744ff553deb68542d0008fd12778da7eb"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/fear.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "ff3cbfe394c9e8b465592426fe1d79e01f232c89f00da0a47a7b3fb35c9927e1"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/fire.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "4f190ffcaded1ea4464b016ea4a60b736f15b701752699da82beb8fc0be89fc9"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/fireskeleton.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "9d697a8f795f289a4da9cc7b241eebdc192edb5390219e5110ee4c4dccac2fe1"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/fist.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "9c152da85f96bfb190d795ce4dbcc03edb7b0cbc37687485cdd96737765fa357"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/golem.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "52bfd567a10221f41df96cb833cd9394cf518951af420326a913684d04133507"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/heart.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "a6133406112d50d870e8a924a7844633b36aa8e2d3a2ff8099c8398ce836712c"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/hit.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "93e661cd60820358308688c3bdd43d1db7d5b583e325fe7f3d4e888e51efb538"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/holy.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "37f9dea2620cab696084cd819bacf099a93af47bac65e92a9350a41207f83d19"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/hourglass.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "e49559cc7f275809466a3e08741ff380d8281af6cfc62d64e126789f712477b9"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/ice.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "b945c3c865b0db6dbe2d1a2f431d2637375b2050acfc4344b6c876aa2712982d"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/launch.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "f6ac8a41d4239f53297980ea01adfca3884d09b5b48c25b0eeaa40a694096874"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/mad.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "96c3facc6aa4eff3c96a57af3b52a527968d667f0f02c178d2cac5d374db5969"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/meteor.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "435df5255e73b73c1d69df08b350f8a632c07de44530966cf53abe70cf3a6102"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/multihit.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "cf712d227e51a426b541384e52a15d7afe409f9a6aefecab15aad7dcc051daeb"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/multihits.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "6cb7c6567385bc51dfe14a1d73f3fe678202a15e37170d9eac9c045632f1ef90"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/noskill.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "10269ebbd562cb07116650cdef1daab6f08a03c73a429f2b81acca651843fbe4"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/pantherscratch.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "3ce394ae9ed9c717064abb9297bdf645349f0e6057c018ab16a3813552454fa8"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/pierce.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "99fd1befefc9af45f199c5e4f182831e68dc9de8535a8fa9f9060f33c64f4116"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/poison.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "21da90a7f58744236126de369067e6a184aefb5aec5fa2a5a30d332f9a30c696"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/shadowclone.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "824e5ed70ddd179662279e53a8e8ce79a43235d3350a484e6b0777c9a7aa54bc"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/shield.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "76cf5424293def121ebfb70407475341bb06abcfdf27e1e88f176f621dc40a2c"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/shrink.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "c64c799e5d39e6f89662d0f3de1d5b7c7b49bf9db3fac96918208028ed028299"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/skillsizeupgrade.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "e5db38017b751414927bdb1a56009bbed99dbd65ca30709d2a734686e865c348"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/soul.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "21bf39129fde57b301733b8287d0f3c1fef316f910e94a6dcf1e1600728c014c"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/stardebuff.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "31e46eda4ecba5424b6d153eed7c42e8f0a390babe776edf35e21c0703063c50"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/swordplus.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "31b64776d21d67eb1105eb5a3888640c5c53c7c21d65a3b46a3c54ae3722f3e4"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/swordupgrade.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "cfc7924548484790c8049ff6046717a64f212fb14bbd984909cf45bd989c33fa"
+  },
+  {
+    "path": "src/sprites/icons/imprinticons/shortsicons/teeth.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "6918c869f819074df75a506f293960e786e9ee99552ea49d60e36057bdcf1c89"
+  },
+  {
+    "path": "src/sprites/icons/joker_tooltip.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "a69e0bc0e6d3ea878f69eef2b61fab1a0fce59f2164954aa75c33c761abf6185"
+  },
+  {
+    "path": "src/sprites/icons/mage_tooltip.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "71911f4592b079fab13ac58bd534b9bd4e75b319e70830fe5a60373b51e7ed6d"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/01attackup.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "c83ba2bcd81078d62dd879ae3c02f8a0209c33e3cf691f9619622948633ac4f6"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/02hpup.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "d6e901a4e87bcbd39031a6d1f728792f05c0bb29526a88cbfd0e66a710c38d81"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/03aspdup.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "91c5baa578ccc245b20f0b73cef2b91d610335747eb5e3f63ab36b009cc3c126"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/04firsthit.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "5c57dd8dab35aa3231fd9349baf05852997abc129616995d13fa817dcfae38a0"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/05lasthit.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "2605b42c8d2cfc2c3f3d7d4521375ebd05922e097d6119d285e574c3432f9a4a"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/06killhaste.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "3e9a5d18db2596572a89012d7eec0336607b95afeb6560ec1fe72306e67c6fc9"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/07survive.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "2980f75f297422df940a8529c4be385c503d50d4b159c07d8fc441724d3fe24c"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/08berserk.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "cc95420f23913add20d65883b63aee6e66e40798db8a94b1af34e139f09bdc8a"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/09bloodrage.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "2f17b78007e9760bf3d98a8e4be41407368e1271f1b84409451734fd955de09a"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/10battlefervor.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "720eecb1e7f50e39178f7c23b568c7e52131768090106cfc3a341bc775916f36"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/11allydeath.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "fc1dfc3d28120406e726ea4884eb5612052731ba1551feb1317b82dc0aaa0e07"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/12concentrate.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "a49fcb80463312eb3a4a49c85fb1bae8c901021522bb9dbf15937cf04a6edb64"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/13jungsu.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "2b8d1eb0ccd4d3a0b72eb673ca7d975421b053128faa2c1c705cf3b05f9c67e6"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/14slotsplus.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "6eb3be71cc26083326572c674573dc2bcff90f2db45c2984d1f25fb06efa9239"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/15combatshift.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "c2e452f5536df77012e0fc0d04e03e3439a1c50ab057b3e03948f95ff88bd688"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/16victoryfeast.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "fe6e5afb4dfd3e42098c4bed7fa336904d4af19cccd55fadaff6d23b99331258"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/17lonewolf.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "28bb3ae4d98d515a063d0dbe13ed467f141f1cfa98ce5d34afcadcc8d307d4e0"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/18gold.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "860029233a9e50d4a0ef76cb041e0a346089bbcbb18945df98d9676c49c582af"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/19baseguardian.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "a6310722dc63adc931a738562e236b506d21a09879c05b5a95f3fa538a0a7fec"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/20judgementprep.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "13974bebbb0290bb76d8f1e40fd486bfe6b993c673559bd48cb771d451dfab6f"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/21bossprep.png",
+    "width": 18,
+    "height": 18,
+    "sha256": "f4846e299c6053d3dd6c3bd95ebaa8c8e6a0d0130073f5579554e9b1a10e5bef"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/22skillmastery.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "5723614e78e3d2b961291874d957b83d3bc07b2ad36a78f34d8c2cd951aba5d2"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/23calculatedluck.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "e78e9661ff7f5273bdab9f2ee003c9547aa8635b1fe931421ea88a62f4bce166"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/24combatexperience.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "9d64c38f7f000a3ea058b697d07dc09e4411153bb0dbda828b164f4459bfb857"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/25predatoryinstinct.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "e8b968c67c3b16e0e32ec69d393fcfa81abf8435dacd1788390747b7b9488a39"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/26versatile.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "2f4942f57e7e8990b91d7cab701f22c308d05018293d33506ec35cf950564263"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/27opportunitystrikes.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "75e36f12fa69f40c6c841969ff9e74c3a4bb07a0e6fb490b77c524505be0c02a"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/28rapidstrikes.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "48b4e59bdecaa4e66f562292e2aa2fdcdfa989c86c78f9d52ee11e2132ab4dd9"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/29anchoredstance.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "20b12fd71ea7a186c9a15faf6883e26cce47ee4e71e9bc0db0133ab59930f08a"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/30chaincasting.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "ecc2abbc0e2755df0eac6e54157fa23ab8e73f56e6f70928ef14a75baf0f1da4"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/31bounty.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "cb73ebb92b1ed54b1c94da2cfe545197c57cf1f89ce196e0c2e08a26202c0f8f"
+  },
+  {
+    "path": "src/sprites/icons/randomoption/32heavyweight.png",
+    "width": 16,
+    "height": 16,
+    "sha256": "8649309bb914a231caa8fabcb796b8ea363bb8d45d78b3ab5d1ba7fd2843588e"
+  },
+  {
+    "path": "src/sprites/icons/skills/01GuardStance.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "d11a8c980db9d5b1c94bd046bcafe99b218a8e44b2305da444e45d9abf424ae7"
+  },
+  {
+    "path": "src/sprites/icons/skills/02CounterStance.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4df0f4e6867af84be11393316e71a9f672c592e79dd9629e149d2cadefddf01f"
+  },
+  {
+    "path": "src/sprites/icons/skills/03BladeWave.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "d41de85dcd27596dc1adefd4a8a483f0b714d1c14d32da70b7d27b1147f7a40f"
+  },
+  {
+    "path": "src/sprites/icons/skills/04StormBlade.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "d1c8a247b3e122bf6f1c549c54bc01d8c43c8f25a61af1ad3d0986d1133eeb91"
+  },
+  {
+    "path": "src/sprites/icons/skills/05Multishot.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "69c01579ea5e1cac1d0bbfabb430390f56bb6ac056ab396720d4870d2cabd232"
+  },
+  {
+    "path": "src/sprites/icons/skills/06TripleShot.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "1f4147c608bcfc4b5163fffab5dd4ed1d0c55de40b8f034c2c65cc2604a6744b"
+  },
+  {
+    "path": "src/sprites/icons/skills/07PrecisionShot.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "881ab20eec2d5e63a27081cdbcbaed26c097840548e6b35988e03643becf54a9"
+  },
+  {
+    "path": "src/sprites/icons/skills/08Headshot.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "dfc68961fa6385ae125f8eb7a45376e68cfa03b96a63d6ebb35e134f3f47cd05"
+  },
+  {
+    "path": "src/sprites/icons/skills/09DownStrike.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4537c4f76e88139cdccf59146e19da3263e5f98ae7039953ce05762c2f1d8dcf"
+  },
+  {
+    "path": "src/sprites/icons/skills/100GuardianSwordfall.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "56c2572cd8768ffbc33aab6dd900b20470de64b2fd1d385aca1033fe6213bdb2"
+  },
+  {
+    "path": "src/sprites/icons/skills/101GrailSwordfall.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ac9b2a3f628ab09628b4d3771e3c1d58684310f37510f090b1a47ac0c2472911"
+  },
+  {
+    "path": "src/sprites/icons/skills/102CelestialRescue.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "da556eff5c6764efabc532cb61793eec9327e884c75dd3eecf0f0b4a24c48a2b"
+  },
+  {
+    "path": "src/sprites/icons/skills/103CelestialRescue.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c0a3a7eebcf25fde61874a7d5e2aeecbe35a034bdea59a9863eaa425b6ef859c"
+  },
+  {
+    "path": "src/sprites/icons/skills/104ChainSnipe.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "2a306cbe052714134e1aed19c13a42f2e82094f7cdb1705fc9a433ce5f4823ff"
+  },
+  {
+    "path": "src/sprites/icons/skills/105EclipseSnipe.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "418dc8058289d4901a50ab59602c8fca25caf80f4a251871cf2ca2f10e4b56b8"
+  },
+  {
+    "path": "src/sprites/icons/skills/106RiftArsenal.png",
+    "width": 30,
+    "height": 30,
+    "sha256": "bf0379401cbc19e75f60d2093b535722c7b8f92fc6932f3d9a04a7722e8a9b14"
+  },
+  {
+    "path": "src/sprites/icons/skills/107CelestialArsenal.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "5e6f2dbc6a13e610115f4e578c8612eb6b872793e1f93e7f6733ed76e5497c54"
+  },
+  {
+    "path": "src/sprites/icons/skills/108LanceExtension.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "f0b513bc5be157cbddea4950670ff2b9ed2cacd67823883b39967eae41250429"
+  },
+  {
+    "path": "src/sprites/icons/skills/109PeerlessSpear.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "e583b37037c6db3a74a5088b67f8e38d2571e99b00078f1940f5a227afbdcd4d"
+  },
+  {
+    "path": "src/sprites/icons/skills/10ImpactStrike.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "f14afab05280d6d36c9ac1672169029f0e3eabc3772940059347d7ff170ab4be"
+  },
+  {
+    "path": "src/sprites/icons/skills/110SpellEcho.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "d247901895d75a3cd6095548d90a60cfa099d4f2832c1b394749907339d49a2b"
+  },
+  {
+    "path": "src/sprites/icons/skills/111PropheticMirror.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "e5a690481d47e3fcd75a6564cf0951788766973db9fd83f60793673df3ed689a"
+  },
+  {
+    "path": "src/sprites/icons/skills/112CalloftheDead.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "8c951389675fce55de310a1e25053630e2151b329368863301455c729c0e86c7"
+  },
+  {
+    "path": "src/sprites/icons/skills/113LegionOfTheDead.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "75119792f124b82fbabf5c444443b4e38f83ce1aaf7996410f56e77d99c8cd3e"
+  },
+  {
+    "path": "src/sprites/icons/skills/114BramblePrison.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "18e4b1644461378f1b4b16a2a545a00e16d39534aade6cc45bd1e4644d7d4616"
+  },
+  {
+    "path": "src/sprites/icons/skills/115ElderwoodPrison.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "3ba1d48c7fbbdab105d752e1502c5d7fab636eb36a6a559749c7ed67d0f845ff"
+  },
+  {
+    "path": "src/sprites/icons/skills/116DimensionalDuel.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "93de0050679aaeb543136976537879f9c4ae7caa9f4804bd44635fe872beead8"
+  },
+  {
+    "path": "src/sprites/icons/skills/117TemporalAssault.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "19462c7482acb3eba1237224702c7c35fc5fd024e49a5bcce6c4cb0ff332b0f8"
+  },
+  {
+    "path": "src/sprites/icons/skills/118HeavensJudgment.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c1b4f2496a3b68eaf6c4386f38a648907ae007131692f40b39ad8483bfc8b7d0"
+  },
+  {
+    "path": "src/sprites/icons/skills/119AbsoluteJudgment.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "376e81678644aff1c015e3070c1075943b5a09e1859da504139a5549fb563e45"
+  },
+  {
+    "path": "src/sprites/icons/skills/11BleedingStrike.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "fd663ef86bcd2e5134a17bf255a6343e9902e91720651e91cb96705c627f6c97"
+  },
+  {
+    "path": "src/sprites/icons/skills/120RupturingDescent.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b70414cdb1384f19ad1d20d8159f8fec5afff2b902b2bed7c5355938ef033b1a"
+  },
+  {
+    "path": "src/sprites/icons/skills/121DoomResonance.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "09613a98e44497c0ef6de8b006314a4f7b174140a9e9de15580d71fdfec5fa96"
+  },
+  {
+    "path": "src/sprites/icons/skills/12SavageSlash.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c0dac0ffdce0fb6269780403d822e86f24522d620998969ed19976bf54fcea50"
+  },
+  {
+    "path": "src/sprites/icons/skills/13BloodPrice.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "e8bca7f8e64e19835bbb6cb923835df691bc0496d6375a6fff994d7b1d44412e"
+  },
+  {
+    "path": "src/sprites/icons/skills/13GroundSlam.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "22bb272e65ad7d93fd1839849339e7429aa58c01905c6ccfc59e97c27da5be95"
+  },
+  {
+    "path": "src/sprites/icons/skills/14CrushingSlam.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "a68e856ee67e33ee8455b7ab1ea497d10ec250144d99b4aa2264f366bc4ad163"
+  },
+  {
+    "path": "src/sprites/icons/skills/15ArcaneOrb.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "3d6f04210b417c79130d220c2b1020b082195c7b7d1011e661df3980611c14bf"
+  },
+  {
+    "path": "src/sprites/icons/skills/15BloodRampage.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4cfe0fbd95cb24d34b4541d9a85b7f105bcf54a98c085e27b427fc88d6bd6147"
+  },
+  {
+    "path": "src/sprites/icons/skills/16ArcaneCore.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c07edc359fd4edec8dc05dae1041909d911c20f8f8178393e99f01c98d816fa8"
+  },
+  {
+    "path": "src/sprites/icons/skills/17HealingField.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "1bae5b8e0895c017b0b7cce8615f78e9db8cd7a682ad0f148081798f147acc3a"
+  },
+  {
+    "path": "src/sprites/icons/skills/18HealingSanctuary.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ea465a0768ab0a499629ba3b68baad0b5de47e214575212ef5d6e811f0c686a5"
+  },
+  {
+    "path": "src/sprites/icons/skills/19BloodSurge.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "e1bf95e928689b993cbb16d449630d17220ae0349311384619e74d9cc379be0d"
+  },
+  {
+    "path": "src/sprites/icons/skills/20EmperorsRoar.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ac7fe72355956f5860de14932b2b7afd6b9621f6e71763bd9c37079fcb2dd6a2"
+  },
+  {
+    "path": "src/sprites/icons/skills/21PiercingThrust.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b67f3d44701146e593fe0b8f37c8346189213768a898094e920809c27f741f90"
+  },
+  {
+    "path": "src/sprites/icons/skills/22EarthCrush.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "7d9033d7129a3f938d709ae033dd7450b75ce65d5a199dc4eb73cfad5d01ca89"
+  },
+  {
+    "path": "src/sprites/icons/skills/23GuardThrust.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "45f58b239cbaea8114057d0516fbafc290c4d36a33e5ab4b0e113f841f73960a"
+  },
+  {
+    "path": "src/sprites/icons/skills/24HeavyKick.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "0f557d60b74133c3bad32e8362f28b01e59555e2cc1ca1942a8ee280b2584250"
+  },
+  {
+    "path": "src/sprites/icons/skills/25Guardblade.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "0339d1cd9dd749d53bd7c736dd36e2fd7b4aa31fb51d6910ea8e49ad00498e98"
+  },
+  {
+    "path": "src/sprites/icons/skills/26BeastKick.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "abbea32cd2aa644f62d8d948f5eb504e597653c311f1a900d594f8450d84021c"
+  },
+  {
+    "path": "src/sprites/icons/skills/27ShackleArrow.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "5aedccaf2ee8c2b82b5da671161b37c96949bc903e3be09c344e91898a7ea2ee"
+  },
+  {
+    "path": "src/sprites/icons/skills/28PiercingBullet.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "94bf561f1691c4ec105ea1e26764f251268808b342ac5be37bc4064d678cf982"
+  },
+  {
+    "path": "src/sprites/icons/skills/29GaleBow.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "e391ef501448d38b84310d8fce72ee6934480b6b20db18a5c1872f5f61c28d57"
+  },
+  {
+    "path": "src/sprites/icons/skills/30DeadlyBullet.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "f3505353ab1a833b06af0de569f34df58c5115d7ba807a9aceac33824b70ba64"
+  },
+  {
+    "path": "src/sprites/icons/skills/31GuardianChallenge.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "589e382a86167a37679a5952d1e3c5ab2613847752c3378bdd883d27428e2494"
+  },
+  {
+    "path": "src/sprites/icons/skills/32BattleCry.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "500ddffeca61ff312a398b44f253fb4c3dbe1e2328b4d0cadb657f91a4c9c356"
+  },
+  {
+    "path": "src/sprites/icons/skills/33IronwallChallenge.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "1254a4bff0269a3ae27b0bf49bde7c640c508fe08f8a76f77744d5613abf58e7"
+  },
+  {
+    "path": "src/sprites/icons/skills/34BerserkAxe.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "15e991a3041d7d98e60351677a520602e856ab06a76f045cd684588d82b060fd"
+  },
+  {
+    "path": "src/sprites/icons/skills/35AssaultGuard.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "d30e01e271eb5a6d99d161a5d8752c0ef618be7af6c9263ab3bd2173411d648a"
+  },
+  {
+    "path": "src/sprites/icons/skills/36AssaultStrike.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c6b9db9db6220e7c4f769018afc0440d6a994dd75d18cff1fe57fa8ec4c418c1"
+  },
+  {
+    "path": "src/sprites/icons/skills/37AssaultBarrier.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "dbd5d32649ef7077a9f9eecc369bffa54a8a43ab9f46df9d5d12f6381491d380"
+  },
+  {
+    "path": "src/sprites/icons/skills/38FrenziedAssault.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "8b60796a9b0e74bebb90cb90477957c04c9c718c7160a38235a2f5af66cbfe44"
+  },
+  {
+    "path": "src/sprites/icons/skills/39BindingBolt.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "42b65b1574a57139ceafa488a00492a84b72ae62a0aab3b2dcde279fd974a4f2"
+  },
+  {
+    "path": "src/sprites/icons/skills/40SavageTusk.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "cabd074b79e5f1161d7b99ded54c5a10c80d0b4ed6fe0087143b27624da866ec"
+  },
+  {
+    "path": "src/sprites/icons/skills/41BindingCircle.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "efde05a738b70a68c40335b56e56f4873e3facdfd5136a97fb561c8b54d25d8d"
+  },
+  {
+    "path": "src/sprites/icons/skills/42MountainRoar.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "545b69dc9be75d6b2c7fc71842396da2032da0fda56998d1b972cd0115f3ddfe"
+  },
+  {
+    "path": "src/sprites/icons/skills/43LifeSap.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "5769aa760ee57201cc5cd3c16a30b00d4167c6672801fba0466546227ed3622a"
+  },
+  {
+    "path": "src/sprites/icons/skills/44VoltSaw.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4bb57695dcd20ea9abece6652f9926fce97883b80641cc45ed7d86e878207f8f"
+  },
+  {
+    "path": "src/sprites/icons/skills/45RootDrain.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "2326340fe7ff3909ef4cb3d5c4f9ff7a41203424c41b3eb4304386c43d314bcc"
+  },
+  {
+    "path": "src/sprites/icons/skills/46OverloadDischarge.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "d74f7412e858fc738737a79949ee0a00e826f234a4ec4942d166e7fa8a8e9a2b"
+  },
+  {
+    "path": "src/sprites/icons/skills/47TwoFacedCard.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ea122929980dc20ab90cefc357ae1682773413e48a928415394b9e93f64c823b"
+  },
+  {
+    "path": "src/sprites/icons/skills/48Charm.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "2a94cfab80cd114d4905ab52978588df479b4c571117f25fcfe88afc625e50a8"
+  },
+  {
+    "path": "src/sprites/icons/skills/49FerretCourier.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b444e73fc6a0c2265efb28bb7abd29e7bc67b9321f95157d3b912e935cbac644"
+  },
+  {
+    "path": "src/sprites/icons/skills/50MassCharm.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ec03e4fa6ebf8d6573366fdeaf8fd3dffd6ff749b4ca2896bba141674568eaf1"
+  },
+  {
+    "path": "src/sprites/icons/skills/51FerretExpress.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "bd014fd453f647ba61f685acdcdd0baf385d3a10dc3ab4d6579c9d64a9abb640"
+  },
+  {
+    "path": "src/sprites/icons/skills/52HolyBarrier.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b8875660ba5f04b42d3e520871741d6f3a4a664d5381006662779c2b7ed211b4"
+  },
+  {
+    "path": "src/sprites/icons/skills/53FlameEruption.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "7441cfccbe84a289bab0cc4d9655d1775f8e17904f408f4601fce66f18db4cd2"
+  },
+  {
+    "path": "src/sprites/icons/skills/54GuardianOath.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "f395ee03f23399bb77a4397384e98827a6e27e134b4bd04862e89a1026ecd66e"
+  },
+  {
+    "path": "src/sprites/icons/skills/55CombustionBlast.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "5040bf89663c012ac467eaaf88d4ed30cee794e5feee16936a341b5279057f5f"
+  },
+  {
+    "path": "src/sprites/icons/skills/56SuppressiveRound.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "13dcad306f71594e9b7b3bb2afddb2990ed96d5936476b505bcae2c8322e2d6a"
+  },
+  {
+    "path": "src/sprites/icons/skills/57TimedKeg.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "3803bbee7d50d774f5752921d2bce77178e57eab9ced141c7dd68c39bbf66578"
+  },
+  {
+    "path": "src/sprites/icons/skills/58ShatterCannon.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "59b521d421539a55be13de5e93bc12f905035eaa95f34cad049a6c37fb62ba3c"
+  },
+  {
+    "path": "src/sprites/icons/skills/59ConcussionBomb.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "8a01ef0126fd2eeb7ed6347a5da0eab51c41374c18977738d879653d845a580d"
+  },
+  {
+    "path": "src/sprites/icons/skills/60BurstThrust.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "ee03f5b28de07f4adda36af7d8c418fee70d676d99997ec5a5ca7a91313719b1"
+  },
+  {
+    "path": "src/sprites/icons/skills/61CollisionDrive.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "5f993d6345d4caaae6dee38678326fe19e6624b28c0e00723eb107546c05a54a"
+  },
+  {
+    "path": "src/sprites/icons/skills/62CrushingCounter.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "c9b7a5c88cc355e79e0b47a9dfd724bd25d824df2c57bafe9a20d48037ba6b84"
+  },
+  {
+    "path": "src/sprites/icons/skills/63SpearCyclone.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "d623d656966b5256bb3aff5cd78469c48e41ca0688b15f5abdcaa7e21b77e2a1"
+  },
+  {
+    "path": "src/sprites/icons/skills/64CleansingWave.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "377d52c7cb394caf0e6e7ff34e7fc52ca02818ec29a6d97842e058c24bd75547"
+  },
+  {
+    "path": "src/sprites/icons/skills/65FlameCall.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "6d6605b36da4350ce93cba6cab112cc6f0bd3b75a5b590fee185f5ca379308f2"
+  },
+  {
+    "path": "src/sprites/icons/skills/66TripleTide.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "6456e571c9b0d91ea71ab5350908c8cd921e2f70e4038406e9b988b81c77d23b"
+  },
+  {
+    "path": "src/sprites/icons/skills/67FlameDescent.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "00ebabbfc71fab7c88753f4a3f2f0c0098272f911b4192cdec42def9bb97ece3"
+  },
+  {
+    "path": "src/sprites/icons/skills/68CallOfThePlains.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "92d65284dac64674cec23dc86375087b2d31aa1aee1bd0e34b84eafe1646df7e"
+  },
+  {
+    "path": "src/sprites/icons/skills/69VictorySignal.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "30b2a2dd25f8cf6c4ef21e8e0b268af3309327eee21f162cce28b832a3daceaf"
+  },
+  {
+    "path": "src/sprites/icons/skills/70WildStampede.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "1e49e9b979c341fdbc4d46a271111c3234be55d0b122510bfa1c7b7d29b4774d"
+  },
+  {
+    "path": "src/sprites/icons/skills/71WingsOfVictory.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b0b3bf2ed996312f24a570fc317f93d58e02b72aa16c5d067448a6f91210867f"
+  },
+  {
+    "path": "src/sprites/icons/skills/72CondemningStrike.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "322916a6933d97d79b70352fd866ca9b54f55a48307ce3e6c8d3a03ef0aadcb5"
+  },
+  {
+    "path": "src/sprites/icons/skills/73FrostSpike.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "7f116eee372104c85aef416570c626e7c1983be844e88b116d924c1da51bff9b"
+  },
+  {
+    "path": "src/sprites/icons/skills/74JudgmentsRadiance.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "8955a7ccc97d259cb7ac20dce81a62ffe1c3099e380b038e47b3807625a4eaf8"
+  },
+  {
+    "path": "src/sprites/icons/skills/75GlacialShatter.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "620a6993ac7200c25ad2664bc2f73109676cb77f362cb92791464ea62ee38eac"
+  },
+  {
+    "path": "src/sprites/icons/skills/76SpellbladeVortex.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b3a6f72ef43f7865af774b34a5a4329103fb6b32af7fa8dc0a7080fabd71408e"
+  },
+  {
+    "path": "src/sprites/icons/skills/77ArcaneCollapse.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "db3e3f255d67f692fc54a0bd98540dc706a110c39f852a0500e6ba438a489a8d"
+  },
+  {
+    "path": "src/sprites/icons/skills/78ShadowHarvest.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "5482bdc2ae198d6ec49d89597b2a9af56675bc7d297154b082063b9b814efc04"
+  },
+  {
+    "path": "src/sprites/icons/skills/79RuinTremor.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "aa87edf30030364d54b33e94f3eb299a86c8b61d36f6b2def7b8f974d1628c06"
+  },
+  {
+    "path": "src/sprites/icons/skills/80ArrowRain.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "f6a03b68cc560db2936f4de22214044c9d6be2fb534fc4ce4ecb979ccd7d64f0"
+  },
+  {
+    "path": "src/sprites/icons/skills/81TwilightBarrage.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "cdc398d6199f6ce3d8b2eefb74ab1488b0447cdbeb093416c3abbf19136b26f4"
+  },
+  {
+    "path": "src/sprites/icons/skills/82HollowArrow.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "b77e6834bae4121e2bad5c509b5f948487a630c5bee343a2a889d750d87fa1b5"
+  },
+  {
+    "path": "src/sprites/icons/skills/83DevouringArrow.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4bbfbbcb3fa818923463860e07c2b5c64e1a3be2d1c07f88540163b48106a4b1"
+  },
+  {
+    "path": "src/sprites/icons/skills/84ChainSpear.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "cf1aacb24b9d5fb7680a0dbb12076482abc0c0182b229a8376d3ec56299aec8d"
+  },
+  {
+    "path": "src/sprites/icons/skills/85ExecutionChain.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "1860c93de9e5f7e3e76a1b4634594ad87221951e6abc921bb22a488132d492e0"
+  },
+  {
+    "path": "src/sprites/icons/skills/86SpectralRush.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "dc7e7aa1e836e28e96930ba9d95910ed823cb6a9ed0422b06ee1453f0aedb84c"
+  },
+  {
+    "path": "src/sprites/icons/skills/87SpectralReturn.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "315b41f7911f0fbe17406ca2bfe93dd44fc40e55834b2ae355af462b461835d4"
+  },
+  {
+    "path": "src/sprites/icons/skills/88AbyssalRay.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "7b7b307861b8031d3d6e6df89cc40273b02470707187208dacc7db113a22e3bd"
+  },
+  {
+    "path": "src/sprites/icons/skills/89ArcaneUnleashing.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "33859145a70b41d2549cd27181325e67216c63b5c5e672efd9236f9792b6c8cc"
+  },
+  {
+    "path": "src/sprites/icons/skills/90LifeSiphon.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4ef9bc636075e167a78fa38d9146324e0d40e7e2b4d1f8ed7508e9e5f99b13f5"
+  },
+  {
+    "path": "src/sprites/icons/skills/90SoulFeast.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "10a955f86ed3897ebeba42eb26b3bffc88c2eb7d1f8539e4a486f23b60808d98"
+  },
+  {
+    "path": "src/sprites/icons/skills/91NightmareFlurry.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "4155bdd08f03b512882bfe4db353144e4b300f61ce2b76ea03d839706ce8a817"
+  },
+  {
+    "path": "src/sprites/icons/skills/92CataclysmFlurry.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "f4c3ed4aa1ad1c258fc22af2bf61f1aa59d98fec6803c4462f227eb15b6ad922"
+  },
+  {
+    "path": "src/sprites/icons/skills/93MoonlitMemory.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "21c44caf878d6cb5da3d7b235d6c6e2764b0da1d665000a8891735de41648787"
+  },
+  {
+    "path": "src/sprites/icons/skills/94CrescentRequital.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "7485cdfdafb86d8c301c5205336ecc1ed4cb12ae14243beb70ec28067612c666"
+  },
+  {
+    "path": "src/sprites/icons/skills/95ShrinkRay.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "2f8b602e39d8ef21e0621c7cd927f4a2042748899f5c7ed0b221026918bbbe6d"
+  },
+  {
+    "path": "src/sprites/icons/skills/96Titan’sGaze.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "1ab8d90e430c4ad8a6a2cdb75c0afadfcb9d388221580c4050fb2df589b8f38a"
+  },
+  {
+    "path": "src/sprites/icons/skills/97Reaper’sDance.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "a4cb55b2391e57a387311440d468bd571626132ad5020f2db67d20d0150924b2"
+  },
+  {
+    "path": "src/sprites/icons/skills/97SoulSeverance.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "d4016cdb9c92469efe7680b02ce044dc3a88109ff210845db8829c82135c2552"
+  },
+  {
+    "path": "src/sprites/icons/skills/98FlashSlash.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "63f2d48b095e11457d848b039b269a57121ac8ab357a3876a8b3f0a58e5f9fb3"
+  },
+  {
+    "path": "src/sprites/icons/skills/99FlashBarrage.png",
+    "width": 32,
+    "height": 32,
+    "sha256": "67c2306f8cf56e0cda41600d6f754a85759bcc894ccf7b971149bf53512b82f7"
+  },
+  {
+    "path": "src/sprites/icons/sloticons/absorblock.png",
+    "width": 14,
+    "height": 14,
+    "sha256": "7332b28aed0f7325462296626208e7cf1cb45d7578d5a8c6168a7372154fe5ad"
+  },
+  {
+    "path": "src/sprites/icons/sloticons/absorbunlock.png",
+    "width": 14,
+    "height": 14,
+    "sha256": "d908def51145c4eab8a23d346b52f293993346382de67eb2d3a011fb02563ba3"
+  },
+  {
+    "path": "src/sprites/icons/sloticons/statinfo.png",
+    "width": 14,
+    "height": 14,
+    "sha256": "2432c3c77744e508659676963be8a3584481974ed0bb651f2445938eb855b032"
+  },
+  {
+    "path": "src/sprites/icons/spear_tooltip.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "76bcaa93489777f235eb0f4ce369d6da5e76d03655ba1dd50b5d97542af98d64"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/aspd.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "181337cb5b5893f19ca4e9a6f043c1d5874f68e781a5b654c3f52e7105771fc8"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/aspd_class.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "8ad4dd4476e6a484806e042f3cb43e173f11499267f91df459e869bda7b9527f"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/atk.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "785adf1331d787c75235d2cafd687042e0d3ffeeb06cfe1d2a2247b45aaaec30"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/atk_class.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "ebc2b03a17b78a8f49d49a59339bea9f178f9140f90f871f1c4c3a3b60b12199"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/dist.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "3e99433104411070e228e5d28df44fdfc7000cbaf26712128b1b3aead8d2cc46"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/dist_class.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "5798818564da02223f045893aa64b4a5239fdd9d5a94ef4ac0fbc7508d6fcab7"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/essence.png",
+    "width": 10,
+    "height": 12,
+    "sha256": "50097aafe3ff692c714dbf1830be481adc69482a93316aca9a87a54e6883aa7b"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/fire.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "06cd2cd6767ef4df5fef877cfdc60af527e8a48b56cd42483a0e529ed7f0dcde"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/gold.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "48db24f47f9cf41b9e987295d565141987323e1b0b6fb380ae872c097f349289"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/hp.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "85031f3349618b2c21578f75b3404e7d5c18f13a4f6e4cdab72c277370c82824"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/hp_class.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "3056ec18258d0088fad81558fc3531056ffabb61f0fecff5ea9e3ecbe74325b8"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/mouserightsmall.png",
+    "width": 10,
+    "height": 12,
+    "sha256": "c87fb0a7a375f7719abed4500c36854e41d72bf23fbfd29c97a05ca710c0b58a"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/mouserleftsmall.png",
+    "width": 10,
+    "height": 12,
+    "sha256": "dab7e2d6a420b57ff2be29c970366763de226e372960f1a87a5670ab20ef9ba0"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/originite.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "5ff7b31e8a5f21a5ba04d838aba355c527c06c497f2f5f65ecdd62bc3d72a089"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/pwr.png",
+    "width": 11,
+    "height": 10,
+    "sha256": "919535c006b4e8c58fd098843ec038e3026ec6c0556b91f29bbb3c19e03ab060"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/slot/diagonal.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "b7141ab537371285a44452e5b2c1b4b4ce61465e42771cd90b2a6549a5d4c3c6"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/slot/middle.png",
+    "width": 13,
+    "height": 13,
+    "sha256": "fced80cb1f2a4a72ef404699ccc7489a16cc0183680cd62adcb3e4c0e1a49a19"
+  },
+  {
+    "path": "src/sprites/icons/tooltip/spd.png",
+    "width": 11,
+    "height": 10,
+    "sha256": "550d56f380d9843edd7814082364113fc582b5d25634720cd169282279a46607"
+  },
+  {
+    "path": "src/sprites/icons/warrior_tooltip.png",
+    "width": 10,
+    "height": 10,
+    "sha256": "e9c006098e86b7c02d55e15ddde3e8b81bc372f8a743bd2aad48717d10751669"
+  }
+]
