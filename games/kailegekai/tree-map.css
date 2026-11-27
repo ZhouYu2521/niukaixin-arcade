@@ -1,0 +1,68 @@
+/* Pixel talent atlas. Geometry is fixed; panning and zooming preserve every prerequisite. */
+.node-tree-app #skillTree{grid-template-columns:minmax(0,1fr) 292px;grid-template-rows:minmax(0,1fr);gap:18px;padding:0;background:transparent;border-radius:0}
+.node-tree-app #skillTree>.workshop-heading,.node-tree-app .tree-board>.branch-labels,.node-tree-app .tree-board>.tree-legend{display:none!important}
+.node-tree-app .tree-board{grid-column:1;grid-row:1;display:grid;grid-template-rows:24px minmax(0,1fr);gap:0;max-width:none;overflow:hidden;min-width:0;margin:0;height:100%;background:#223034;border:2px solid #34474b;border-radius:0;padding:10px 14px}
+.node-tree-app .tree-map-toolbar{display:flex;align-items:center;justify-content:flex-end;min-width:0}
+.node-tree-app #skillCount{font-size:12px;color:#bdcccc;white-space:nowrap;font-variant-numeric:tabular-nums}
+.node-tree-app .tree-map-viewport{position:relative;grid-row:2;grid-column:1;width:100%;height:100%;min-height:0;overflow:hidden;touch-action:none;cursor:grab;isolation:isolate;outline:none;background:#223034;border-radius:0}
+.node-tree-app .tree-map-viewport.dragging{cursor:grabbing}.node-tree-app .tree-map-viewport:focus-visible{outline:2px solid #b4d4df;outline-offset:-2px}
+.node-tree-app #skillNodes{position:absolute;inset:0 auto auto 0;display:block;width:var(--tree-width,1160px);height:var(--tree-height,780px);max-width:none;min-height:0;margin:0;transform-origin:0 0;isolation:isolate;will-change:transform}
+.node-tree-app .tree-map-lines{position:absolute;inset:0;width:var(--tree-width,1160px);height:var(--tree-height,780px);z-index:-1;pointer-events:none;fill:none;stroke-linecap:square;stroke-linejoin:miter}
+.node-tree-app .tree-map-lines path{stroke:#43575c;stroke-width:3;opacity:.8}.node-tree-app .tree-map-lines path.available{stroke:#6c8589;opacity:1}
+.node-tree-app .tree-map-lines path.learned,.node-tree-app .tree-map-lines path.selected-route.learned{stroke:#e4b85c;stroke-width:5;stroke-dasharray:none;opacity:1}
+.node-tree-app .tree-map-lines path.selected-route:not(.learned){stroke:#a4c9d2;stroke-width:3;stroke-dasharray:5 8;opacity:.9}
+.node-tree-app #skillNodes>.skill-node,.node-tree-app #skillNodes>.skill-node:active{position:absolute;inset:auto;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:5px;width:142px;max-width:none;min-height:0;height:116px;margin:0;padding:0;transform-origin:50% 30px;transform:translate(-50%,-30px) scale(calc(var(--node-scale,1) / var(--tree-scale,1)));border:0!important;outline:0!important;background:none!important;box-shadow:none!important;border-radius:0;overflow:visible;touch-action:none;color:#edf2f0;cursor:pointer;pointer-events:none;transition:none}
+.node-tree-app #skillNodes .skill-core{display:grid!important;position:relative;place-items:center;flex-shrink:0;width:60px;height:64px;background:none!important;border:0!important;border-radius:0;box-shadow:none;overflow:visible;pointer-events:auto;color:#d1dfdb;--medal-rim:#718c91;--medal-inset:#15262a;--medal-face:#2b3e43;--medal-light:#a3b8b6;outline:none!important}
+.node-tree-app .node-medal{position:absolute;inset:0;width:100%;height:100%;shape-rendering:crispEdges;overflow:visible;pointer-events:none}
+.node-tree-app .medal-base{fill:#142125}.node-tree-app .medal-rim{fill:var(--medal-rim)}.node-tree-app .medal-inset{fill:var(--medal-inset)}.node-tree-app .medal-face{fill:var(--medal-face)}.node-tree-app .medal-trim{fill:var(--medal-rim);opacity:.35}.node-tree-app .medal-light{fill:var(--medal-light)}
+.node-tree-app .node-glyph{position:relative;z-index:1;display:block;width:44px;height:44px;fill:currentColor;stroke:none;margin-top:-4px;pointer-events:none}
+.node-tree-app .node-glyph text{font:34px KaikaPixel,sans-serif;fill:currentColor;stroke:none}
+.node-tree-app .node-mini-level{position:absolute;bottom:-5px;right:50%;transform:translateX(50%);min-width:32px;height:18px;padding:1px 5px;border:2px solid #17282c;background:#e4c478;border-radius:0;font-size:11px;line-height:12px;color:#29382f;font-variant-numeric:tabular-nums;z-index:2}
+.node-tree-app .node-mini-level:empty{display:none}
+.node-tree-app #skillNodes>.skill-node b{font-size:14px;font-weight:500;line-height:18px;margin-top:4px;color:#d2dfdf;white-space:nowrap;padding:0;pointer-events:auto}
+.node-tree-app #skillNodes>.skill-node>small{display:none}.node-tree-app .node-price{display:flex;align-items:center;gap:5px;font-size:12px;line-height:15px;color:#a3b7ba;white-space:nowrap;padding:0;pointer-events:auto;font-variant-numeric:tabular-nums}
+.node-tree-app .node-price::before{content:'◆';font-size:9px;color:#a79060}
+.node-tree-app #skillNodes>.skill-node.affordable:not(.learned) .skill-core{--medal-rim:var(--branch-color);--medal-light:#e0ede0;--medal-inset:#35555a;--medal-face:#253a3e;color:#e3ece2}
+.node-tree-app #skillNodes>.skill-node.affordable .node-price{color:#d4dfd4}
+.node-tree-app #skillNodes>.skill-node.learned .skill-core{--medal-rim:#d8b967;--medal-inset:#302c21;--medal-face:#54492f;--medal-light:#ffdfa0;color:#ffe4a1}
+.node-tree-app #skillNodes>.skill-node.learned b{color:#f4d694}.node-tree-app #skillNodes>.skill-node.learned .node-price{color:#cbb987}
+.node-tree-app .node-medal,.node-tree-app .node-medal path{stroke:none}.node-tree-app .node-medal .medal-selection{display:none;fill:none;stroke:#eff2df;stroke-width:3}.node-tree-app .selected .medal-selection,.node-tree-app .skill-node:focus-visible .medal-selection{display:block}
+.node-tree-app #skillNodes>.skill-node.selected b{color:#fff5d5}.node-tree-app #skillNodes>.skill-node:hover .node-glyph{transform:translateY(-2px)}
+.node-tree-app #skillNodes>.skill-node.branch-muted{opacity:.27}.node-tree-app #skillNodes>.skill-node.branch-muted.learned{opacity:.75}.node-tree-app .tree-map-lines path.branch-muted{opacity:.2}.node-tree-app .tree-map-lines path.branch-muted.learned{opacity:.7}
+
+
+/* Locked, ready, owned and selected each have a separate visual cue. */
+.node-tree-app #skillNodes>.skill-node.locked .skill-core{--medal-rim:#42595e;--medal-inset:#15262a;--medal-face:#202f34;--medal-light:#687f83;color:#829b9f}
+.node-tree-app #skillNodes>.skill-node.locked b{color:#9eb3b5}
+.node-tree-app #skillNodes>.skill-node.locked .node-price{color:#8fa5a8}
+.node-tree-app .node-lock,.node-tree-app .node-learned{display:none}
+.node-tree-app .locked .node-lock,.node-tree-app .talent-locked .node-lock,.node-tree-app .learned .node-learned,.node-tree-app .talent-owned .node-learned{display:block}
+.node-tree-app .node-status-socket{fill:#17282c}
+.node-tree-app .node-lock-art{fill:#91a6a8;fill-rule:evenodd}
+.node-tree-app .node-check-art{fill:#f3d68e}
+.node-tree-app .talent-ready .portrait-medal{--medal-rim:var(--branch-color);--medal-light:#e0ede0;--medal-inset:#35555a;--medal-face:#253a3e;color:#e3ece2}
+.node-tree-app #skillNodes>.skill-node.selected .skill-core{--medal-light:#f6f2d4}
+
+/* Detail is a talent portrait and an honest before/after comparison. */
+.node-tree-app .skill-detail{grid-column:2;grid-row:1;align-self:start;padding:26px 22px 22px;background:#2a3b3f;display:flex;flex-direction:column;justify-content:center;border-radius:0;margin:0;max-height:none;border:2px solid #3a5054}
+.node-tree-app .talent-portrait{display:flex;align-items:center;flex-direction:column;gap:15px;margin:0 0 22px}
+.node-tree-app .portrait-medal{position:relative;display:grid;place-items:center;width:88px;height:94px;color:#d1dfdb;--medal-rim:#718c91;--medal-inset:#15262a;--medal-face:#2b3e43;--medal-light:#a3b8b6}
+.node-tree-app .portrait-medal .node-glyph{width:64px;height:64px}.node-tree-app .portrait-branch{font-size:12px;color:#bdcccc}.node-tree-app .talent-owned .portrait-medal{color:#ffe4a1;--medal-rim:#d8b967;--medal-inset:#302c21;--medal-face:#54492f;--medal-light:#ffdfa0}.node-tree-app .talent-locked .portrait-medal{--medal-rim:#42595e;--medal-inset:#15262a;--medal-face:#202f34;--medal-light:#687f83;color:#829b9f}
+.node-tree-app .skill-detail-heading{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;justify-content:space-between}.node-tree-app .skill-detail-heading h3{font-size:22px;line-height:1.5}.node-tree-app .skill-detail-heading>span{font-size:11px;color:#b7c8c9;white-space:nowrap}.node-tree-app .skill-detail-heading>span.is-learned{color:#f0d18c}
+.node-tree-app .talent-progress{height:4px;background:#1e3035;margin:13px 0 20px;overflow:hidden}.node-tree-app .talent-progress i{display:block;height:100%;background:#e5bb5e}
+.node-tree-app .skill-detail>#selectedSkillEffect{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-weight:400;margin:0 0 18px;font-size:14px;line-height:1.7}
+.node-tree-app #selectedSkillEffect>span{display:flex;flex-direction:column;gap:6px;padding:12px 9px;background:#213236;min-width:0}.node-tree-app #selectedSkillEffect small{font-size:11px;color:#b5c9c9;font-weight:400}.node-tree-app #selectedSkillEffect b{font-size:14px;line-height:1.7;font-weight:400;color:#e3ebe3}.node-tree-app #selectedSkillEffect>span:last-child b{color:#f1d18a}.node-tree-app #selectedSkillEffect>span:only-child{grid-column:1/-1}
+.node-tree-app .skill-buy{min-width:0;width:100%;min-height:50px;font-size:13px;background:#e6ba60!important;border:2px solid #f3d59a!important;color:#243332!important;box-shadow:none!important;border-radius:0;gap:8px;padding:10px 12px}
+.node-tree-app .skill-buy:disabled{background:#354a4e!important;border-color:#496167!important;color:#a7bcbf!important}.node-tree-app .skill-buy:not(:disabled):hover{background:#f4d08a!important}.node-tree-app .skill-buy:not(:disabled):active{transform:translateY(2px)}.node-tree-app .skill-buy strong{font-size:12px;font-weight:400;white-space:nowrap}
+.node-tree-app .skill-detail>p{font-size:12px;line-height:1.9;margin:16px 0 0;color:#c5d3d1;min-height:0}.node-tree-app .skill-detail .skill-requirements{font-size:11px;margin-top:16px;color:#d4c18e}.node-tree-app .skill-detail .skill-requirements.unmet{color:#c0cccc}.node-tree-app .skill-budget{font-size:11px;margin-top:20px;color:#a9bfc0}
+.node-tree-app .just-learned .skill-core{animation:talent-learned .4s ease-out}@keyframes talent-learned{0%{transform:scale(1)}40%{transform:scale(1.15)}100%{transform:scale(1)}}
+.node-tree-app main{grid-template-rows:minmax(0,1fr);padding-top:16px}
+@media(max-width:1000px){.node-tree-app #skillTree{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:12px}.node-tree-app .tree-board{grid-column:1;grid-row:1;padding:8px 12px}.node-tree-app .skill-detail{grid-column:1;grid-row:2;padding:16px 18px;display:grid;grid-template-columns:64px minmax(0,1fr) 190px;gap:8px 18px;align-items:center}.node-tree-app .talent-portrait{grid-column:1;grid-row:1/4;margin:0;gap:0}.node-tree-app .portrait-medal{width:60px;height:64px}.node-tree-app .portrait-medal .node-glyph{width:44px;height:44px}.node-tree-app .portrait-branch{display:none}.node-tree-app .skill-detail-heading{grid-column:2;grid-row:1}.node-tree-app .skill-detail-heading h3{font-size:19px}.node-tree-app .talent-progress{display:none}.node-tree-app .skill-detail>#selectedSkillEffect{grid-column:2;grid-row:2;margin:0;gap:8px}.node-tree-app #selectedSkillEffect>span{padding:5px 9px;gap:2px}.node-tree-app #selectedSkillEffect b{font-size:13px}.node-tree-app .skill-buy{grid-column:3;grid-row:1/3;min-height:48px}.node-tree-app .skill-detail .skill-requirements{grid-column:2/4;grid-row:3;margin:0;font-size:11px}.node-tree-app #selectedSkillDescription{grid-column:1/-1;grid-row:4;margin:0;font-size:12px;line-height:1.65}.node-tree-app .skill-budget{display:none}}
+@media(max-width:650px){.node-tree-app #skillTree{gap:10px}.node-tree-app .tree-board{padding:6px 5px;grid-template-rows:20px minmax(0,1fr)}.node-tree-app #skillCount{font-size:11px}.node-tree-app .skill-detail{padding:12px;grid-template-columns:42px minmax(0,1fr) 105px;gap:7px 10px}.node-tree-app .talent-portrait{grid-column:1;grid-row:1}.node-tree-app .portrait-medal{width:40px;height:43px}.node-tree-app .portrait-medal .node-glyph{width:30px;height:30px}.node-tree-app .skill-detail-heading{grid-column:2/4;gap:3px}.node-tree-app .skill-detail-heading h3{font-size:18px}.node-tree-app .skill-detail-heading>span{font-size:11px}.node-tree-app .skill-detail>#selectedSkillEffect{grid-column:1/3;grid-row:2}.node-tree-app #selectedSkillEffect>span{padding:5px 6px}.node-tree-app #selectedSkillEffect b{font-size:12px}.node-tree-app #selectedSkillEffect small{font-size:11px}.node-tree-app .skill-buy{grid-column:3;grid-row:2;flex-direction:column;min-height:64px;font-size:12px;gap:5px;padding:7px 4px}.node-tree-app .skill-detail .skill-requirements{grid-column:1/-1;grid-row:3;font-size:11px;line-height:1.65}.node-tree-app #selectedSkillDescription{font-size:12px}.node-tree-app .node-glyph{font-size:34px}}
+
+@media(prefers-reduced-motion:reduce){.node-tree-app #skillNodes{will-change:auto}.node-tree-app .just-learned .skill-core{animation:none}.node-tree-app #skillNodes>.skill-node:hover .node-glyph{transform:none}}
+
+/* The tree is a game surface: native text selection and drag ghosts must never appear. */
+.node-tree-app .tree-board,.node-tree-app .tree-board *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.node-tree-app .tree-map-viewport svg,.node-tree-app .tree-map-viewport img{-webkit-user-drag:none}
+.node-tree-app .tree-map-viewport.dragging,.node-tree-app .tree-map-viewport.dragging *{cursor:grabbing!important}

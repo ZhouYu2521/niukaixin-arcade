@@ -1,0 +1,57 @@
+/* Reference slate, hard depth and pixel edges. Layout remains the host game's. */
+@font-face{font-family:KaikaPixel;src:url('./reference-pixel.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
+.kk-card-view{position:relative;aspect-ratio:552/756;isolation:isolate;touch-action:pan-y;outline:none;transform-origin:center;overflow:visible;}
+.kk-card-view:before{content:"";position:absolute;inset:1.5% 0 -1.5%;background:rgba(0,5,8,.35);transform:translate(calc(var(--kk-lift,0)*5px),calc(5px + var(--kk-lift,0)*8px)) scale(calc(1 - var(--kk-lift,0)*.02));border-radius:3px;z-index:-1;pointer-events:none;}
+.kk-card-canvas,.kk-card-fallback{image-rendering:pixelated;display:block;}
+.kk-card-fallback{width:100%;height:100%;}
+.kk-card-view:focus-visible{outline:3px solid #fff;outline-offset:7px;}
+.kk-stage{position:fixed;inset:0;margin:auto;width:100vw;max-width:none;height:100dvh;max-height:none;padding:0;border:0;border-radius:0;background:#172124;color:#fff;overflow:hidden;isolation:isolate;}
+.kk-stage::backdrop{background:#090e11eb;}
+.kk-stage-back,.kk-stage-front{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;}
+.kk-stage-back{z-index:0}.kk-stage-front{z-index:3}.kk-stage-content{height:100%;position:relative;z-index:2;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:22px;padding:28px 30px;}
+.kk-stage-title{font-size:clamp(22px,3vw,38px);line-height:1.3;font-weight:900;margin:0;text-align:center;text-shadow:0 4px #1f2a2e;min-height:40px;}
+.kk-stage-card{width:min(34vw,310px,calc((100dvh - 220px)*.73));flex-shrink:0;}
+.kk-stage-result{font-size:16px;line-height:1.6;margin:0;min-height:26px;text-align:center;max-width:550px;}
+.kk-stage-actions{display:flex;align-items:center;justify-content:center;gap:18px;min-height:44px;position:relative;z-index:4;}
+.kk-stage button,.kk-primary{font-family:inherit;font-size:15px;font-weight:800;color:#fff;border:3px solid #1f2a2e;padding:10px 26px;border-radius:7px;background:#3d4d51;box-shadow:0 5px #10191b;min-height:44px;cursor:pointer;}
+.kk-stage .kk-primary,.kk-primary{background:#fe5f55;box-shadow:0 5px #9a332d;}
+.kk-stage .kk-stage-close{position:absolute;z-index:5;right:20px;top:18px;font-size:28px;padding:0;width:44px;height:44px;display:grid;place-items:center;line-height:1;}
+.kk-stage button:focus-visible{outline:3px solid #f3b958;outline-offset:4px;}
+.kk-tooltip{position:fixed;z-index:2147483646;max-width:min(330px,calc(100vw - 24px));padding:12px 16px;background:#2b393c;color:#fff;border:3px solid #5f7377;border-radius:7px;box-shadow:0 5px #10191b;font:700 14px/1.65 "PingFang SC",system-ui,sans-serif;pointer-events:none;}
+.kk-toast{position:fixed;z-index:2147483645;bottom:100px;left:50%;translate:-50% 0;max-width:calc(100vw - 32px);padding:12px 22px;background:#2b393c;color:#fff;border:3px solid #5f7377;border-radius:7px;box-shadow:0 5px #10191b;text-align:center;font-size:14px;font-weight:700;}
+body.kk-theme{--ground:#1f2a2e;--surface:#2b393c;--raised:#3d4d51;--text:#fff;--muted:#c0cdce;--dim:#b9c7c9;--accent:#f3b958;--border:#52666a;background:var(--ground);color:var(--text);}
+.kk-theme .header{border-color:#52666a}.kk-theme .brand svg{stroke:#fe5f55}.kk-theme .arena,.kk-theme .workshop,.kk-theme dialog:not(.kk-stage){border:3px solid #5f7377;border-radius:10px;box-shadow:0 6px #152023;background:#2b393c;}
+.kk-theme .arena{border-color:#3d4d51}.kk-theme .start-button,.kk-theme .skill-buy{background:#fe5f55;color:#fff;font-weight:800;box-shadow:0 5px #9a332d;border-radius:6px;}
+.kk-theme .start-button:hover:not(:disabled),.kk-theme .skill-buy:hover:not(:disabled){background:#ff756c}.kk-theme .start-button:disabled,.kk-theme .skill-buy:disabled{background:#3d4d51;color:#b9c7c9;box-shadow:0 4px #1a2325;}
+.kk-theme .icon-button{border-radius:6px;border:2px solid #5f7377;background:#34464a;box-shadow:0 3px #152023;}
+.kk-theme .region,.kk-theme .skill-node,.kk-theme .collection-item,.kk-theme .collection-card{background:#263438;border-color:#5f7377;}
+.kk-theme .region.active,.kk-theme .skill-node.learned{background:#3d4d51;color:#f3b958;border-color:#f3b958;}
+.kk-theme .skill-node.selected{outline-color:#f3b958}.kk-theme .skill-node.locked,.kk-theme .skill-buy:disabled{color:#b9c7c9}.kk-theme .skill-node small{color:#c0cdce;}
+.kk-theme .pause-overlay,.kk-theme .boss-result{background:#233034f5}.kk-theme .energy-track,.kk-theme .blade-charge-track,.kk-theme .card-progress{background:#1a2325;}
+.kk-theme .energy-track i,.kk-theme .blade-charge-track i{background:#f3b958}.kk-theme .card-progress i{background:#fda200;}
+.kk-theme .energy-track i,.kk-theme .card-progress i,.kk-theme .goal-track i{transition:width .5s cubic-bezier(.22,1,.36,1)}
+.kk-theme .collection-tabs button.selected{color:#f3b958;border-color:#f3b958}.kk-theme .collection-tabs button{color:#c0cdce}.kk-theme .stage-caption,.kk-theme .field-info span,.kk-theme .stage-level,.kk-theme .gesture,.kk-theme .playing-tip,.kk-theme .goal-label{color:#bdcbcd;}
+.kk-theme .collection-card.kk-has-card{padding:17px 18px 15px;overflow:visible;}
+.kk-has-card>.card-symbol,.kk-has-card>h3,.kk-has-card>.card-effect{display:none;}
+.kk-collection-face{display:block;border:0!important;background:none!important;box-shadow:none!important;width:100%;max-width:230px;margin:0 auto 20px;padding:0!important;aspect-ratio:552/756;min-height:0!important;}
+.kk-theme .cards-grid{gap:25px}.kk-theme .card-count{gap:5px;flex-wrap:wrap;color:#c0cdce;font-size:11px;}
+.kk-theme .card-progress{height:6px}.kk-fx-link{display:inline-flex;align-items:center;gap:8px;padding:8px 0;font-size:12px;color:#f3b958;min-height:36px;}
+.kk-fx-link:hover{color:#fff}.kk-theme #toast{background:#2b393c;border:3px solid #5f7377;box-shadow:0 5px #152023;color:#fff;transition:opacity .4s;}
+.kk-theme .nav>span{background:#3d4d51;color:#f3b958}.kk-theme .nav>span.kk-badge{animation:kk-badge 2.6s infinite;}
+@keyframes kk-badge{0%,20%,34%,100%{translate:0 0}10%{translate:0 -5px}27%{translate:0 -2px}}
+@media(max-width:650px){.kk-stage-content{gap:18px;padding:24px 20px;}.kk-stage-card{width:min(68vw,290px,calc((100dvh - 245px)*.73));}.kk-stage-title{font-size:24px;min-height:32px;}.kk-stage-result{font-size:14px;}.kk-stage .kk-stage-close{top:12px;right:12px;}.kk-theme .cards-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;}.kk-theme .collection-card.kk-has-card{padding:10px 10px 12px;}.kk-collection-face{margin-bottom:15px;}.kk-theme .card-count{font-size:11px;line-height:1.6}.kk-tooltip{font-size:14px}.kk-toast{bottom:90px;}}
+@media(prefers-reduced-motion:reduce){.kk-theme .nav>span.kk-badge{animation:none}.kk-theme .energy-track i,.kk-theme .card-progress i,.kk-theme .goal-track i{transition:none}}
+.pixel-pack{image-rendering:pixelated}.kk-theme .collection-item>img.pixel-pack{width:75px;height:110px;display:block;margin:0 auto 20px}.kk-theme .region>img.pixel-pack{width:25px;height:37px;flex-shrink:0}.kk-theme .boss-portal{background:#2b393c;border:3px solid #5f7377;box-shadow:0 5px #152023}.kk-theme .boss-stage-card{background:#263438;border:3px solid #5f7377;box-shadow:0 5px #152023}.kk-theme .boss-stage-card>button{background:#3d4d51;box-shadow:0 4px #152023;color:#fff}.kk-theme .boss-card-stats,.kk-theme .boss-stage-card>small{color:#b9c7c9}
+.kk-theme,.kk-stage,.kk-tooltip,.kk-toast{font-family:KaikaPixel,"PingFang SC","Microsoft YaHei",sans-serif;font-synthesis:weight}.kk-theme .app{position:relative}.kk-theme .page-heading h1,.kk-theme .idle-copy h2{font-weight:900;color:#f6c35a;text-shadow:0 2px #d47f2c,0 4px #6e3714,3px 5px #060912}.kk-theme .idle-copy h2{font-size:40px;line-height:1.3;letter-spacing:0}.kk-theme .arena-kicker{color:#f3c464}.kk-theme .page-heading h1{font-size:31px;letter-spacing:0}.kk-theme .brand>span{font-weight:900;letter-spacing:0}.kk-theme .start-button,.kk-theme .skill-buy{font-size:15px}.kk-theme button{font-family:inherit}.kk-theme .resource strong{font-weight:800;letter-spacing:0}.kk-theme .skill-node b{font-size:14px}.kk-theme .skill-node small{font-size:12px}.kk-theme .skill-detail>p{font-size:13px;line-height:1.8}.kk-theme .skill-lines{stroke:#5f7377}.kk-theme .skill-lines .learned{stroke:#f3b958}.kk-theme .boss-portal h2{font-weight:800;color:#f3b958}.kk-theme .workshop-heading h2{font-weight:900;font-size:20px}.kk-theme .collection-item button{background:#009dff;color:#fff;font-weight:800;border:3px solid #1f2a2e;box-shadow:0 5px #005a94}.kk-theme .collection-item button:disabled{background:#3d4d51;box-shadow:0 3px #152023;color:#b9c7c9}.kk-theme .collection-item h3,.kk-theme .dialog-heading h2{font-weight:900}.kk-theme .quick-upgrades{background:#1f2a2e;border-color:#5f7377}.kk-theme .quick-upgrades button{background:#3d4d51;color:#fff}.kk-theme .region:not(:disabled):hover{background:#3d4d51}.kk-theme .tier-control button{background:#3d4d51;border:2px solid #5f7377;box-shadow:0 3px #152023}.kk-theme .secondary-button{background:#3d4d51;border:2px solid #5f7377;box-shadow:0 4px #152023;color:#fff}.kk-theme .tree-legend,.kk-theme .branch-labels,.kk-theme .warehouse-link small,.kk-theme .skill-detail .skill-requirements{color:#c0cdce}.kk-crt-overlay{position:fixed;inset:0;z-index:2147483647;pointer-events:none;width:100%;height:100%;image-rendering:pixelated;}
+@media(max-width:650px){.kk-theme .page-heading h1{font-size:27px}.kk-theme .idle-copy h2{font-size:34px}.kk-theme .header nav{gap:8px}.kk-theme .nav{font-size:11px}.kk-theme .brand>span{font-size:17px}.kk-theme .brand small{font-size:10px}.kk-theme .start-button,.kk-theme .skill-buy{font-size:14px}}
+.kk-stage[data-kind=evolve] .kk-stage-title{font-size:clamp(36px,5vw,56px);color:#ffd84a}.kk-stage[data-kind=evolve] .kk-stage-result{color:#fff1b5}
+
+/* Readable host-game labels; pixel art and shader coefficients stay unchanged. */
+.kk-theme .resource>span,.kk-theme .resource small,.kk-theme .page-heading p,.kk-theme .stage-caption,.kk-theme .field-info span,.kk-theme .playing-tip,.kk-theme .stage-level,.kk-theme .arena-kicker,.kk-theme .gesture,.kk-theme .live-label,.kk-theme .blade-charge-label,.kk-theme .blade-charge p,.kk-theme .blade-momentum p,.kk-theme .blade-momentum strong,.kk-theme .blade-momentum>div:first-child,.kk-theme .journey-note,.kk-theme .region b,.kk-theme .region small,.kk-theme .tree-legend,.kk-theme .branch-labels,.kk-theme .skill-detail .skill-requirements,.kk-theme .skill-budget,.kk-theme .workshop-heading p,.kk-theme .warehouse-link small,.kk-theme .warehouse-link div>span,.kk-theme .footer{font-size:13px;line-height:1.6}
+.kk-theme .region:disabled{color:#c0cdce}.kk-theme .skill-node small{font-size:12px}.kk-theme .brand small{font-size:11px}.kk-theme .footer{flex-wrap:wrap}.kk-theme .lifetime{font-size:12px}
+@media(max-width:650px){.kk-theme .stage-caption{font-size:11px}.kk-theme .resource small,.kk-theme .region small{font-size:12px}.kk-theme .arena-kicker{font-size:12px}.kk-theme .field-info{gap:9px}.kk-theme .field-info span{font-size:12px}}
+
+/* Avoid large promoted overlay layers in Android host WebViews. */
+.android-canvas .kk-crt-overlay,.android-canvas .drop-pop-front{display:none}
+.android-canvas .drop-pop-card,.android-canvas .harvest-gold #harvestGold{will-change:auto}
+.android-canvas .harvest-gold #harvestGold.is-collecting{text-shadow:none}

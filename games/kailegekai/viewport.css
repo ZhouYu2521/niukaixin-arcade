@@ -1,0 +1,24 @@
+/* All interactive surfaces share one safe rectangle. The scenery may fill the screen. */
+:root{--os-safe-top:env(safe-area-inset-top,0px);--os-safe-right:env(safe-area-inset-right,0px);--os-safe-bottom:env(safe-area-inset-bottom,0px);--os-safe-left:env(safe-area-inset-left,0px);--view-top:var(--os-safe-top);--view-right:var(--os-safe-right);--view-bottom:var(--os-safe-bottom);--view-left:var(--os-safe-left);--view-height:100dvh;--view-width:100vw;--view-x:0px;--view-y:0px;--safe-height:calc(var(--view-height) - var(--view-top) - var(--view-bottom));--safe-width:calc(var(--view-width) - var(--view-left) - var(--view-right));--safe-center:calc(var(--view-x) + var(--view-left) + var(--safe-width)/2);--nav-height:88px}
+.viewport-inset-probe{position:fixed;visibility:hidden;pointer-events:none;width:0;height:0;overflow:hidden;padding:var(--os-safe-top) var(--os-safe-right) var(--os-safe-bottom) var(--os-safe-left)}
+body.portrait-game{--portrait-width:min(var(--safe-width),560px,max(320px,calc(var(--safe-height)*.64)))}
+body.portrait-game .app{position:relative;left:calc(var(--safe-center) - 50vw);margin-top:calc(var(--view-y) + var(--view-top));height:var(--safe-height);grid-template-rows:var(--nav-height) minmax(0,1fr)}
+.portrait-game .header{height:var(--nav-height)}
+.portrait-game .header-end{padding-right:0}
+.portrait-game .header nav .nav{white-space:nowrap}
+.portrait-game #skillTree{grid-template-rows:minmax(144px,1fr) minmax(0,auto);overflow:auto;overscroll-behavior:contain}
+.portrait-game #skillTree .skill-detail{max-height:45vh;max-height:calc(var(--safe-height)*.45);overflow:auto;overscroll-behavior:contain}
+.portrait-game .round-summary{top:calc(var(--view-y) + var(--view-top) + var(--nav-height));left:var(--safe-center);height:calc(var(--safe-height) - var(--nav-height));max-height:calc(var(--safe-height) - var(--nav-height));overflow:auto}
+.portrait-game .round-summary-grid{min-height:80px}
+.portrait-game .round-settlement .kk-stage-card{width:min(66vw,245px,max(72px,calc((var(--safe-height) - 324px)*.73)))}
+.portrait-game dialog{top:calc(var(--view-y) + var(--view-top));bottom:calc(100dvh - var(--view-y) - var(--view-height) + var(--view-bottom));left:calc(var(--view-x) + var(--view-left));right:calc(100vw - var(--view-x) - var(--view-width) + var(--view-right));max-width:var(--safe-width);max-height:var(--safe-height)}
+.portrait-game dialog.kk-stage{width:var(--safe-width);height:var(--safe-height);margin:auto}
+.portrait-game dialog.kk-stage .kk-stage-content{overflow:auto;justify-content:safe center}
+.portrait-game dialog.kk-stage .kk-stage-card{width:min(68vw,310px,max(72px,calc((var(--safe-height) - 245px)*.73)))}
+.portrait-game dialog.kk-stage.kk-inspect-detail .kk-stage-content{padding-bottom:20px}
+.portrait-game dialog.kk-stage.kk-inspect-detail .kk-stage-card{width:min(340px,calc(var(--safe-width) - 64px),max(72px,calc((var(--safe-height) - var(--inspect-controls) - 142px)*.73)))}
+.portrait-game .kk-launch{padding:calc(var(--view-y) + var(--view-top)) var(--view-right) var(--view-bottom) var(--view-left)}
+.portrait-game .kk-launch-frame{width:var(--portrait-width);height:var(--safe-height);min-height:0}
+.portrait-game .kk-launch-sound{top:calc(var(--view-y) + var(--view-top) + 16px);left:calc(var(--view-x) + var(--view-left) + 16px)}
+.portrait-game .kk-launch-footer{bottom:24px}
+.portrait-game #toast,.portrait-game .kk-toast{bottom:calc(var(--view-bottom) + 24px);max-width:calc(var(--safe-width) - 32px)}

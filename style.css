@@ -44,3 +44,15 @@ h2 { margin: 0 0 20px; font-size: clamp(22px,3vw,34px); }
 .screening-bar strong { font-size: 1rem; letter-spacing: 0; }
 .screening-bar button { font: inherit; color: inherit; background: transparent; border: 0; padding: .4em; cursor: pointer; }
 .screening video { width: 100%; aspect-ratio: 16/9; display: block; background: black; }
+.pack-feature, .poster.pack-poster {
+  background: repeating-linear-gradient(0deg, transparent 0 3px, #10091c22 3px 4px),
+    radial-gradient(ellipse at 72% 44%, #533974 0, #251b40 43%, #110e20 82%);
+}
+.pack-fox {
+  position: absolute; z-index: -1; right: 8%; top: 40%; transform: translateY(-40%);
+  width: min(48vw, 64vh); image-rendering: pixelated; filter: drop-shadow(6px 8px 0 #190f32);
+}
+.poster.pack-poster img { width: 88%; top: 12%; image-rendering: pixelated; }
+@media (max-width: 650px) { .pack-fox { width: 76vw; right: 10%; top: 32%; } }
+.screening:has(video[src*="/kailegekai.mp4"]) { width: min(94vw, 45vh); }
+.screening video[src*="/kailegekai.mp4"] { aspect-ratio: 9/16; }

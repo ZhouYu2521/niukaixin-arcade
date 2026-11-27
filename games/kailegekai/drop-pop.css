@@ -1,0 +1,9 @@
+.drop-pop-layer{position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden;contain:layout paint style}
+.drop-pop-layer[hidden]{display:none}.drop-pop-layer *{pointer-events:none!important}
+.drop-pop-particles{position:absolute;inset:0;width:100%;height:100%;z-index:0;image-rendering:pixelated}
+.drop-pop-front{position:absolute;inset:0;width:100%;height:100%;z-index:2;image-rendering:pixelated}
+.drop-pop-card{position:absolute;left:0;top:0;aspect-ratio:552/756;transform-origin:center;will-change:transform;z-index:1}
+.drop-pop-face{display:block;width:100%;height:100%;image-rendering:pixelated}
+.drop-pop-count{position:absolute;right:0;bottom:-8px;padding:3px 7px;background:#1f2a2e;color:#f5d68e;font:16px KaikaPixel,sans-serif;z-index:3}
+.drop-pop-quality{position:absolute;left:15%;right:15%;bottom:12%;padding:4px 0;text-align:center;background:#1f2a2ee8;font:16px KaikaPixel,sans-serif;z-index:3}
+.drop-pop-banner{position:absolute;left:-30%;right:-30%;top:-28px;text-align:center;font:18px KaikaPixel,sans-serif;text-shadow:2px 2px #172329;white-space:nowrap}

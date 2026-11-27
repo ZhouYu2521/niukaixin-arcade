@@ -1,0 +1,9 @@
+{
+  "workflow": "built-in image_gen",
+  "purpose": "First four original creature card art studies; display preview only",
+  "concept": "concept-sheet-v1.png",
+  "atlas": "first-four-v1.png",
+  "layout": "2x2, normalized artFrame source rectangles in ../creatures.js",
+  "rarities": "Temporary material comparisons, not final balance or drop rates",
+  "editPrompt": "Edit the supplied 2x2 pixel creature sheet into a clean TRANSPARENT sprite atlas for an actual card game. Preserve these exact four original creature identities, poses, body proportions, faces, palettes, square-pixel outlines and pixel shading. Do not redesign. The golden coin beetle stays top-left, triple ivory blade green mantis top-right, blue capacitor gecko bottom-left, pale ice crystal seal bottom-right. Keep equal square quadrants, one complete creature in each, generous clear margins around each, no creature crossing quadrant boundaries. Remove ALL warm cream paper/background, dividing dotted lines, all numbers/labels and any stray background marks; replace them with real alpha transparency. Keep the small gold chips with beetle, green slash accents with mantis, yellow sparks with gecko and ice diamond sparkles with seal as part of each sprite. Keep every silhouette fully inside its own quadrant. No ground, no shadow, no text, no UI, no border, no checkerboard drawn into the artwork. Crisp hard-edged authentic pixel art with no antialiasing, no smooth paint, no blur. This is a sprite asset extraction, with the characters unchanged."
+}

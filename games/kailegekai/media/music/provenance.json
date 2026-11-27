@@ -1,0 +1,20 @@
+[
+  {
+    "name": "intro",
+    "source": "游戏动画开场bgm.m4a",
+    "sourceSha256": "d6de3c203f307305a2cde43393b14e7b92706390c4243a432177c1a44a2a8c4d",
+    "file": "intro.m4a",
+    "sha256": "537cabba374a53d73d83d1b7e98d149dd9c8b57d9a1aea6b9531bac177938f42",
+    "encoding": "AAC-LC, stereo, 48 kHz, 160 kbps",
+    "origin": "用户提供；仅转码，未改动曲目内容"
+  },
+  {
+    "name": "game",
+    "source": "像素寻宝之旅.m4a",
+    "sourceSha256": "d2a4e95f5ea0720b04f529f4fde733b21b4109dccc68be1f80b1742409d2498b",
+    "file": "game.m4a",
+    "sha256": "a466ba7f3fe95064936fc051c4cb1e105d3307653a0577db7df98a54610ac29c",
+    "encoding": "AAC-LC, stereo, 48 kHz, 160 kbps",
+    "origin": "用户提供；仅转码，未改动曲目内容"
+  }
+]

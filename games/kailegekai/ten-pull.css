@@ -1,0 +1,7 @@
+.skill-detail.is-repeatable .talent-progress{display:none}
+.ten-pull-result{grid-column:1/-1;grid-row:5;margin-top:5px;padding:10px 12px;background:#203438;min-width:0;color:#e4ece6}
+.ten-pull-result[hidden]{display:none!important}.ten-pull-result>b{display:block;font-size:14px;font-weight:400;line-height:1.5;color:#f0d18c}
+.ten-pull-loot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px;list-style:none;padding:0;margin:9px 0 0;max-height:150px;overflow:auto;overscroll-behavior:contain}
+.ten-pull-loot li{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}.ten-pull-loot li>span{display:flex;flex-direction:column;min-width:0}
+.ten-pull-loot b{font-size:13px;font-weight:400;line-height:1.4}.ten-pull-loot small{font-size:11px;line-height:1.5;color:#b8caca}.ten-pull-loot strong{font-size:13px;font-weight:400;white-space:nowrap;color:#f0d18c}
+.ten-pull-result>p{font-size:11px;line-height:1.6;color:#b8caca;margin:8px 0 0}
