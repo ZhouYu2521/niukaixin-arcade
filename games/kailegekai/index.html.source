@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <script src="./runtime-profile.js?v=release-83b99e91db6f"></script>
+  <script src="./canvas-recovery.js?v=release-83b99e91db6f"></script>
+  <meta name="theme-color" content="#1f2a2e">
+  <meta name="description" content="挥刀开包，升级工坊，收藏好卡。一个越开越强的增量卡包游戏。">
+  <title>开了个开 · 开包工坊</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css?v=release-83b99e91db6f">
+  <link rel="stylesheet" href="./fx/style.css?v=release-83b99e91db6f">
+  <link rel="stylesheet" href="./fx/card-details.css?v=release-83b99e91db6f">
+  <link rel="stylesheet" href="./fx/card-motion.css?v=release-83b99e91db6f">
+  <link rel="stylesheet" href="./game-ui.css?v=release-83b99e91db6f">
+  <link rel="stylesheet" href="./pages.css?v=release-83b99e91db6f">
+  <link rel="stylesheet" href="./tree-map.css?v=release-83b99e91db6f">
+  <link rel="stylesheet" href="./collection.css?v=release-83b99e91db6f">
+  <link rel="stylesheet" href="./play-pages.css?v=release-83b99e91db6f">
+  <link rel="stylesheet" href="./settlement-sequence.css?v=release-83b99e91db6f">
+  <link rel="stylesheet" href="./round-summary.css?v=release-83b99e91db6f">
+  <link rel="stylesheet" href="./drop-pop.css?v=release-83b99e91db6f">
+  <link rel="stylesheet" href="./portrait.css?v=release-83b99e91db6f">
+  <link rel="stylesheet" href="./launch.css?v=release-83b99e91db6f">
+<link rel="stylesheet" href="./treasure-flight.css?v=release-83b99e91db6f">
+  <link rel="stylesheet" href="./pack-rain.css?v=release-83b99e91db6f">
+  <link rel="stylesheet" href="./ten-pull.css?v=release-83b99e91db6f">
+  <link rel="stylesheet" href="./viewport.css?v=release-83b99e91db6f">
+  <script defer src="./viewport.js?v=release-83b99e91db6f"></script>
+</head>
+<body class="kk-theme portrait-game">
+<div class="app">
+  <header class="header">
+    <nav aria-label="主导航"><button class="nav active" id="arenaNav">开包工坊</button><button class="nav" id="collectionNav">收藏图鉴 <span id="totalBadge">0 / 6</span></button><button class="nav boss-nav" id="bossNav" hidden>特殊关卡</button></nav>
+    <div class="header-end"><span class="local-save" id="saveStatus" hidden></span><button class="icon-button" id="soundBtn" aria-label="开启声音" title="开启声音"><svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5ZM16 9l5 6m0-6-5 6"/></svg></button><button class="icon-button" id="helpBtn" aria-label="玩法说明" title="玩法说明">?</button></div>
+  </header>
+  <main>
+    <div class="page-heading"><div><h1>开包工坊</h1></div><div class="lifetime"><span>累计收获</span><strong id="lifetimePacks">0</strong><span>包</span></div></div>
+    <section class="resource-strip" aria-label="工坊资源">
+      <div class="resource coins"><span>可用金币</span><strong id="coins">0</strong><small id="totalCoins">累计赚取 0</small></div>
+      <div class="resource"><span>每刀伤害</span><strong id="damage">1</strong><small id="damageBonus"></small></div>
+      <div class="resource"><span>刀刃能量</span><strong id="bladeEnergyValue">100 / 100</strong><small id="bladeEnergyHint"></small></div>
+      <button class="resource inventory-resource" id="inventoryBtn"><span>已开卡包 <span>↗</span></span><strong id="openedPacks">0</strong><small id="cardHint"></small></button>
+    </section>
+    <div class="play-layout">
+      <div class="play-column">
+        <section class="arena" id="arena" aria-label="卡包切割游戏区域">
+          <canvas id="game" aria-label="卡包从底部抛起，移动鼠标或手指用刀划开卡包"></canvas>
+          <div class="arena-top"><button class="icon-button" id="pauseBtn" aria-label="暂停工坊" hidden>Ⅱ</button></div>
+          <div class="boss-hud" id="bossHud" hidden><div class="boss-hud-name"><strong id="bossName">小丑炸弹客</strong><span id="bossHealthValue">48 / 48</span></div><div class="boss-timer"><strong id="bossClock">60</strong><span>秒</span></div><div class="boss-health-track"><i id="bossHealthFill"></i></div><div class="boss-score" id="bossScore">已拆 0 枚 · 漏弹 0 枚</div></div>
+          <button class="exit-boss" id="exitBossBtn" hidden>退出挑战 ↗</button>
+          <div class="boss-result" id="bossResult" hidden><p id="bossResultSubtitle"></p><h2 id="bossResultTitle"></h2><p id="bossResultStats"></p><strong id="bossResultReward"></strong><div class="boss-result-actions"><button class="start-button" id="retryBoss">再战一次 <span>↗</span></button><button class="secondary-button" id="backFromBoss">返回工坊</button></div></div>
+          <div class="idle-copy" id="idleCopy"><p class="arena-kicker"></p><h1>开包</h1><p></p></div>
+          <div class="arena-bottom" id="idleBottom"><button class="start-button" id="startBtn">开始开工 <span>↗</span></button><div class="gesture"></div></div>
+          <div class="combo" id="combo" aria-live="polite"></div>
+          <aside class="pack-event-stack" aria-label="当前事件">
+            <div id="packRainBanner" class="pack-event-status pack-rain-banner" hidden><span>卡包雨</span><div class="pack-event-time"><strong id="packRainCountdown">0</strong><small>秒</small></div></div>
+            <div id="goldEventBanner" class="pack-event-status pack-gold-banner" hidden><span>点包成金</span><div class="pack-event-time"><strong id="goldEventCountdown">0</strong><small>秒</small></div></div>
+          </aside>
+          <div class="pack-event-notices">
+            <div id="packRainNotice" class="pack-event-notice pack-rain-notice" role="status" aria-live="polite" aria-atomic="true" hidden><b>卡包雨来袭！</b><p id="packRainNoticeText"></p></div>
+            <div id="goldEventNotice" class="pack-event-notice pack-gold-notice" role="status" aria-live="polite" aria-atomic="true" hidden><b>点包成金！</b><p id="goldEventNoticeText"></p></div>
+          </div><div class="frenzy-banner" id="frenzyBanner" hidden>无限能量 </div>
+          <div class="playing-tip" id="playingTip" hidden></div>
+          <div class="stage-caption"><span id="skillStatus">选择时间、能量、刀法或卡包分支。</span></div>
+          <div class="pause-overlay" id="pauseOverlay" hidden><p></p><h2 id="pauseTitle">工坊已暂停</h2><button class="start-button" id="resumeBtn">继续开工 <span>↗</span></button></div>
+        </section>
+        <section class="blade-charge" aria-label="刀刃充能"><div class="blade-charge-label">刀刃能量</div><div class="blade-charge-track" id="bladeEnergyTrack" role="meter" aria-label="刀刃能量" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i id="bladeEnergyFill"></i></div><p id="bladeEnergyStatus"></p></section>
+        <section class="blade-momentum" aria-label="刀势"><div><span>刀势</span><strong id="energyValue">0 / 20</strong></div><div class="energy-track"><i id="energyFill"></i></div><p id="energyHint"></p></section>
+        <section id="recentDrop" class="reveal-area" aria-label="最近自动开出的收藏卡" hidden></section>
+        <section class="journey" aria-label="区域与卡包阶位"><div class="journey-header"><h2>选择卡包区域</h2><div class="tier-control"><span>卡包阶位</span><button id="tierDown" aria-label="降低卡包阶位">−</button><strong id="tierValue">1</strong><button id="tierUp" aria-label="提高卡包阶位">+</button></div></div><div class="regions" id="regions"></div><p class="journey-note" id="tierHint">每阶增加基础耐久18%、基础金币2%。随时可以调低。</p></section>
+        <section class="boss-portal" aria-label="特殊Boss关卡" hidden><div class="boss-portal-mark" aria-hidden="true"><svg viewBox="0 0 44 44"><path d="m7 15 6-10 9 8L32 5l6 10v21H7Z"/><path d="m13 22 5-2m9 0 5 2M15 29q7 9 14 0"/><circle cx="22" cy="26" r="2"/></svg></div><div><h2>Boss</h2><p></p></div><button id="bossPortalBtn">选择挑战 <span>↗</span></button></section>
+      </div>
+      <aside class="workshop skill-tree" id="skillTree" aria-label="技能树">
+        <div class="workshop-heading"><div><h2>技能树</h2><p></p></div><span id="skillCount">0 / 21</span></div>
+        <div class="tree-legend"><span><i class="learned-dot"></i>已学习</span><span><i class="ready-dot"></i>可学习</span><span><i class="locked-dot"></i>待解锁</span></div>
+        <div class="skill-nodes" id="skillNodes" aria-label="选择技能查看效果与前置条件"></div>
+        <div class="branch-labels"><span>刀法</span><span>刀势</span><span>财运</span></div>
+        <section class="skill-detail" aria-label="所选技能详情"><div class="skill-detail-heading"><h3 id="selectedSkillName">游戏时间</h3><span id="selectedSkillLevel">Lv.0 / 60</span></div><strong id="selectedSkillEffect"></strong><button class="skill-buy" id="learnSkill"><span id="learnLabel">学习 游戏时间</span><strong id="learnCost">6 金币</strong></button><p class="skill-requirements" id="selectedSkillRequirements"></p><p id="selectedSkillDescription"></p><div id="tenPullResult" class="ten-pull-result" role="status" aria-live="polite" hidden></div><div class="skill-budget" id="skillBudget">可用 0 金币</div></section>
+        <button class="warehouse-link" id="viewCollection"><div><span>收藏图鉴</span><small id="warehouseHint">6 种收藏卡等待发现</small></div><span>↗</span></button>
+      </aside>
+    </div>
+    <footer class="footer"><span id="storageFooter"></span><span></span></footer>
+  </main>
+</div>
+<dialog id="bossSelectDialog"><div class="dialog-heading"><div><h2>特殊关卡 · 小丑剧场</h2><p>挥刀拆弹，划开 Boss。漏一枚炸弹，扣 5 秒。</p></div><button class="icon-button close-dialog" aria-label="关闭特殊关卡">×</button></div><div class="boss-stage-grid" id="bossStageGrid"></div><p class="storage-note">使用当前刀伤与刀势，挑战中暂停升级。计时仅在本关生效，后台和主动暂停均停表，退出或失败不扣已有金币。通关奖励的卡包立即自动开启，收藏加成立即生效；再次通关奖励为首通的一半，卡包数量向上取整。</p></dialog>
+<dialog id="collectionDialog">
+  <div class="dialog-heading"><div><h2>收藏图鉴 <small id="collectionTotal">0 张收藏卡</small></h2><p>已发现 <span id="discoveredCount">0 / 6</span>。</p></div><button class="icon-button close-dialog" aria-label="关闭图鉴">×</button></div>
+  <div class="cards-summary" id="cardsSummary"></div><div class="cards-grid" id="cardsGrid"></div>
+  <p class="storage-note" id="storageNote"></p>
+</dialog>
+<dialog id="helpDialog"><div class="dialog-heading"><h2>玩法</h2></div><ol class="how-list"><li><b>开包</b><p>划过卡包造成伤害，血量归零自动打开。</p></li><li><b>能量</b><p>按滑动距离消耗。停手 0.65 秒后充能；低能量时仍可挥刀，伤害为正常的10%。</p></li><li><b>成长</b><p>金币升级技能，重复卡自动升级。</p></li><li><b>Boss</b><p>划开 Boss，拆除炸弹；漏弹每枚扣 5 秒。</p></li></ol><p class="help-foot">空格：暂停 / 继续</p><button class="start-button" id="gotIt">关闭</button></dialog>
+
+<div class="quick-upgrades" id="quickUpgrades" aria-label="快捷升级" hidden><button id="quickSharp"><span id="quickSharpLabel">开锋 · Lv.0</span><strong id="quickSharpCost">6 金币 升级</strong></button><button id="quickTree"><span>技能树</span><strong>打开技能树 ↗</strong></button></div>
+<div id="toast" role="status"></div>
+<script src="./fx/haptics.js?v=release-83b99e91db6f"></script>
+<script src="./fx/impact.js?v=release-83b99e91db6f"></script>
+<script src="./fx/identity.js?v=release-83b99e91db6f"></script><script src="./fx/weapon-fx.js?v=release-83b99e91db6f"></script><script src="./effects.js?v=release-83b99e91db6f"></script><script src="./deck-rules.js?v=release-83b99e91db6f"></script><script src="./progression.js?v=release-83b99e91db6f"></script><script src="./loadout.js?v=release-83b99e91db6f"></script><script src="./fx/pack-surface.js?v=release-83b99e91db6f"></script><script src="./fx/pack-fragment.js?v=release-83b99e91db6f"></script><script src="./fx/background-fragments.js?v=release-83b99e91db6f"></script><script src="./fx/background.js?v=release-83b99e91db6f"></script><script src="./fx/packs.js?v=release-83b99e91db6f"></script><script src="./art.js?v=release-83b99e91db6f"></script><script src="./boss.js?v=release-83b99e91db6f"></script><script src="./boss-art.js?v=release-83b99e91db6f"></script><script src="./game.js?v=release-83b99e91db6f"></script>
+<script src="./fx/config.js?v=release-83b99e91db6f"></script><script src="./fx/card-fragment.js?v=release-83b99e91db6f"></script><script src="./fx/card-material-2d.js?v=release-83b99e91db6f"></script><script src="./fx/card.js?v=release-83b99e91db6f"></script><script src="./fx/engine.js?v=release-83b99e91db6f"></script><script src="./music.js?v=release-83b99e91db6f"></script><script src="./fx/ui.js?v=release-83b99e91db6f"></script><script src="./fx/creatures.js?v=release-83b99e91db6f"></script><script src="./fx/creature-catalog.js?v=release-83b99e91db6f"></script><script src="./fx/shiny-palette-data.js?v=release-83b99e91db6f"></script><script src="./fx/palette-render.js?v=release-83b99e91db6f"></script><script src="./fx/art-frames.js?v=release-83b99e91db6f"></script><script src="./fx/catalog-art.js?v=release-83b99e91db6f"></script><script src="./fx/card-details.js?v=release-83b99e91db6f"></script><script src="./fx/integration.js?v=release-83b99e91db6f"></script>
+<script src="./fx/pixel-effects.js?v=release-83b99e91db6f"></script><script src="./fx/drop-pop.js?v=release-83b99e91db6f"></script><script src="./pages.js?v=release-83b99e91db6f"></script><script src="./fx/treasure-flight.js?v=release-83b99e91db6f"></script><script src="./fx/catalog-gallery.js?v=release-83b99e91db6f"></script>
+<script src="./fx/gallery-motion.js?v=release-83b99e91db6f"></script>
+<script src="./skill-layout.js?v=release-83b99e91db6f"></script>
+<script src="./tree-map.js?v=release-83b99e91db6f"></script>
+<script src="./deck-ui.js?v=release-83b99e91db6f"></script>
+<script src="./launch-config.js?v=release-83b99e91db6f"></script><script src="./launch-effects.js?v=release-83b99e91db6f"></script><script src="./launch.js?v=release-83b99e91db6f"></script>
+<script src="./settlement-sequence.js?v=release-83b99e91db6f"></script>
+<script src="./round-summary.js?v=release-83b99e91db6f"></script>
+</body>
+</html>

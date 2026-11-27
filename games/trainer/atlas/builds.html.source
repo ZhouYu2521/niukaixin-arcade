@@ -1,0 +1,4 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>流派图鉴 · 赌狗训练师</title>
+<script>location.replace('kanto.html?view=builds'+location.hash);</script>
+</head><body><a href="kanto.html?view=builds">打开流派图鉴</a></body></html>

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script>if(!location.hash&&!location.search)location.replace('imprints.html');</script><title>宝可梦特性图鉴</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="button-motion.css"><link rel="stylesheet" href="dex-navigation.css"><script defer src="dex-navigation.js?v=unified-1"></script><link rel="stylesheet" href="interface-relief.css?v=detail-2"><script defer src="button-audio.js"></script></head>
+<body><header class="dex-header" data-dex-page="abilities"></header>
+<main><aside><h2>特性索引</h2><p id="count" class="dex-count" role="status"></p><label class="search"><input id="search" aria-label="搜索特性或宝可梦" placeholder="搜索特性或宝可梦" type="search"></label>
+<div class="selects"><label>收录范围<select id="scope"><option value="kanto">初代151种</option><option value="all">全图鉴及形态</option></select></label><label>设计状态<select id="status"><option value="">全部状态</option><option>沿用</option><option>改造提案</option><option>待讨论</option></select></label></div>
+<nav id="abilitylist" aria-label="特性列表"></nav></aside>
+<section id="abilitydetail"><div class="abilityhero"><small id="code"></small><h1 id="name"></h1><p id="effect"></p></div>
+<section class="adapt"><h2>旧版适配草案</h2><a href="imprints.html">查看现行专属刻印</a><b id="decision"></b><p id="proposal"></p><div id="upgradepanel"><p id="fit"></p><p id="stageinfo" hidden></p><h3 id="axis"></h3><ol id="levels" aria-label="刻印等级与效果"></ol>
+<section id="combos" aria-label="特性联动"></section>
+<details><summary>升级与结算规则（设计稿）</summary><p>首次获得为 Lv.1；吸收相同刻印升一级，最高 Lv.5。满级重复可转化。新刻印占用空槽，槽满时选择替换或转化。</p>
+<p>能力等级：物攻、物防、特攻、特防和速度分别从 0 级开始，各自限制在 −6 至 +6 级。同场升降相加，跨波保留，战斗结算后清零。+1 级为原值的 1.5 倍，−1 级为原值的 2/3；速度影响移动与普攻频率。条件型被动（如晴天下的叶绿素）随条件生效。</p><p>普攻与技能由当前形态决定，招式和刻印产生的命中、状态、天气与回复，都能被符合条件的其他刻印使用。表中数值是该级的最终值；概率最高 100%。按事件结算：先命中，再修正概率，再判定并施加效果；成功施加状态后触发后续响应。持续伤害属于伤害事件，普攻命中属于命中事件。一次触发链中，同一持有者的同一刻印不能自行绕回重触发；仍遵守每次出手、冷却和控制保护限制。</p>
+<p>畏缩使目标短暂停止行动。畏缩、睡眠共享保护：同一目标受控时不能刷新或叠加这两种控制，解除后 1.5 秒内免疫二者。头目的这两种受控时长减半。麻痹降低攻速与移速，定身只限制移动。控制抗性不抵消招式的直接伤害。</p>
+<p>全部数值为首轮试玩草案。依赖天气、树果或状态的刻印，需对应机制开启才能发挥作用。</p></details></div></section>
+<section id="gearPartners" hidden><h2>可联动的携带物</h2><div id="gearList" class="holdergrid"></div></section><h2 class="holdertitle">拥有此特性的宝可梦</h2><div id="holders"></div><footer>初代范围按全国图鉴 #001–151 的基础形态统计，特性取当前图鉴数据。<a href="https://pokeapi.co/">PokéAPI</a></footer></section>
+</main><script src="data.js"></script><script src="forms.js"></script><script src="regional.js"></script><script src="base-profiles.js"></script><script src="imprint-designs.js?v=attack-labels-2"></script><script src="held-designs.js?v=attack-labels-2"></script><script src="item-data.js"></script><script src="abilities.js"></script></body></html>

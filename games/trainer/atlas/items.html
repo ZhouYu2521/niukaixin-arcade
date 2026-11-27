@@ -1,11 +1,9 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>宝可梦道具图鉴</title><script defer src="button-audio.js"></script><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="button-motion.css"><link rel="stylesheet" href="dex-navigation.css"><script defer src="dex-navigation.js?v=unified-1"></script><link rel="stylesheet" href="interface-relief.css?v=detail-2"></head>
-<body><header class="dex-header" data-dex-page="items"></header>
-<main><aside><h2>道具索引</h2><label class="search"><input type="search" id="search" aria-label="搜索道具" placeholder="中文名、英文名或编号"></label>
-<label class="itemfilter">首次登场<select id="generation"><option value="all">全部世代</option></select></label>
-<label class="itemfilter">用途<select id="group"><option value="">全部用途</option></select></label><p id="count" role="status"></p>
-<nav id="catalog" aria-label="道具列表"></nav><div id="pager"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div></aside>
-<section id="itemdetail"><div class="itemhero"><div><small id="serial"></small><h1 id="name"></h1><p id="english"></p></div><div id="art"></div></div>
-<section class="adapt"><h2>原作说明</h2><p id="description"></p><small id="version"></small></section>
-<section id="evolutions"><h2>相关进化</h2><div id="targets" class="holdergrid"></div></section>
-<footer>收录范围为 PokéAPI 道具表。效果随作品而异。<a href="https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv">数据来源</a> · <a href="https://github.com/PokeAPI/sprites">像素素材</a></footer></section></main>
-<script src="data.js"></script><script src="item-data.js"></script><script src="items.js"></script></body></html>
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><title>检查游戏下载</title>
+<script>
+const download = new URL('../../../download.html', location.href);
+download.searchParams.set('game', 'trainer');
+download.searchParams.set('return', location.pathname + location.search + location.hash);
+location.replace(download);
+</script>
+<noscript>请启用 JavaScript 以下载并进入游戏。</noscript></html>

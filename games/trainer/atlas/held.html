@@ -1,13 +1,9 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>宝可梦携带物图鉴</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="button-motion.css"><link rel="stylesheet" href="dex-navigation.css"><script defer src="dex-navigation.js?v=unified-1"></script><link rel="stylesheet" href="interface-relief.css?v=detail-2"><script defer src="button-audio.js"></script></head>
-<body data-catalog="held"><header class="dex-header" data-dex-page="held"></header>
-<main><aside><h2>携带物索引</h2><label class="search"><input type="search" id="search" aria-label="搜索携带物" placeholder="携带物、特性或搭配示例"></label>
-<label class="itemfilter">查看范围<select id="designScope"><option value="slot">初代宝可梦 · 试玩提案</option><option value="all">全部携带物</option></select></label>
-<label class="itemfilter">携带功能首登<select id="generation"><option value="all">全部世代</option></select></label>
-<label class="itemfilter">效果分类<select id="group"><option value="">全部分类</option></select></label><p id="count" role="status"></p>
-<nav id="catalog" aria-label="携带物列表"></nav><div id="pager"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div></aside>
-<div><p class="heldnote">适配对象为全国图鉴 #001–151 的宝可梦。「携带功能首登」指道具在原作中的世代。</p><section id="itemdetail"><div class="itemhero"><div><small id="serial"></small><h1 id="name"></h1><p id="english"></p></div><div id="art"></div></div>
-<section class="adapt" id="slotEquipment" hidden><h2>老虎机效果</h2><b>初代试玩提案</b><p id="equipFit"></p><p id="equipEffect"></p><h3>特性联动</h3><div id="equipLinks"></div><small>一次停轮指整盘结算一次。能力等级在 −6 至 +6 之间，跨波保留，战斗结束归零。消耗品触发后移出携带位。</small></section>
-<section class="adapt"><h2>原作携带效果</h2><p id="description"></p><small id="version"></small></section>
-<section id="evolutions"><h2>相关进化</h2><div id="targets" class="holdergrid"></div></section>
-<footer>收录 PokéAPI 道具表中具有携带效果的条目。效果随作品而异。<a href="https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv">数据来源</a> · <a href="https://github.com/PokeAPI/sprites">像素素材</a></footer></section></div></main>
-<script src="data.js"></script><script src="item-data.js"></script><script src="base-profiles.js"></script><script src="held-designs.js?v=attack-labels-2"></script><script src="held-groups.js"></script><script src="items.js"></script></body></html>
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><title>检查游戏下载</title>
+<script>
+const download = new URL('../../../download.html', location.href);
+download.searchParams.set('game', 'trainer');
+download.searchParams.set('return', location.pathname + location.search + location.hash);
+location.replace(download);
+</script>
+<noscript>请启用 JavaScript 以下载并进入游戏。</noscript></html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>老虎机卡池图鉴 · 赌狗训练师</title><script defer src="button-audio.js"></script>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="dex-navigation.css">
+<link rel="stylesheet" href="grades.css"><link rel="stylesheet" href="pool.css"><link rel="stylesheet" href="button-motion.css">
+<link rel="stylesheet" href="interface-relief.css?v=detail-2"></head><body>
+<header class="dex-header" data-dex-page="pool"></header>
+<main class="pool-book"><div class="pool-title"><h1>老虎机卡池图鉴</h1><p id="pool-count" aria-live="polite"></p></div>
+<div class="pool-controls">
+<div class="pool-modes" aria-label="查看范围"><button id="active-mode" aria-pressed="true">当前转轴</button><button id="type-mode" aria-pressed="false">按属性查</button></div>
+<label><span id="group-label">转轴</span><select id="group"></select></label>
+<label>招募品质<select id="quality"><option value="">全部品质</option></select></label>
+<label class="pool-query">搜索<input id="query" type="search" placeholder="宝可梦名称或编号"></label>
+<label class="baby"><input type="checkbox" id="baby">仅看宝宝（只有普攻）</label>
+</div>
+<div id="pool-list"></div></main>
+<dialog id="recruit-preview" aria-labelledby="recruit-title" data-assets="recruit-art/" data-audio="recruit-art/audio/">
+<div class="recruit-heading"><h2 id="recruit-title"></h2><button type="button" id="close-preview">关闭</button></div>
+<div class="recruit-window" aria-label="中奖连线和森林战场"><div id="board">
+<div class="preview-cabinet"></div><div id="reels"></div><div class="preview-forest"></div><div id="actors"><div data-slot="0"><div class="fighter-face"><div class="pokemon-sprite"></div></div></div></div>
+</div></div>
+<div class="recruit-controls"><span id="recruit-result" role="status"></span><button id="replay-preview" type="button">重新播放</button></div>
+</dialog>
+<script src="data.js"></script><script src="base-profiles.js"></script><script src="grades.js"></script>
+<script src="pool-data.js"></script><script src="dex-navigation.js"></script><script src="pool.js"></script>
+<script src="recruit-preview.js?v=ball-throw-5"></script>
+</body></html>

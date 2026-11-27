@@ -10,7 +10,7 @@ const id = new URL(location.href).searchParams.get('game');
 const game = games.get(id);
 const status = document.querySelector('#status');
 const retry = document.querySelector('#retry');
-const direct = document.querySelector('#direct');
+
 const controller = new AbortController();
 addEventListener('pagehide', () => controller.abort(), {once:true});
 addEventListener('pageshow', e => { if (e.persisted) location.reload(); });
@@ -20,7 +20,15 @@ async function install() {
   if (!game) { status.textContent = '请从游戏库选择游戏'; return; }
   document.querySelector('h1').textContent = game[0];
   document.body.style.setProperty('--art', 'url("' + game[2] + '")');
-  direct.href = './games/' + id + '/' + game[1];
+  const root = new URL('./games/' + id + '/', location.href);
+  const destination = new URL(root.href + game[1]);
+  const requested = new URL(location.href).searchParams.get('return');
+  if (requested?.startsWith('/')) {
+    const target = new URL(requested, location.origin);
+    if (target.origin === root.origin && target.pathname.startsWith(root.pathname)) {
+      destination.href = target.href;
+    }
+  }
   if (!navigator.serviceWorker) throw new Error('此浏览器无法保存游戏资源');
   await navigator.serviceWorker.register('./game-worker.js', {type:'module'});
   await navigator.serviceWorker.ready;
@@ -74,10 +82,10 @@ async function install() {
   document.querySelector('progress').value = 100;
   document.querySelector('#percent').textContent = '100%';
   status.textContent = '下载完成，正在进入游戏';
-  location.replace(direct.href);
+  location.replace(destination.href);
 }
 install().catch(error => {
   controller.abort();
-  status.textContent = error.name === 'QuotaExceededError' ? '设备存储空间不足' : '下载未完成，可重试或直接在线玩';
-  retry.hidden = direct.hidden = false;
+  status.textContent = error.name === 'QuotaExceededError' ? '设备存储空间不足' : '下载未完成，请重试';
+  retry.hidden = false;
 });

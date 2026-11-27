@@ -31,13 +31,17 @@ for game in sorted((root / 'games').iterdir()):
             continue
         path = root / raw.decode()
         name = path.relative_to(game).as_posix()
-        body = path.read_bytes()
+        if path.name.endswith('.html.source'):
+            continue
+        source = path.with_name(path.name + '.source')
+        payload = source if path.suffix == '.html' and source.is_file() else path
+        body = payload.read_bytes()
         size = len(body)
         mime = {'.js': 'text/javascript', '.mjs': 'text/javascript', '.wasm': 'application/wasm'}.get(path.suffix) or mimetypes.guess_type(name)[0] or 'application/octet-stream'
         if size >= 65536:
             digest = hashlib.sha256(body).hexdigest()
             files[name] = [digest, 0, size, mime]
-            batches.append([path.relative_to(root).as_posix(), digest, size])
+            batches.append([payload.relative_to(root).as_posix(), digest, size])
         else:
             files[name] = [None, len(data), size, mime]
             pending.append(files[name])

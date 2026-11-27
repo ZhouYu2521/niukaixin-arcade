@@ -1,16 +1,9 @@
 <!doctype html>
-<html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#070b13"><title>霓虹斩击 · 浪人序章</title><meta name="description" content="浪人序章：42 秒街机风格开场动画与游戏标题入口。"><link rel="stylesheet" href="opening.css"></head>
-<body>
-<main id="app">
- <header class="bar"><a class="wordmark" href="./" aria-label="霓虹斩击开场"><span class="emblem">╱</span>霓虹斩击 <small>NEON SLASH</small></a><span class="edition">浪人序章 <i></i> OPENING FILM</span><a id="skip" class="skip" href="#title">跳过开场 <span>↗</span></a></header>
- <section class="cinema" aria-label="浪人开场动画">
-  <canvas id="film" aria-label="霓虹斩击开场动画，空格暂停，左右键跳转，Enter 进入标题页"></canvas>
-  <div id="loading" role="status"><span>╱</span><b>接入旧城信号</b><small id="load-status">装载浪人原始素材…</small></div>
-  <div id="title-actions" class="title-actions" hidden><button id="start" class="start">开始游戏 <span>→</span></button><button id="title-replay" class="quiet">重播序章 ↺</button></div>
-  <div id="entry" class="entry" hidden><div class="entry-content"><span class="eyebrow">SECTOR 01 / 旧城边缘</span><h1>旧城，等你出刀。</h1><p>浪人已就绪</p><div class="entry-status"><i></i> 正式关卡即将接入</div><button id="back-title">返回标题 <span>↗</span></button></div><span class="entry-foot">NEON SLASH / RONIN</span></div>
- </section>
- <footer class="transport"><button id="play" class="control" aria-label="暂停动画">Ⅱ</button><button id="replay" class="control" aria-label="重播动画">↺</button><span class="time"><b id="current">00:00</b><span>/</span>00:42</span><label class="scrubber"><span class="sr-only">播放进度</span><input id="seek" type="range" min="0" max="42" step="0.01" value="0" aria-label="播放进度"></label><span id="shot-name" class="shot-name">旧城信号</span><button id="sound" class="sound" aria-label="开启声音" aria-pressed="false">♪ <span>开启声音</span></button><button id="fullscreen" class="control" aria-label="全屏观看">⛶</button></footer>
- <div class="underbar"><span>原始浪人素材 <i>·</i> 街机开场演出</span><span>SPACE 暂停 <i> / </i> ← → 定位</span></div>
-</main><script type="module" src="opening.js"></script>
-</body></html>
+<html lang="zh-CN"><meta charset="utf-8"><title>检查游戏下载</title>
+<script>
+const download = new URL('../../../download.html', location.href);
+download.searchParams.set('game', 'neon-slash');
+download.searchParams.set('return', location.pathname + location.search + location.hash);
+location.replace(download);
+</script>
+<noscript>请启用 JavaScript 以下载并进入游戏。</noscript></html>

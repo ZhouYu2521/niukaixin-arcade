@@ -1,4 +1,9 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>流派图鉴 · 赌狗训练师</title>
-<script>location.replace('kanto.html?view=builds'+location.hash);</script>
-</head><body><a href="kanto.html?view=builds">打开流派图鉴</a></body></html>
+<html lang="zh-CN"><meta charset="utf-8"><title>检查游戏下载</title>
+<script>
+const download = new URL('../../../download.html', location.href);
+download.searchParams.set('game', 'trainer');
+download.searchParams.set('return', location.pathname + location.search + location.hash);
+location.replace(download);
+</script>
+<noscript>请启用 JavaScript 以下载并进入游戏。</noscript></html>

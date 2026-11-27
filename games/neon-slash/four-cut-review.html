@@ -1,1 +1,9 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>普攻操作手感 · 游戏内检查</title><style>body{margin:0;background:#0b1420;color:#deeff7;font:15px/1.6 system-ui}main{max-width:1280px;margin:20px auto;padding:0 16px}h1{font-size:24px}p{color:#a0bdcd}button,select{background:#20384d;color:#dfedf9;border:1px solid #4d718b;border-radius:5px;padding:9px 14px;margin:0 9px 10px 0;font:inherit}canvas{width:100%;display:block;background:#101c30}a{color:#8fdaff}#state{color:#99dcff}</style><main><h1>浪人 · 普攻短硬直与走位</h1><p>WASD走位，双击方向或Shift跑步；奔跑可连续换向，松手后短暂减速停下。走路中按J停步普攻，跑步中按J冲刺攻击，L也可冲刺（共用冷却）。首刀更快出手，连按只缓存下一刀、不会加快动作。只随出刀动作轻微前压，方向键不叠加走位；当前一刀挥砍完整播放后，方向输入才会切换走位，短时间内再按J接刀。本页使用正式战斗与渲染模块，不读写战役存档。</p><button id="one" disabled>点按一刀 / J</button><button id="chain" disabled>连续四刀</button><button id="still" disabled>定格第四刀</button><button id="ground" disabled>查看地面蓝光划痕</button><select id="facing" aria-label="角色朝向"><option value="1">向右</option><option value="-1">向左</option></select><select id="speed" aria-label="播放速度"><option value="1">1× 正常</option><option value=".25">0.25× 慢放</option></select><span id="state">加载中…</span><canvas width="1280" height="724" tabindex="0" aria-label="四连击游戏实装画面"></canvas><p><a href="index.html?v=run-coast-15">进入正式战役 →</a></p></main><script type="module" src="four-cut-review.js?v=run-coast-15-basic-speed-30-34-dash-cd-05-37-dash-no-cd-39"></script></html>
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><title>检查游戏下载</title>
+<script>
+const download = new URL('../../download.html', location.href);
+download.searchParams.set('game', 'neon-slash');
+download.searchParams.set('return', location.pathname + location.search + location.hash);
+location.replace(download);
+</script>
+<noscript>请启用 JavaScript 以下载并进入游戏。</noscript></html>

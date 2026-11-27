@@ -1,1 +1,9 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#05091b"><title></title><link rel="stylesheet" href="meteor.css?v=6"><link rel="preload" href="assets/ronin.webp" as="image" fetchpriority="high"><link rel="preload" href="assets/space.webp" as="image"></head><body class="meteor-standalone"><div id="loader" class="meteor-loader"><div class="meteor-stage"><div class="meteor-score" aria-label="当前分数"><span>分数</span><strong id="meteor-score">0</strong></div><canvas id="meteor-canvas" aria-label="陨石斩击，移动鼠标控制浪人，左键攻击"></canvas><div class="meteor-track" role="progressbar" aria-label="资源加载进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="meteor-progress"></i></div><p class="meteor-caption">游戏加载中请稍等</p><button class="meteor-retry" aria-label="重试加载" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg></button></div></div><script type="module">import{loadingGame}from'./loading.js?v=6';loadingGame.begin();</script></body></html>
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><title>检查游戏下载</title>
+<script>
+const download = new URL('../../../download.html', location.href);
+download.searchParams.set('game', 'neon-slash');
+download.searchParams.set('return', location.pathname + location.search + location.hash);
+location.replace(download);
+</script>
+<noscript>请启用 JavaScript 以下载并进入游戏。</noscript></html>

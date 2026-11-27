@@ -1,16 +1,9 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>永久升级 · 赌狗训练师</title>
-<link rel="stylesheet" href="button-motion.css"><link rel="stylesheet" href="upgrade.css">
-<link rel="stylesheet" href="interface-relief.css?v=surface-pass-4"><link rel="stylesheet" href="game-notice.css">
-<div id="upgrade-sky" aria-hidden="true"></div><main id="upgrade" aria-label="永久升级树"></main><div id="upgrade-lights" aria-hidden="true"></div><div id="loading" role="status">正在打开升级树…</div><output id="status" class="game-notice" aria-live="polite"></output>
-<div id="upgrade-text" hidden>
-  <h1 class="upgrade-title">永久升级</h1>
-  <div class="upgrade-wallet"><img src="ui/originite.png" alt="源石"><span id="upgrade-balance"></span></div>
-  <div class="upgrade-hints pointer-hints">
-    <div>升级<kbd>左键</kbd></div>
-    <div>选择 / 移动<kbd>右键</kbd></div>
-    <div>放大 / 缩小<kbd>滚轮</kbd></div>
-  </div>
-  <div class="upgrade-hints touch-hints"><div>升级<kbd>轻点节点</kbd></div><div>移动<kbd>单指拖动</kbd></div></div>
-  <div id="upgrade-tooltip" role="tooltip" hidden></div>
-</div>
-<script defer src="upgrade-effects.js?v=local-upgrade-1"></script><script defer src="upgrade-page.js?v=local-upgrade-1"></script></html>
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><title>检查游戏下载</title>
+<script>
+const download = new URL('../../download.html', location.href);
+download.searchParams.set('game', 'trainer');
+download.searchParams.set('return', location.pathname + location.search + location.hash);
+location.replace(download);
+</script>
+<noscript>请启用 JavaScript 以下载并进入游戏。</noscript></html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>赌狗训练师 · 森林战场</title>
+<link rel="icon" href="../ui/dex.png"><link rel="stylesheet" href="../button-motion.css"><link rel="stylesheet" href="forest.css?v=speed-key-3"><link rel="stylesheet" href="store.css?v=shop-alignment-3"><link rel="stylesheet" href="pokemon-info.css?v=recipient-summary-2"><link rel="stylesheet" href="core-scroll.css?v=core-choice-panel-4"><link rel="stylesheet" href="battle-meter.css?v=report-key-1">
+<link rel="preload" as="image" href="kanto/faint.png?v=defeat-tumble-1"><link rel="preload" as="image" href="forest/recruit/ball.png"><link rel="preload" as="image" href="forest/recruit/line.png"><link rel="preload" as="image" href="forest/recruit/open.png"><link rel="preload" as="image" href="forest/recruit/legendary-beam.png"><link rel="preload" as="image" href="forest/recruit/prism-beam.png"><link rel="preload" as="image" href="forest/recruit/prism-landing.png"><link rel="preload" as="image" href="forest/recruit/prism-sheen.png"><link rel="preload" as="image" href="forest/recruit/legendary-landing.png"><link rel="preload" as="image" href="forest/cabinet.webp"><link rel="preload" as="image" href="forest/arena.webp?v=forest-shade-2">
+<link rel="stylesheet" href="../fate-stones.css?v=stone-pull-1">
+<link rel="stylesheet" href="forest-pause.css?v=reference-menu-1">
+<link rel="stylesheet" href="../pixel-inputs.css"><link rel="stylesheet" href="../card-relief.css"><link rel="stylesheet" href="../interface-relief.css?v=surface-pass-4"><link rel="stylesheet" href="../game-notice.css?v=field-position-2"><link rel="stylesheet" href="field-keys.css"><script defer src="../atlas/button-audio.js"></script></head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<filter id="gold-symbol-outline" x="-12%" y="-12%" width="124%" height="124%" color-interpolation-filters="sRGB">
+  <feMorphology in="SourceAlpha" operator="dilate" radius="4" result="outer"/>
+  <feFlood flood-color="#ffd115"/><feComposite in2="outer" operator="in" result="yellow"/>
+  <feMorphology in="SourceAlpha" operator="dilate" radius="2" result="inner"/>
+  <feFlood flood-color="#ff7a00" flood-opacity=".92"/><feComposite in2="inner" operator="in" result="orange"/>
+  <feMerge><feMergeNode in="yellow"/><feMergeNode in="orange"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter></defs></svg>
+<main id="viewport" aria-label="森林战场"><div id="background-pixels" aria-hidden="true"></div>
+<button id="field-view" type="button" aria-controls="board" aria-pressed="false">放大战场</button>
+<section id="board" aria-label="赌狗训练师战斗界面">
+<div id="arena"></div><div id="field-effects"><div id="field-rain" hidden aria-hidden="true"></div><div id="magic-circle" hidden aria-hidden="true"></div><div id="healing-spring" hidden aria-hidden="true"></div></div><div id="actors"></div><div id="boss-health" hidden role="progressbar" aria-valuemin="0"><span></span></div><div id="wave-strip"></div><div id="readouts"></div><div class="reel-rim" aria-hidden="true"></div><div id="reels" aria-label="三行三列转轴"></div><div id="keys"></div>
+<output id="notice" class="game-notice" role="status"></output>
+</section></main>
+<dialog id="panel" aria-labelledby="panel-title"><header><h1 id="panel-title"></h1><button id="close" aria-label="关闭">×</button></header><div id="panel-body"></div></dialog>
+<script src="../menu-progress.js?v=campaign-maps"></script>
+<script src="background-pixels.js" type="module"></script>
+<script src="kanto/move-film.js"></script><script src="kanto/imprint-sheet-index.js?v=dom-imprints-2"></script><script src="kanto/imprint-sheets.js?v=dom-imprints-2"></script><script src="kanto/sunlight-level.js"></script><script src="kanto/field-rain.js"></script><script src="forest.js?v=field-keys-4" type="module"></script>
+<script type="module" src="../player-controls.js"></script></body></html>

@@ -1,12 +1,9 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>关都专属刻印图鉴</title><script defer src="button-audio.js"></script><link rel="stylesheet" href="style.css?v=prism-1"><link rel="stylesheet" href="button-motion.css"><link rel="stylesheet" href="dex-navigation.css"><script defer src="dex-navigation.js?v=unified-1"></script><link rel="stylesheet" href="interface-relief.css?v=detail-2"></head><body>
-<header class="dex-header" data-dex-page="imprints"></header>
-<main><aside><h2>专属刻印</h2><label class="search"><input id="search" type="search" aria-label="搜索刻印、效果或宝可梦" placeholder="搜索刻印、效果或宝可梦"></label><div class="selects"><label>刻印品质<select id="tier"><option value="">全部品质</option></select></label></div><p id="count" role="status"></p><nav id="abilitylist" aria-label="刻印列表"></nav></aside>
-<section id="abilitydetail"><div class="abilityhero"><small id="grade"></small><h1 id="title"></h1><p id="owner"></p></div>
-<section class="imprint-theater" aria-label="刻印特效预览"><div id="imprint-viewport"><div id="imprint-stage" role="img"></div></div><div class="imprint-controls"><button type="button" id="imprint-play">播放</button><input type="range" id="imprint-time" aria-label="刻印演出进度" min="0" max="1000" value="0"><select id="imprint-level" aria-label="演示刻印等级"><option value="1">Lv.1</option><option value="2">Lv.2</option><option value="3">Lv.3</option><option value="4">Lv.4</option><option value="5">Lv.5</option></select></div><div class="imprint-commentary"><p id="imprint-cue"></p><a id="nest-replay" href="move-art/nest-counter-dom.webp" target="_blank" rel="noopener" hidden>实战录像</a><label><input type="checkbox" id="imprint-captions" checked> 字幕</label></div></section>
-<section class="adapt" id="upgradepanel"><h2>游戏内描述</h2><p id="effect"></p><details><summary>实际效果</summary><p id="full-effect"></p></details><h3 id="axis"></h3><ol id="levels" aria-label="各级最终效果"></ol><p id="inspiration" hidden></p><div id="combos"></div></section>
-<h2>吸收来源</h2><div class="holdergrid" id="sources"></div>
-<details open><summary>继承与升级</summary><p>吸收上述任一形态都能取得同一枚刻印，任意宝可梦可装备。首次获得为 Lv.1，同名重复升一级，最高 Lv.5；槽满可选择替换或转化。</p><p>直线进化沿用本家刻印。伊布和三种关都进化分支分别产出不同刻印；飞腿郎与快拳郎也按分支区分。分支改变的是该形态的产出，先前吸收装备的刻印保留。</p></details>
-<details><summary>战斗判定与品质</summary><p>普通侧重一次自保、补伤或经济；高级能在一场内稳定反复创造收益；稀有可改变队友、敌群或核心招式的打法；传说从入场起或整波持续影响队伍和战场；棱彩在全场效果上增加可反复发动的机制。等级表列出各级最终数值，额外机制在效果中注明。</p><p>默认“自己”指装备者。直接伤害按原招属性与类别结算，刻印独立招式用文中指定的属性和类别。能力等级限制为 −6 至 +6，跨波保留，战斗结束清零。回复以实际生命变化结算。控制统一调用战斗控制保护，免疫不产生成功施加事件。追加伤害可触发符合条件的其他刻印，同一事件链内同一枚刻印不递归触发自身。天气、同名全队光环和同名标记取最高效果。</p></details>
-<footer>关都普通形态 · 战斗设计试玩稿</footer></section></main>
-<script src="data.js"></script><script src="base-profiles.js"></script><script src="grades.js?v=ditto-special-1"></script><script src="family-imprints.js?v=dragon-recruit-grade-1"></script><script src="move-anchors.js"></script><script src="imprint-sheet-index.js?v=dom-imprints-2"></script><script src="imprint-sheets.js?v=dom-imprints-2"></script><script src="sunlight-level.js"></script><script src="field-rain.js"></script><script src="imprint-child.js"></script><script src="poison-visual.js"></script><script src="imprint-player.js?v=dom-imprints-2"></script><script src="imprint-scenes-early.js?v=dom-imprints-2"></script><script src="imprint-scenes-middle.js?v=move-category-1"></script><script src="imprint-scenes-late.js?v=move-category-1"></script><script src="imprints.js?v=move-category-1"></script></body></html>
+<html lang="zh-CN"><meta charset="utf-8"><title>检查游戏下载</title>
+<script>
+const download = new URL('../../../download.html', location.href);
+download.searchParams.set('game', 'trainer');
+download.searchParams.set('return', location.pathname + location.search + location.hash);
+location.replace(download);
+</script>
+<noscript>请启用 JavaScript 以下载并进入游戏。</noscript></html>

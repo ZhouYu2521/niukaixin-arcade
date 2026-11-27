@@ -1,25 +1,9 @@
 <!doctype html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>选择地图 · 赌狗训练师</title>
-<link rel="icon" href="ui/dex.png"><link rel="stylesheet" href="menu-panel.css"><link rel="stylesheet" href="button-motion.css?selection=1"><link rel="stylesheet" href="selection.css?v=3">
-<link rel="stylesheet" href="fate-stones.css">
-<script defer src="menu-progress.js?v=campaign-maps"></script><script type="module" src="selection.js?v=surface-pass-4"></script>
-<link rel="stylesheet" href="selection-prep.css"><link rel="stylesheet" href="pixel-inputs.css"><link rel="stylesheet" href="card-relief.css"><link rel="stylesheet" href="interface-relief.css?v=surface-pass-4"><link rel="stylesheet" href="game-notice.css"><script defer src="atlas/button-audio.js"></script></head>
-<body>
-<main id="selector">
-<button id="return" aria-label="返回主页"><span>返回</span></button>
-<section id="maps" aria-label="选择地图">
-<h1 class="sr">选择地图</h1><div id="cards"></div>
-<button id="page"><span></span></button><output id="pages" aria-label="地图页码" aria-live="polite"></output>
-</section>
-<section id="levels" hidden aria-labelledby="heading">
-<h1 id="heading"></h1><button id="records" aria-label="查看关卡记录"><span>关卡记录</span></button>
-<div class="run-options"><button id="endless" type="button"><span>无尽模式</span></button><button id="ranking" type="button"><span>参考版公共榜</span></button></div><div id="choices"></div><button id="save"><span><b></b><em></em></span></button>
-</section>
-<p id="notice" class="game-notice" role="status"></p>
-</main>
-<dialog class="menu-panel" aria-labelledby="record-title"><header><h2 id="record-title"></h2></header><div id="details"></div><form method="dialog"><button autofocus>返回</button></form></dialog>
-<dialog id="fate-stand" class="fate-panel" aria-labelledby="fate-title"><header><h2 id="fate-title">命运石货架</h2></header><div class="fate-body"></div></dialog>
-<script type="module" src="player-controls.js"></script></body></html>
+<html lang="zh-CN"><meta charset="utf-8"><title>检查游戏下载</title>
+<script>
+const download = new URL('../../download.html', location.href);
+download.searchParams.set('game', 'trainer');
+download.searchParams.set('return', location.pathname + location.search + location.hash);
+location.replace(download);
+</script>
+<noscript>请启用 JavaScript 以下载并进入游戏。</noscript></html>
