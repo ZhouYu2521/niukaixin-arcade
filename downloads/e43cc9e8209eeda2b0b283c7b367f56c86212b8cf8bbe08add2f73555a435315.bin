@@ -1,0 +1,923 @@
+/* The economy is independent of the canvas so purchases, migration and rewards can be verified. */
+(() => {
+  'use strict';
+  // Endgame prices are calibrated against complete rounds of at most 180 seconds.
+  const TEN_PULL_PRICE=300000,HUNDRED_PULL_PRICE=TEN_PULL_PRICE*10,ROUND_LIMIT=180;
+  const FEATURES=Object.freeze({boss:false});
+  const skillEnabled=id=>id!=='boss'||FEATURES.boss;
+  const PACKS = [
+    { name: '森林秘境', rarity: '基础', hp: 3, reward: 3, color: '#c6e58a', dark: '#354d29', label: 'FOREST ARCHIVE' },
+    { name: '深海回响', rarity: '稀有', hp: 14, reward: 4, color: '#a9cce3', dark: '#294957', label: 'DEEP BLUE' },
+    { name: '日曜传说', rarity: '传说', hp: 70, reward: 6, color: '#efc17d', dark: '#6c492c', label: 'SOLAR LEGEND' }
+  ];
+  const REGIONS = [
+    { name: '林间工坊', subtitle: '从第一刀开始', threshold: 0, type: 0 },
+    { name: '深海遗迹', subtitle: '更厚的封印，更丰厚的回报', threshold: 160, type: 1 },
+    { name: '日曜神殿', subtitle: '向传说挥刀', threshold: 3200, type: 2 }
+  ];
+  const LEGACY_SKILLS = [
+    { id: 'sharp', name: '开锋', description: '一切刀法的起点。提升每次划击的基础伤害。', base: 6, growth: 1.42, max: 100, icon: 'blade', row: 0, col: 1, requires: [] },
+    { id: 'heavy', name: '重斩', description: '每级让刀伤再提高 18%，乘算生效。', base: 24, growth: 1.65, max: 30, icon: 'heavy', row: 1, col: 0, requires: [['sharp', 2]] },
+    { id: 'focus', name: '蓄势', description: '每级减少 1 点爆发所需刀势，最多减少 8 点。', base: 18, growth: 1.7, max: 8, icon: 'focus', row: 1, col: 1, requires: [['sharp', 1]] },
+    { id: 'value', name: '寻宝', description: '每级让卡包金币收益提高 20%，乘算生效。', base: 14, growth: 1.5, max: 100, icon: 'coin', row: 1, col: 2, requires: [['sharp', 1]] },
+    { id: 'cleave', name: '横扫', description: '划中卡包时，对附近 140 像素内的卡包造成每级 12% 的溅射伤害。', base: 90, growth: 2, max: 5, icon: 'cleave', row: 2, col: 0, requires: [['heavy', 2]] },
+    { id: 'fervor', name: '狂热', description: '每级延长刀势爆发 0.6 秒。', base: 90, growth: 1.8, max: 10, icon: 'sun', row: 2, col: 1, requires: [['focus', 2]] },
+    { id: 'supply', name: '抛包术', description: '加快卡包上抛，让一刀划过更多目标。', base: 18, growth: 1.6, max: 30, icon: 'supply', row: 2, col: 2, requires: [['value', 1]] },
+    { id: 'execute', name: '斩尽', description: '划击或溅射后，剩余血量低于每级 4% 时直接击破，最多 20%。', base: 420, growth: 2.2, max: 5, icon: 'blade', row: 3, col: 0, requires: [['cleave', 1]] },
+    { id: 'burst', name: '破极', description: '每级增加 0.3 倍刀势爆发伤害。', base: 400, growth: 1.85, max: 10, icon: 'burst', row: 3, col: 1, requires: [['fervor', 2]] },
+    { id: 'fortune', name: '连金', description: '连续击破时，每级额外获得 10% 金币。', base: 240, growth: 1.8, max: 20, icon: 'orbit', row: 3, col: 2, requires: [['supply', 2]] }
+  ];
+  const PREVIOUS_BALANCE={supply:{base:18,growth:1.55,max:40},range:{base:24,growth:1.6,max:20},spirit:{base:30,growth:1.65,max:30},infinite:{base:60,growth:1.7,max:20},boss:{base:150,growth:1.8,max:20}};
+  const SKILLS = [
+    {"id":"time","name":"游戏时间","description":"每级增加 1.5 秒，满级基础时长 150 秒；加时后每局最多 180 秒，下局生效。","base":6,"growth":1.4,"max":60,"icon":"focus","row":0,"col":0,"requires":[]},
+    {"id":"capacity","name":"能量上限","description":"每级增加 20 点能量上限。","base":12,"growth":1.5,"max":20,"icon":"focus","row":0,"col":1,"requires":[["time",1]]},
+    {"id":"recharge","name":"能量恢复速度","description":"每级增加每秒 5 点恢复速度。","base":18,"growth":1.55,"max":20,"icon":"focus","row":0,"col":2,"requires":[["capacity",1]]},
+    {"id":"infinite","name":"无限能量持续时间","description":"每级延长无限能量 1 秒，需先解锁无限能量模式。","base":40,"growth":1.6,"max":10,"icon":"burst","row":0,"col":3,"requires":[["infiniteUnlock",1]]},
+    {"id":"value","name":"卡包的价值","description":"首级金币价值提升20%，后续平缓成长，满级为3倍。","base":14,"growth":1.5,"max":100,"icon":"coin","row":0,"col":4,"requires":[["time",1]]},
+    {"id":"tenPull","drawCount":10,"name":"10连抽","description":"可无限重复购买，每次必得 10 张随机卡，立即入库。品质随当前阶位、卡包天赋与幸运变化。终局金币兑换，固定价格，不随购买次数涨价。重复卡按现有合成与兑换规则处理。","base":TEN_PULL_PRICE,"growth":1,"max":1000000000000,"repeatable":true,"icon":"sun","row":5,"col":6,"requires":[["goldEvent",5]]},
+    {"id":"hundredPull","drawCount":100,"name":"100连抽","description":"可无限重复购买，每次必得 100 张随机卡，立即入库并打开结算页。价格为十连抽的 10 倍，不随购买次数涨价；品质与重复卡处理沿用现有规则。","base":HUNDRED_PULL_PRICE,"growth":1,"max":1000000000000,"repeatable":true,"icon":"sun","row":6,"col":6,"requires":[["tenPull",1]]},
+    {"id":"goldEvent","name":"点包成金","description":"每 8 秒判定一次，20%～60% 概率触发，持续 6 秒。场上与期间新出的卡包变为闪光金包，金币提高至 2.4～4 倍；未出精灵卡时，高额珠宝档由 3% 提升至 15%～35%。金包保留加成直到打开。","base":180,"growth":1.8,"max":5,"icon":"coin","row":4,"col":5,"requires":[["value",3]]},
+    {"id":"spirit","name":"开出精灵卡概率","description":"按卡包档位计算，每级增加 15% 基础出卡率加成；基础部分上限 10%，幸运另计。新手也正常抽卡，未抽中才累计保底。","base":24,"growth":1.4,"max":12,"icon":"sun","row":1,"col":0,"requires":[["value",2]]},
+    {"id":"sharp","name":"刀的伤害","description":"提高基础刀伤，收藏加成继续生效。","base":6,"growth":1.42,"max":100,"icon":"blade","row":1,"col":1,"requires":[["time",1]]},
+    {"id":"range","name":"刀的范围","description":"每级增加游戏区域短边 1% 的刀口半径。","base":18,"growth":1.6,"max":10,"icon":"cleave","row":1,"col":2,"requires":[["sharp",2]]},
+    {"id":"supply","name":"发卡包的速度","description":"每级额外增加每秒 0.6 次发包，首级约 0.84 秒一次，满级约 0.15 秒一次。","base":18,"growth":1.65,"max":10,"icon":"supply","row":1,"col":3,"requires":[["time",1]]},
+    {"id":"packBurst","name":"多包连发","description":"每次发包独立判定，每级增加 8 个百分点，最高 80%。首级触发时连发 2 包，随等级增加，9 级起固定连发 10 包。","base":45,"growth":1.5,"max":10,"icon":"supply","row":2,"col":5,"requires":[["supply",2]]},
+    {"id":"packRain","name":"卡包雨","description":"每 5 秒判定一次，首级 20% 概率触发，之后每级增加 10 个百分点，最高 60%。持续 4 秒从上方密集落包，每阵最多投放 240～400 包，受同屏空位限制。","base":150,"growth":1.8,"max":5,"icon":"supply","row":3,"col":5,"requires":[["packBurst",3]]},
+    {"id":"boss","name":"出现Boss的概率","description":"每级增加 1 个百分点，上限 10%，每局最多一次。","base":60,"growth":1.65,"max":10,"icon":"heavy","row":1,"col":4,"requires":[["supply",2],["sharp",2]]},
+    {"id":"pack2","name":"2级卡包出现概率","description":"每级增加 4 个百分点，上限 40%。","base":30,"growth":1.5,"max":10,"icon":"supply","row":2,"col":0,"requires":[["supply",1]]},
+    {"id":"pack3","name":"3级卡包出现概率","description":"每级增加 2.5 个百分点，上限 25%。","base":90,"growth":1.6,"max":10,"icon":"supply","row":2,"col":1,"requires":[["pack2",2]]},
+    {"id":"pack4","name":"4级卡包出现概率","description":"每级增加 1.5 个百分点，上限 15%。","base":240,"growth":1.7,"max":10,"icon":"sun","row":2,"col":2,"requires":[["pack3",2]]},
+    {"id":"pack5","name":"5级卡包出现概率","description":"每级增加 1 个百分点，上限 10%。","base":600,"growth":1.8,"max":10,"icon":"sun","row":2,"col":3,"requires":[["pack4",2],["spirit",2]]},
+    {"id":"fallSlow","name":"卡包速度减慢","description":"每级降低基础下落速度 10 个百分点，上限 60%。","base":25,"growth":1.65,"max":6,"icon":"focus","row":2,"col":4,"requires":[["supply",1]]},
+    {"id":"cardGain","name":"多卡开包","description":"学习后，成功出卡时有概率开出多张。每级概率增加 5 个百分点；张数上限随等级增加，单包最多 5 张。触发时随机开出 2 张到当前上限。","base":50,"growth":1.65,"max":10,"icon":"supply","row":3,"col":0,"requires":[["value",1]]},
+    {"id":"shinyUnlock","name":"出现异色精灵","description":"解锁游戏中的异色精灵，初始出现概率 1%。","base":100,"growth":1,"max":1,"icon":"sun","row":3,"col":1,"requires":[["spirit",1]]},
+    {"id":"shinyChance","name":"异色精灵概率提升","description":"解锁异色后，每级增加 1 个百分点，上限 10%。","base":120,"growth":1.7,"max":9,"icon":"sun","row":3,"col":2,"requires":[["shinyUnlock",1]]},
+    {"id":"luck","name":"幸运值提升","description":"每级增加 1 点幸运：出卡率增加 0.1 个百分点，并提高高品质权重。","base":80,"growth":1.6,"max":20,"icon":"orbit","row":3,"col":3,"requires":[["cardGain",1]]},
+    {"id":"infiniteUnlock","name":"解锁无限能量","description":"积满 20 点刀势触发无限能量，初始持续 2 秒。","base":60,"growth":1,"max":1,"icon":"burst","row":3,"col":4,"requires":[["capacity",2],["recharge",2]]},
+    {"id":"experience","name":"卡牌战斗经验提升","description":"战斗获得卡牌时，每级增加 10% 成长经验，不改变持有数量。","base":80,"growth":1.6,"max":20,"icon":"focus","row":4,"col":0,"requires":[["cardGain",1]]}
+  ];
+  const CARDS = [
+    { name: '萌芽之刃', type: 0, effect: 'damage', step: .12, description: '刀伤', symbol: 'blade' },
+    { name: '林间宝藏', type: 0, effect: 'gold', step: .08, description: '金币收益', symbol: 'coin' },
+    { name: '潮汐飞刃', type: 1, effect: 'damage', step: .15, description: '刀伤', symbol: 'cleave' },
+    { name: '深海秘藏', type: 1, effect: 'gold', step: .14, description: '金币收益', symbol: 'orbit' },
+    { name: '日曜锋芒', type: 2, effect: 'damage', step: .25, description: '刀伤', symbol: 'sun' },
+    { name: '永动之环', type: 2, effect: 'energyGain', step: .15, description: '刀势积攒', symbol: 'orbit' }
+  ];
+  const QUALITIES=Object.freeze([
+    {name:'普通',color:'#a9b9bd',chance:.6},{name:'罕见',color:'#74caa0',chance:.25},
+    {name:'稀有',color:'#83bddf',chance:.1},{name:'史诗',color:'#d09dbf',chance:.035},
+    {name:'传说',color:'#edc36f',chance:.013},{name:'远古',color:'#ed9b8b',chance:.002}
+  ].map(q=>Object.freeze(q)));
+  function qualityRow(s,index){
+    const total=integer(s.cards?.[index]),raw=s.cardQualitySchema===1?s.cardQualities?.[index]:null,row=QUALITIES.map((_,q)=>integer(raw?.[q]));
+    let left=total;for(let q=0;q<row.length;q++){row[q]=Math.min(row[q],left);left-=row[q];}
+    // Old cards already had a material (0..5); keep it instead of duplicating ownership.
+    row[Math.min(5,index)]+=left;return row;
+  }
+  const SHINY_CHANCE=.01;
+  function shinyRow(s,index){const row=qualityRow(s,index);return row.map((count,q)=>Math.min(count,integer(s.cardShinyCounts?.[index]?.[q])));}
+  function variantRow(s,index,shiny=false){const row=qualityRow(s,index),colors=shinyRow(s,index);return shiny?colors:row.map((n,q)=>n-colors[q]);}
+  function collectionEntry(s,index,shiny=false){
+    const row=variantRow(s,index,shiny);let quality=0;
+    for(let q=row.length-1;q>=0;q--)if(row[q]>0){quality=q;break;}
+    return {quality,count:row[quality],total:integer(s.cards?.[index]),isNew:row.some((_,q)=>isCardNew(s,index,q,shiny))};
+  }
+  function variantKey(index,quality,shiny=false){return Number.isInteger(index)&&index>=0&&index<CARDS.length&&Number.isInteger(quality)&&quality>=0&&quality<QUALITIES.length?index+':'+quality+':'+(shiny?'1':'0'):null;}
+  function isCardNew(s,index,quality,shiny=false){const key=variantKey(index,quality,shiny);return key!==null&&variantRow(s,index,shiny)[quality]>0&&s.newCards?.[key]===true;}
+  function newCardEntries(s){const entries=[];for(let i=0;i<CARDS.length;i++)for(let q=0;q<QUALITIES.length;q++)for(const shiny of [false,true])if(isCardNew(s,i,q,shiny))entries.push({index:i,quality:q,shiny});return entries;}
+  function markCardSeen(s,index,quality,shiny=false){if(!isCardNew(s,index,quality,shiny))return false;delete s.newCards[variantKey(index,quality,shiny)];return true;}
+  function syncNewCards(s,raw){s.newCards={};if(!raw||typeof raw!=='object'||Array.isArray(raw))return;for(let i=0;i<CARDS.length;i++)for(let q=0;q<QUALITIES.length;q++)for(const shiny of [false,true]){const key=variantKey(i,q,shiny);if(raw[key]===true&&variantRow(s,i,shiny)[q]>0)s.newCards[key]=true;}}
+  function syncQualities(s){s.cardQualities=CARDS.map((_,i)=>qualityRow(s,i));s.cardQualitySchema=1;s.cardShinyCounts=CARDS.map((_,i)=>shinyRow(s,i));}
+  function shinyCopies(count,random,chance=SHINY_CHANCE){if(chance<=0)return 0;if(count<=4096){let n=0;for(let k=0;k<count;k++)if(random()<chance)n++;return n;}const z=Math.sqrt(-2*Math.log(Math.max(Number.EPSILON,random())))*Math.cos(2*Math.PI*random());return Math.max(0,Math.min(count,Math.round(count*chance+Math.sqrt(count*chance*(1-chance))*z)));}
+
+  function sampleQuality(random=Math.random){let roll=Math.max(0,Math.min(.999999999,Number(random())||0));for(let q=0;q<QUALITIES.length;q++){roll-=QUALITIES[q].chance;if(roll<0)return q;}return 5;}
+  function distributeQualities(count,random){
+    const row=QUALITIES.map(()=>0);if(count<=4096){for(let n=0;n<count;n++)row[sampleQuality(random)]++;return row;}
+    let left=count,probability=1;for(let q=0;q<5;q++){const chance=QUALITIES[q].chance/probability,u=Math.max(Number.EPSILON,random()),v=random(),z=Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v);row[q]=Math.max(0,Math.min(left,Math.round(left*chance+Math.sqrt(left*chance*(1-chance))*z)));left-=row[q];probability-=QUALITIES[q].chance;}row[5]=left;return row;
+  }
+  const BLADE = Object.freeze({ capacity: 100, costPerUnit: 20, rechargePerSecond: 25, rechargeDelay: .65, restartAt: 30 });
+  const bladeTravel = (dx, dy, width, height) =>
+    [dx, dy, width, height].every(Number.isFinite) && width > 0 && height > 0 ? Math.hypot(dx / width, dy / height) : 0;
+  const freshBlade = (capacity=BLADE.capacity) => ({ energy: capacity, exhausted: false, idle: 0 });
+  function spendBlade(blade, distance, infinite=false) {
+    if(infinite&&Number.isFinite(distance)&&distance>0)return 1;
+    if (!Number.isFinite(distance) || distance <= 0) return 0;
+    // Return damage strength; low energy never shortens or blocks the blade path.
+    const needed = distance * BLADE.costPerUnit, strength = blade.exhausted || blade.energy + 1e-8 < needed ? .1 : 1;
+    blade.energy = Math.max(0, blade.energy - needed); blade.idle = 0;
+    if (blade.energy <= 1e-8) { blade.energy = 0; blade.exhausted = true; }
+    return strength;
+  }
+  function rechargeBlade(blade, seconds, capacity=BLADE.capacity, rate=BLADE.rechargePerSecond) {
+    if (!Number.isFinite(seconds) || seconds <= 0) return;
+    const previous = blade.idle; blade.idle += seconds;
+    const charging = Math.max(0, blade.idle - BLADE.rechargeDelay) - Math.max(0, previous - BLADE.rechargeDelay);
+    blade.energy = Math.min(capacity, blade.energy + charging * rate);
+    if (blade.exhausted && blade.energy >= BLADE.restartAt) blade.exhausted = false;
+  }
+  const SAVE_KEY = 'pack-slasher.incremental.v2', LEGACY_KEY = 'pack-slasher.collection.v1';
+  const MAX_COUNT = 1e12, MAX_MONEY = 1e12, ROUND_BONUS_LIMIT=30;
+  const integer = (n, fallback = 0, max = MAX_COUNT) => Number.isSafeInteger(n) && n >= 0 ? Math.min(n, max) : fallback;
+  const number = (n, fallback = 0) => typeof n === 'number' && Number.isFinite(n) && n >= 0 ? Math.min(n, MAX_MONEY) : fallback;
+  const sum = items => items.reduce((a, b) => a + b, 0);
+  const emptyRunHarvest=()=>({coins:0,qualities:QUALITIES.map(()=>0),loot:[],progress:{},opened:0,hits:0,bestCombo:0,seconds:0,completed:false,presented:false,tracking:1});
+  const validRunCard=id=>globalThis.PackDeckRules?PackDeckRules.CARDS.some(c=>c.id===id):/^legacy-[0-5]$/.test(id||'');
+  function cleanRunHarvest(raw){
+    const result={...emptyRunHarvest(),coins:number(raw?.coins),qualities:QUALITIES.map((_,q)=>integer(raw?.qualities?.[q])),opened:integer(raw?.opened),hits:integer(raw?.hits),bestCombo:integer(raw?.bestCombo),seconds:Math.min(86400,number(raw?.seconds)),completed:raw?.completed===true,presented:raw?.presented===true,tracking:raw?.tracking===1?1:0};
+    const left=[...result.qualities];
+    for(const row of Array.isArray(raw?.loot)?raw.loot.slice(0,528):[]){if(!validRunCard(row?.id)||!Number.isInteger(row.quality)||!QUALITIES[row.quality])continue;const count=Math.min(integer(row.count),left[row.quality]);if(!count)continue;left[row.quality]-=count;const shiny=row.shiny===true,old=result.loot.find(v=>v.id===row.id&&v.quality===row.quality&&v.shiny===shiny),flags=typeof row.newCard==='boolean'&&typeof row.evolved==='boolean'?{newCard:row.newCard,evolved:row.evolved}:{};if(old){old.count+=count;if('newCard'in flags){old.newCard=old.newCard===true||flags.newCard;old.evolved=old.evolved===true||flags.evolved;}}else result.loot.push({id:row.id,quality:row.quality,shiny,count,...flags});}
+    for(const [id,v]of Object.entries(raw?.progress||{}).slice(0,44))if(validRunCard(id)&&Number.isInteger(v?.before)&&Number.isInteger(v?.after)&&v.before>=0&&v.before<=27&&v.after>=v.before&&v.after<=27)result.progress[id]={before:v.before,after:v.after};
+    return result;
+  }
+  function cleanCardPurchase(raw){
+    const skill=SKILLS.find(s=>s.repeatable&&s.id===raw?.skillId);
+    if(!skill||raw.count!==skill.drawCount||!integer(raw.serial)||!number(raw.spent))return null;
+    const h=cleanRunHarvest(raw);
+    if(sum(h.qualities)!==raw.count||sum(h.loot.map(v=>v.count))!==raw.count)return null;
+    return {...h,kind:'purchase',serial:integer(raw.serial),skillId:skill.id,count:skill.drawCount,spent:number(raw.spent),completed:true,presented:raw.presented===true,dismissed:raw.dismissed===true,tracking:0};
+  }
+  function recordRunGold(s,amount){if(!Number.isFinite(amount)||amount<=0)return;s.runHarvest??=emptyRunHarvest();s.runHarvest.coins=Math.min(MAX_MONEY,s.runHarvest.coins+amount);}
+  function recordRunCards(s,quality,count){if(!Number.isInteger(quality)||!QUALITIES[quality]||!Number.isSafeInteger(count)||count<=0)return;s.runHarvest??=emptyRunHarvest();s.runHarvest.qualities[quality]=Math.min(MAX_COUNT,s.runHarvest.qualities[quality]+count);}
+  function recordRunLoot(s,id,quality,shiny,count){
+    if(!validRunCard(id)||!Number.isInteger(quality)||!QUALITIES[quality]||!Number.isSafeInteger(count)||count<=0)return;
+    s.runHarvest??=emptyRunHarvest();const rows=s.runHarvest.loot??=[],old=rows.find(v=>v.id===id&&v.quality===quality&&v.shiny===!!shiny);
+    if(old)old.count=Math.min(MAX_COUNT,old.count+count);else rows.push({id,quality,shiny:!!shiny,count:Math.min(MAX_COUNT,count)});
+  }
+
+  function recordRunProgress(s,id,before,after){if(!validRunCard(id)||!Number.isInteger(before)||!Number.isInteger(after)||before<0||after<before||after>27)return;s.runHarvest??=emptyRunHarvest();const rows=s.runHarvest.progress??={};if(rows[id])rows[id].after=Math.max(rows[id].after,after);else rows[id]={before,after};}
+  function recordRunPresentation(s,id,quality,shiny,newCard,evolved){const row=s.runHarvest?.loot?.find(v=>v.id===id&&v.quality===quality&&v.shiny===!!shiny);if(!row)return;row.newCard=row.newCard===true||newCard===true;row.evolved=row.evolved===true||evolved===true;}
+  function runRevealRows(h){
+    const loot=h?.loot||[],fresh=new Map(),evolutions=new Map(),form=level=>Math.min(2,Math.max(0,PackEffects.stageOf(Math.max(1,level))-1));
+    const flags=row=>{const p=h.progress?.[row.id],tracked=typeof row.newCard==='boolean';return{isNew:tracked?row.newCard:p?.before===0,evolved:tracked?row.evolved:p&&form(p.after)>form(p.before)};};
+    const newVariants=new Set(loot.filter(row=>flags(row).isNew).map(row=>row.id+':'+Number(row.shiny))),better=(a,b)=>!a||b.quality>a.quality||b.quality===a.quality&&b.shiny&&!a.shiny;
+    for(const row of loot){const key=row.id+':'+Number(row.shiny);if(newVariants.has(key)){if(better(fresh.get(key),row))fresh.set(key,row);}else if(flags(row).evolved&&better(evolutions.get(row.id),row))evolutions.set(row.id,row);}
+    const rows=[...fresh.values()];for(const [id,row]of evolutions)if(!rows.some(v=>v.id===id))rows.push(row);return rows;
+  }
+
+  const integerFormat=new Intl.NumberFormat('en-US',{maximumFractionDigits:0}),decimalFormat=new Intl.NumberFormat('en-US',{maximumFractionDigits:1}),formatUnits=[['T',1e12],['B',1e9],['M',1e6],['K',1e3]];
+  const format = n => {
+    if (!Number.isFinite(n)) return '—';
+    if (n >= 1e15) return n.toExponential(2).replace('e+', 'e');
+    for (const [unit, divisor] of formatUnits) if (n >= divisor) return (n / divisor).toFixed(n / divisor >= 100 ? 0 : 1).replace(/\.0$/, '') + unit;
+    return (n<10&&!Number.isInteger(n)?decimalFormat:integerFormat).format(Math.max(0,n));
+  };
+  function fresh(now = Date.now()) {
+    return { version: 11, economyVersion:2, tuningRevision:1, tuningRefund:0, roundBonusTime:0, roundBaseDuration:0, runHarvest:emptyRunHarvest(), cardPurchase:null, talentSchema:1, infiniteLegacyBonus:0, cardExperience:CARDS.map(()=>0), cardNewSchema:1, newCards:{}, cardShinyCounts:CARDS.map(()=>QUALITIES.map(()=>0)), cardQualitySchema:1, cardQualities:CARDS.map(()=>QUALITIES.map(()=>0)), skillSchema: 2, balanceVersion: 2, balanceRefund: 0, roundBossSpawned: false, roundRemaining: 0, roundActive: false, respecRefund: 0, coins: 0, totalCoins: 0, skills: Object.fromEntries(SKILLS.map(skill => [skill.id, 0])), refundedCoins: 0, bosses: {}, region: 0, tier: 1, packs: [0, 0, 0], cards: [0, 0, 0, 0, 0, 0], stats: { collected: 0, opened: 0, hits: 0, bestCombo: 0, seconds: 0 }, started: false, running: false, savedAt: now };
+  }
+  function restore(raw, legacy, now = Date.now()) {
+    const s = fresh(now);
+    if ([2,3,4,5,6,7,8,9,10,11].includes(raw?.version)) {
+      s.coins = number(raw.coins); s.totalCoins = Math.max(s.coins, number(raw.totalCoins));s.runHarvest=cleanRunHarvest(raw.runHarvest);s.cardPurchase=cleanCardPurchase(raw.cardPurchase);
+      if(raw.skillSchema===2){
+        for(const skill of SKILLS)s.skills[skill.id]=integer(raw.skills?.[skill.id],0,skill.max);
+        if(raw.balanceVersion!==2){
+          let excess=0;for(const [id,old]of Object.entries(PREVIOUS_BALANCE)){const owned=integer(raw.skills?.[id],0,old.max),limit=SKILLS.find(skill=>skill.id===id).max;for(let i=limit;i<owned;i++)excess+=Math.ceil(old.base*Math.pow(old.growth,i));}
+          s.balanceRefund=Math.min(excess,Math.max(0,s.totalCoins-s.coins));s.coins+=s.balanceRefund;
+        }
+      }else{
+        let spent=0;for(const skill of LEGACY_SKILLS){const level=integer((raw.version===2?raw.upgrades:raw.skills)?.[skill.id],0,skill.max);for(let i=0;i<level;i++)spent+=Math.ceil(skill.base*Math.pow(skill.growth,i));}
+        s.respecRefund=Math.min(spent,Math.max(0,s.totalCoins-s.coins));s.coins+=s.respecRefund;
+      }
+      s.tuningRevision=Math.max(1,integer(raw.tuningRevision));
+      if(raw.skillSchema===2&&integer(raw.tuningRevision)<1){
+        let difference=0;const paidLevels=integer(raw.skills?.spirit,0,12);
+        for(let lv=0;lv<paidLevels;lv++)difference+=Math.ceil(24*1.5**lv)-Math.ceil(24*1.4**lv);
+        s.tuningRefund=Math.min(difference,Math.max(0,s.totalCoins-s.coins));s.coins+=s.tuningRefund;
+      }
+      s.roundBossSpawned=raw.roundBossSpawned===true;s.roundRemaining=Math.min(MAX_COUNT,number(raw.roundRemaining));s.roundActive=raw.roundActive===true&&s.roundRemaining>0;
+      s.roundBaseDuration=Number.isFinite(raw.roundBaseDuration)&&raw.roundBaseDuration>0?Math.min(150,raw.roundBaseDuration):60+1.5*s.skills.time;
+      const oldBonus=Math.max(0,s.roundRemaining+s.runHarvest.seconds-s.roundBaseDuration);
+      s.roundBonusTime=Math.min(ROUND_BONUS_LIMIT,number(raw.roundBonusTime,oldBonus));
+      if(raw.runHarvest&&raw.runHarvest.completed===undefined&&raw.started===true&&raw.running!==true&&raw.roundActive===false&&raw.roundRemaining===0)s.runHarvest.completed=true;
+      if (raw.version === 2) {
+        const removedLevels = integer(raw.upgrades?.auto, 0, 100);
+        let spent = 0;
+        for (let i = 0; i < removedLevels; i++) spent += Math.ceil(24 * Math.pow(1.65, i));
+        s.refundedCoins = Math.min(spent, Math.max(0, s.totalCoins - s.coins));
+        s.coins += s.refundedCoins;
+        // Old upgrades had no dependencies; connect owned nodes without taking levels away.
+        if (s.skills.supply > 0) s.skills.value = Math.max(1, s.skills.value);
+        if (s.skills.value > 0) s.skills.sharp = Math.max(1, s.skills.sharp);
+      }
+      const migratedTalents=raw.talentSchema!==1||raw.version<11;
+      s.infiniteLegacyBonus=migratedTalents&&s.skills.infinite>0?1:integer(raw.infiniteLegacyBonus,0,1);
+      if(migratedTalents&&s.skills.infinite>0)s.skills.infiniteUnlock=1;
+      // The requested display order is not topological; normalize until every owned dependency exists.
+      for(let pass=0;pass<SKILLS.length;pass++){let changed=false;for(const skill of SKILLS)if(!skill.repeatable&&s.skills[skill.id]>0)for(const [id,required]of skill.requires)if(s.skills[id]<required){s.skills[id]=required;changed=true;}if(!changed)break;}
+      if (Array.isArray(raw.packs)) s.packs = s.packs.map((_, i) => integer(raw.packs[i]));
+      if (Array.isArray(raw.cards)) s.cards = s.cards.map((_, i) => integer(raw.cards[i]));
+      s.cardExperience=CARDS.map((_,i)=>Math.max(s.cards[i],Math.min(MAX_COUNT*3,number(raw.cardExperience?.[i]))));
+      s.cardQualitySchema=raw.cardQualitySchema===1?1:0;s.cardQualities=raw.cardQualities;s.cardShinyCounts=raw.cardShinyCounts;syncQualities(s);
+      for (const key of Object.keys(s.stats)) s.stats[key] = number(raw.stats?.[key]);
+      for (const id of ['jester','twins','king']) {
+        const record=raw.bosses?.[id];
+        if(record&&integer(record.wins)>0)s.bosses[id]={wins:integer(record.wins),bestRemaining:Math.min(90,number(record.bestRemaining))};
+      }
+      s.stats.collected = Math.max(s.stats.collected, sum(s.packs));
+      s.region = integer(raw.region, 0, 2);
+      if (s.totalCoins < REGIONS[s.region].threshold) s.region = 0;
+      const priorTier=Math.max(1,integer(raw.tier,1,30));
+      if(raw.economyVersion!==2){
+        const safe=n=>typeof n==='number'&&Number.isFinite(n)&&n>=0?Math.min(n,1e80):0,oldLevel=s.skills.value,oldDuration=60+10*s.skills.time,newDuration=60+1.5*s.skills.time;
+        const grades=[.1,.4,.25,.15,.1],oldGrade=grades.reduce((v,w,i)=>v+w*4**i,0),newGrade=grades.reduce((v,w,i)=>v+w*(1+.25*i),0),area=Math.max(0,Math.min(2,integer(raw.region,0,2))),oldRegion=[3,18,110][area],newRegion=PACKS[area].reward;
+        const ratio=Math.min(1,(newRegion/oldRegion)*(1+.02*(priorTier-1))/2.5**(priorTier-1)*(1+.2*Math.sqrt(oldLevel))/1.25**oldLevel*(newGrade/oldGrade)*(newDuration/oldDuration));
+        const convert=n=>Math.min(MAX_MONEY,n<=1e6?n:1e6+(n-1e6)*ratio),refund=number(s.balanceRefund)+number(s.tuningRefund)+number(s.refundedCoins)+number(s.respecRefund);
+        s.coins=convert(safe(raw.coins)+refund);s.totalCoins=Math.min(MAX_MONEY,Math.max(s.coins,convert(safe(raw.totalCoins)),100*(priorTier-1)**2,REGIONS[area].threshold));
+        s.economyVersion=2;
+      }
+      if(s.roundActive){const used=Math.min(ROUND_LIMIT,s.runHarvest.seconds);s.runHarvest.seconds=used;s.roundRemaining=Math.min(s.roundRemaining,Math.max(0,Math.min(ROUND_LIMIT,s.roundBaseDuration+s.roundBonusTime)-used));if(s.roundRemaining<=0){s.roundActive=false;s.runHarvest.completed=true;}}
+      s.tier = Math.max(1, Math.min(integer(raw.tier, 1, 30), maxTier(s)));
+      s.started = raw.started === true; s.running = s.started && raw.running === true;
+      s.savedAt = Number.isFinite(raw.savedAt) && raw.savedAt > 0 ? Math.min(raw.savedAt, now) : now;
+    } else if (legacy && Array.isArray(legacy.counts)) {
+      s.packs = s.packs.map((_, i) => integer(legacy.counts[i]));
+      s.stats.collected = sum(s.packs);
+    }
+    syncQualities(s);syncNewCards(s,raw?.cardNewSchema===1?raw.newCards:null);
+    // Old unopened inventory is settled once, then persisted with no pending packs.
+    const migrated = { count: 0, cards: [0, 0, 0, 0, 0, 0] };
+    s.packs.forEach((count, type) => {
+      const receipt = revealCards(s, type, count);
+      migrated.count += receipt.count;
+      receipt.cards.forEach((n, i) => migrated.cards[i] += n);
+    });
+    s.packs.fill(0);
+    if(raw?.talentSchema!==1)s.stats.opened = Math.max(s.stats.opened, sum(s.cards));
+    s.stats.collected = Math.max(s.stats.collected, s.stats.opened);
+    Object.defineProperty(s, 'autoOpened', { value: migrated, enumerable: false });
+    return s;
+  }
+  const cardLevel = count => Math.floor(Math.log2(Math.max(0, count) + 1));
+  const cardExperience=(s,index)=>Math.max(integer(s.cards?.[index]),Math.min(MAX_COUNT*3,number(s.cardExperience?.[index])));
+  const cardLevelFor=(s,index)=>cardLevel(cardExperience(s,index));
+  function bonuses(s) {
+    const result = { damage: 1, gold: 1, energyGain: 1 };
+    CARDS.forEach((c, i) => { result[c.effect] += cardLevelFor(s,i) * c.step; });
+    return result;
+  }
+  // Grade is the five-way visual pack class; region is a separate three-way series.
+  function chanceWithLuck(s,grade,tier,luck){
+    const lv=Math.max(0,(Math.max(1,Math.min(30,Number(tier)||1))-1)*2),base=[.01,.02,.02,.025,.03][Math.max(0,Math.min(4,Math.floor(Number(grade)||1)-1))];
+    return Math.min(1,Math.min(.1,base*(1+.04*lv)*(1+.15*(s.skills.spirit||0)))+luck*.001);
+  }
+  function cardChance(s,grade=1,tier=s.tier){return chanceWithLuck(s,grade,tier,(s.skills.luck||0)+(s.loadout&&globalThis.PackDeckRules?PackDeckRules.luck(s.loadout):0));}
+  function metrics(s) {
+    const b=s.loadout&&globalThis.PackLoadout?PackLoadout.bonuses(s):bonuses(s),l=s.skills;
+    const gradeProbabilities=[0,.04*l.pack2,.025*l.pack3,.015*l.pack4,.01*l.pack5];gradeProbabilities[0]=Math.max(0,1-sum(gradeProbabilities));
+    const infiniteUnlocked=(l.infiniteUnlock||0)>0,infiniteBaseDuration=2+l.infinite+(s.infiniteLegacyBonus||0),infiniteDuration=infiniteUnlocked?infiniteBaseDuration:0;
+    const shinyUnlocked=(l.shinyUnlock||0)>0,equipmentLuck=s.loadout&&globalThis.PackDeckRules?PackDeckRules.luck(s.loadout):0;
+    const spiritChances=[1,2,3,4,5].map(grade=>chanceWithLuck(s,grade,s.tier,(l.luck||0)+equipmentLuck));
+    return {gameDuration:60+1.5*l.time,energyCapacity:100+20*l.capacity,rechargeRate:25+5*l.recharge,infiniteDuration,infiniteBaseDuration,infiniteUnlocked,
+      cardGainChance:Math.min(.5,.05*(l.cardGain||0)),cardGainMaxCount:Math.min(5,1+(l.cardGain||0)),shinyUnlocked,shinyChance:shinyUnlocked?Math.min(.1,(1+(l.shinyChance||0))/100+equipmentLuck*.0001):0,luck:(l.luck||0)+equipmentLuck,combatExperienceMultiplier:1+.1*(l.experience||0),
+      packBurstChance:Math.min(.8,.08*(l.packBurst||0)),packBurstMaxCount:Math.min(10,1+(l.packBurst||0)),packCapacityBonus:Math.min(10,Math.floor(((l.supply||0)+(l.packBurst||0))/2)),
+      packRainChance:(l.packRain||0)>0?Math.min(.6,.1+.1*l.packRain):0,packRainDuration:(l.packRain||0)>0?4:0,packRainBudget:(l.packRain||0)>0?200+40*l.packRain:0,packRainCheckInterval:5,
+      goldEventChance:(l.goldEvent||0)>0?Math.min(.6,.1+.1*l.goldEvent):0,goldEventDuration:(l.goldEvent||0)>0?6:0,goldEventMultiplier:(l.goldEvent||0)>0?2+.4*l.goldEvent:1,goldEventCoinWeights:(l.goldEvent||0)>0?[70-5*l.goldEvent,20,10+5*l.goldEvent]:[85,12,3],goldEventCheckInterval:8,
+      damage:Math.max(1,Math.floor((1+l.sharp+.04*l.sharp*l.sharp)*b.damage)),bladeRange:.01+.01*l.range,
+      goldMultiplier:(1+.2*Math.sqrt(l.value))*b.gold,spiritChance:spiritChances[0],spiritMultiplier:1+.15*(l.spirit||0),spiritChances,spawnInterval:1/(1/1.7+.6*l.supply),
+      bossChance:FEATURES.boss?Math.min(.1,.01*l.boss):0,fallSpeed:Math.max(.4,1-.1*(l.fallSlow||0)),gradeProbabilities,energyRequired:20,energyGain:b.energyGain,
+      frenzyDuration:infiniteDuration,frenzyMultiplier:1,cleaveRatio:0,executeRatio:0,comboGold:1,bonus:b};
+  }
+  function sampleGrade(s,random=Math.random){let roll=Math.max(0,Math.min(.999999999,Number(random())||0));const probabilities=metrics(s).gradeProbabilities;for(let i=0;i<5;i++){roll-=probabilities[i];if(roll<0)return i+1;}return 1;}
+  function samplePackCount(s,random=Math.random){
+    const m=metrics(s);if(m.packBurstChance<=0||random()>=m.packBurstChance)return 1;
+    return m.packBurstMaxCount;
+  }
+  function startRound(s){s.runHarvest=emptyRunHarvest();s.roundBossSpawned=false;s.roundBonusTime=0;s.roundBaseDuration=metrics(s).gameDuration;s.roundRemaining=s.roundBaseDuration;s.roundActive=true;return s.roundRemaining;}
+  function addRoundTime(s,seconds){
+    if(!s.roundActive||!Number.isFinite(seconds)||seconds<=0)return 0;
+    const used=Math.min(ROUND_BONUS_LIMIT,number(s.roundBonusTime)),room=Math.max(0,ROUND_LIMIT-(s.runHarvest?.seconds||0)-s.roundRemaining),added=Math.min(seconds,ROUND_BONUS_LIMIT-used,room);
+    const before=s.roundRemaining;s.roundRemaining=Math.min(MAX_COUNT,before+added);s.roundBonusTime=Math.min(ROUND_BONUS_LIMIT,used+(s.roundRemaining-before));return s.roundRemaining-before;
+  }
+  function tickRound(s,seconds){if(!s.roundActive||!Number.isFinite(seconds)||seconds<=0)return 0;const spent=Math.min(s.roundRemaining,seconds);s.runHarvest??=emptyRunHarvest();s.runHarvest.seconds=Math.min(86400,(s.runHarvest.seconds||0)+spent);s.roundRemaining=Math.max(0,s.roundRemaining-spent);if(s.roundRemaining<=1e-8){s.roundRemaining=0;s.roundActive=false;}return spent;}
+  const maxTier = s => Math.min(30, 1 + Math.floor(Math.sqrt(s.totalCoins / 100)));
+  function packSpec(s, type = s.region, tier = s.tier, grade = 1) {
+    type=integer(type,0,2);tier=Math.max(1,integer(tier,1,30));grade=Math.max(1,integer(grade,1,5));
+    const p = PACKS[type];
+    return { type, tier, grade, hp: Math.ceil(p.hp*(1+.18*(tier-1))*(1+.6*(grade-1)+.15*(grade-1)**2)), reward: Math.max(1, Math.round(p.reward*(1+.02*(tier-1))*(1+.25*(grade-1)) * metrics(s).goldMultiplier)) };
+  }
+  const cost = (s, id) => { const u = SKILLS.find(u => u.id === id); return u ? (u.repeatable?u.base:Math.ceil(u.base*(1+.18*s.skills[id]+.035*s.skills[id]**2))) : Infinity; };
+  function unlocked(s, id) {
+    const skill = SKILLS.find(skill => skill.id === id);
+    return !!skill && skillEnabled(id) && skill.requires.every(([parent, level]) => s.skills[parent] >= level);
+  }
+  function purchase(s, id, random = Math.random) {
+    const skill = SKILLS.find(skill => skill.id === id),price=cost(s,id);
+    if (!skill || !unlocked(s, id) || (!skill.repeatable&&s.skills[id] >= skill.max) || s.coins < price) return false;
+    s.coins = Math.max(0, s.coins - price);
+    s.skills[id]=Math.min(skill.max,(s.skills[id]||0)+1);
+    if(skill.repeatable){
+      if(s.loadout&&globalThis.PackLoadout){const receipt=PackLoadout.drawCards(s,skill.drawCount,random);s.cardPurchase={...receipt.harvest,kind:'purchase',serial:Math.min(MAX_COUNT,(s.cardPurchase?.serial||0)+1),skillId:id,count:skill.drawCount,spent:price,completed:true,presented:false,dismissed:false,tracking:0};}
+      else{const opened=s.stats.opened;revealCards(s,s.region,skill.drawCount,random);s.stats.opened=opened;}
+    }
+    if(s.loadout&&globalThis.PackLoadout)PackLoadout.sync(s);
+    return true;
+  }
+  function award(s, type, tier, count = 1, chain = false, random = Math.random, grade = 1, options = {}) {
+    count = integer(count, 0, 1e6);
+    if (!PACKS[type] || !Number.isInteger(tier) || tier < 1 || tier > 30 || count < 1) return 0;
+    const goldMultiplier=Number.isFinite(options.goldMultiplier)?Math.max(1,Math.min(10,options.goldMultiplier)):1;
+    const reward = Math.max(1, Math.round(packSpec(s, type, tier,grade).reward * (chain ? metrics(s).comboGold : 1) * goldMultiplier)) * count;
+    const beforeCoins=s.coins;s.coins = Math.min(MAX_MONEY, s.coins + reward); s.totalCoins = Math.min(MAX_MONEY, s.totalCoins + reward);recordRunGold(s,s.coins-beforeCoins);
+    openReward(s,type,count,random,{unitReward:reward/count,grade,tier,coinWeights:options.coinWeights}); s.stats.collected += count;
+    if(s.coins>beforeCoins&&s.lastLoadoutDrop&&s.loadout&&globalThis.PackLoadout)for(const id of PackLoadout.bonusEffects(s,'gold'))if(!s.lastLoadoutDrop.effects.includes(id))s.lastLoadoutDrop.effects.push(id);
+    return reward;
+  }
+  function openReward(s,type,count=1,random=Math.random,options={}){
+    if(s.loadout)s.lastLoadoutDrop=null;
+    count=integer(count);if(!Number.isInteger(type)||!PACKS[type]||!count)return {count:0,cards:CARDS.map(()=>0),spirits:0};
+    s.runHarvest??=emptyRunHarvest();s.runHarvest.opened=Math.min(MAX_COUNT,(s.runHarvest.opened||0)+count);
+    if(s.loadout&&globalThis.PackLoadout)return PackLoadout.openReward(s,type,count,random,options);
+    const chance=cardChance(s,options.grade||1,options.tier||s.tier);let spirits=0;
+    if(count<=4096){for(let i=0;i<count;i++)if(random()<chance)spirits++;}else{const z=Math.sqrt(-2*Math.log(Math.max(Number.EPSILON,random())))*Math.cos(2*Math.PI*random());spirits=Math.max(0,Math.min(count,Math.round(count*chance+Math.sqrt(count*chance*(1-chance))*z)));}
+    let extraCards=0;const m=metrics(s),extraChance=m.cardGainChance,maxExtra=m.cardGainMaxCount-1;
+    if(extraChance>0){
+      if(spirits<=4096){for(let i=0;i<spirits;i++)if(random()<extraChance)extraCards+=maxExtra===1?1:1+Math.floor(Math.max(0,Math.min(.999999999,Number(random())||0))*maxExtra);}
+      else{
+        const normal=()=>Math.sqrt(-2*Math.log(Math.max(Number.EPSILON,random())))*Math.cos(2*Math.PI*random());
+        const triggers=Math.max(0,Math.min(spirits,Math.round(spirits*extraChance+Math.sqrt(spirits*extraChance*(1-extraChance))*normal())));
+        // A compound draw stays bounded for migrated inventories: binomial triggers, uniform extra count.
+        extraCards=maxExtra===1?triggers:Math.max(triggers,Math.min(triggers*maxExtra,Math.round(triggers*(maxExtra+1)/2+Math.sqrt(triggers*(maxExtra*maxExtra-1)/12)*normal())));
+      }
+    }
+    const beforeOpened=s.stats.opened,receipt=revealCards(s,type,spirits+extraCards,random,{combat:true});s.stats.opened=beforeOpened+count;
+    if(s.loadout&&globalThis.PackLoadout)PackLoadout.openingGold(s,type,count,random,options.unitReward);
+    return {count,cards:receipt.cards,spirits,extraCards};
+  }
+  function revealCards(s, type, count = 1, random = Math.random, options = {}) {
+    const found = [0, 0, 0, 0, 0, 0];
+    count = integer(count);
+    if (!Number.isInteger(type) || !PACKS[type] || count < 1) return { count: 0, cards: found };
+    if(s.loadout&&globalThis.PackLoadout)return PackLoadout.reveal(s,type,count,random,options);
+    let first = 0;
+    if (count <= 4096) {
+      for (let k = 0; k < count; k++) if (random() < .5) first++;
+    } else {
+      // Bounded binomial approximation for huge legacy inventories; never loop per pack.
+      const u = Math.max(Number.EPSILON, random()), v = random();
+      const normal = Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
+      first = Math.max(0, Math.min(count, Math.round(count / 2 + Math.sqrt(count) / 2 * normal)));
+    }
+    found[type * 2] = first; found[type * 2 + 1] = count - first;
+    syncQualities(s);
+    s.newCards??={};s.cardExperience??=CARDS.map((_,i)=>cardExperience(s,i));
+    const m=metrics(s),experienceMultiplier=options.combat?m.combatExperienceMultiplier:1;
+    found.forEach((n,i)=>{const added=Math.min(n,MAX_COUNT-s.cards[i]),experienceBefore=cardExperience(s,i),row=distributeQualities(added,random);found[i]=added;row.forEach((amount,q)=>{
+      const oldShiny=s.cardShinyCounts[i][q],oldNormal=s.cardQualities[i][q]-oldShiny,shiny=shinyCopies(amount,random,m.shinyChance),normal=amount-shiny;
+      s.cardQualities[i][q]+=amount;s.cardShinyCounts[i][q]+=shiny;if(options.combat){recordRunCards(s,q,amount);recordRunLoot(s,'legacy-'+i,q,false,normal);recordRunLoot(s,'legacy-'+i,q,true,shiny);}
+      if(normal>0&&oldNormal===0)s.newCards[variantKey(i,q,false)]=true;
+      if(shiny>0&&oldShiny===0)s.newCards[variantKey(i,q,true)]=true;
+    });s.cards[i]+=added;s.cardExperience[i]=Math.min(MAX_COUNT*3,Math.round((experienceBefore+added*experienceMultiplier)*1e6)/1e6);});
+    s.stats.opened += count;
+    return { count, cards: found };
+  }
+  // Compatibility adapter for existing visual integrations; gameplay never creates pending packs.
+  function openPacks(s, type = -1, limit = 100, random = Math.random) {
+    const receipt = { count: 0, cards: [0, 0, 0, 0, 0, 0] };
+    if (!Number.isInteger(type) || type < -1 || type > 2) return receipt;
+    let left = integer(limit, 0, 100);
+    for (let i = 0; i < 3 && left > 0; i++) {
+      if (type !== -1 && type !== i) continue;
+      const count = Math.min(integer(s.packs[i]), left), found = revealCards(s, i, count, random);
+      s.packs[i] -= count; left -= count; receipt.count += count;
+      found.cards.forEach((n, j) => receipt.cards[j] += n);
+    }
+    return receipt;
+  }
+  function setRegion(s, region) {
+    if (!Number.isInteger(region) || !REGIONS[region] || s.totalCoins < REGIONS[region].threshold) return false;
+    s.region = region; return true;
+  }
+  function setTier(s, tier) {
+    if (!Number.isInteger(tier) || tier < 1 || tier > maxTier(s)) return false;
+    s.tier = tier; return true;
+  }
+  globalThis.PackProgression = { TEN_PULL_PRICE, HUNDRED_PULL_PRICE, ROUND_LIMIT, MAX_MONEY, ROUND_BONUS_LIMIT, FEATURES, skillEnabled, PACKS, REGIONS, SKILLS, CARDS, QUALITIES, SHINY_CHANCE, qualityRow, shinyRow, variantRow, collectionEntry, variantKey, isCardNew, newCardEntries, markCardSeen, sampleQuality, SAVE_KEY, LEGACY_KEY, fresh, restore, BLADE, bladeTravel, freshBlade, spendBlade, rechargeBlade, bonuses, metrics, cardChance, cardLevel, cardExperience, cardLevelFor, maxTier, packSpec, cost, unlocked, purchase, award, revealCards, openReward, sampleGrade, samplePackCount, startRound, addRoundTime, tickRound, recordRunGold, recordRunCards, recordRunLoot, recordRunProgress, recordRunPresentation, runRevealRows, openPacks, setRegion, setTier, format, sum };
+})();
+.round-summary{position:fixed;z-index:60;top:88px;left:50%;width:var(--portrait-width,min(100vw,560px));height:calc(100dvh - 88px);transform:translateX(-50%);display:flex;flex-direction:column;gap:14px;padding:20px 16px 16px;background:#1f2a2e;color:#e5edeb;font-family:KaikaPixel,"PingFang SC",sans-serif;outline:none;overflow:hidden}
+.round-summary[hidden]{display:none}.round-summary-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-shrink:0}.round-summary-heading h2{font-size:25px;line-height:1.3;margin:0;color:#f3d18d}.round-summary-heading>span{font-size:12px;color:#9db0ad}
+.round-summary-totals{display:grid;grid-template-columns:1.2fr 1fr;gap:14px;background:#293a3d;padding:16px;flex-shrink:0}.round-summary-totals>div{display:flex;flex-direction:column;gap:9px}.round-summary-totals span{font-size:12px;color:#b2c4c1}.round-summary-totals strong{font-size:32px;font-weight:500;color:#f0bf59;line-height:1}.round-summary-totals small{font-size:13px;color:#bacac6}
+.round-summary-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0;flex-shrink:0}.round-summary-stats>div{display:flex;flex-direction:column;gap:7px}.round-summary-stats dt{font-size:11px;color:#9eafae}.round-summary-stats dd{margin:0;font-size:17px;color:#dde8e4}
+.round-summary-qualities{grid-column:1/-1;display:flex;gap:8px 16px;flex-wrap:wrap;flex-shrink:0;font-size:12px;line-height:1.6}.round-summary-qualities:empty{display:none}.round-summary-qualities b{font-weight:400}
+.round-summary-list-heading{display:flex;justify-content:space-between;align-items:center;flex-shrink:0;gap:12px}.round-summary-list-heading h3{font-size:14px;margin:0;font-weight:500}.round-summary-list-heading button{border:0;background:transparent;box-shadow:none;padding:5px 0;color:#d8bd82;font:12px KaikaPixel,sans-serif;cursor:pointer}
+.round-summary-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:max-content;align-content:start;gap:14px 9px;min-height:0;flex:1;overflow:auto;padding:2px 4px 12px 0;scrollbar-width:thin;scrollbar-color:#617d7e #203034;overscroll-behavior:contain}
+.round-summary-card{position:relative;min-width:0;aspect-ratio:552/756;padding:0;margin:0;border:0;background:transparent;box-shadow:none;cursor:pointer;isolation:isolate}.round-summary-card-face{position:absolute;inset:0}.round-summary-card-face .kk-card-fallback{width:100%;height:100%}.round-summary-card-count{position:absolute;right:3px;bottom:4px;z-index:3;background:#1a292de8;padding:3px 5px;color:#f5d38b;font:12px KaikaPixel,sans-serif;pointer-events:none}
+.round-summary-card{perspective:750px}.round-summary-card-turn{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(180deg);transition:transform var(--flip-duration,560ms) cubic-bezier(.22,.65,.25,1)}
+.round-summary-card-face,.round-summary-card-count{backface-visibility:hidden;-webkit-backface-visibility:hidden}.round-summary-card-front{transform:rotateY(0deg)}.round-summary-card-back{transform:rotateY(180deg)}
+.round-summary-card[data-revealed="1"] .round-summary-card-turn{transform:rotateY(0deg)}
+.round-summary-card-front::after{content:"";position:absolute;inset:0;background:var(--reveal-color);opacity:0;pointer-events:none}.round-summary-card.is-reveal-glint .round-summary-card-front::after{animation:summary-card-glint .35s ease-out}
+@keyframes summary-card-glint{0%{opacity:.65}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.round-summary-card-turn{transition:none}.round-summary-card.is-reveal-glint .round-summary-card-front::after{animation:none}}
+.round-summary-note{font-size:11px;margin:0;color:#93aaa6;flex-shrink:0}.round-summary-empty{grid-column:1/-1;min-height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:20px;color:#becfca}.round-summary-empty strong{font-size:16px;font-weight:500}.round-summary-empty p{font-size:12px;line-height:1.8;margin:0;color:#92aaa6}
+.round-summary-actions{flex-shrink:0;display:flex;flex-direction:column;gap:10px}.round-summary-actions>.start-button{width:100%;min-height:44px;text-align:center;justify-content:center;font:15px KaikaPixel,sans-serif}.round-summary-actions>div{display:flex;justify-content:space-around;gap:16px}.round-summary-actions>div>button{background:transparent;border:0;box-shadow:none;font:13px KaikaPixel,sans-serif;color:#bac9c7;padding:7px 12px;cursor:pointer}
+.round-summary-stamp{position:absolute;inset:0;z-index:5;display:none;align-items:center;justify-content:center;background:#17272ded;color:#f4c66d;font:36px KaikaPixel,sans-serif;pointer-events:none}.round-summary.is-entering .round-summary-stamp{display:flex;animation:round-summary-stamp .6s both}@keyframes round-summary-stamp{0%{opacity:1;transform:scale(1.04)}55%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1)}}
+@media(max-height:650px){.round-summary{padding:10px 16px;gap:6px}.round-summary-heading h2{font-size:20px}.round-summary-heading>span{font-size:11px}.round-summary-totals{padding:9px 10px;grid-template-columns:1.15fr 1fr;gap:12px}.round-summary-totals>div{flex-direction:row;align-items:baseline;justify-content:space-between;gap:5px}.round-summary-totals span{font-size:11px}.round-summary-totals strong{font-size:25px;white-space:nowrap}.round-summary-stats{gap:7px}.round-summary-stats>div{flex-direction:row;align-items:baseline;gap:5px}.round-summary-stats dt{font-size:10px;white-space:nowrap}.round-summary-stats dd{font-size:13px;white-space:nowrap}.round-summary-actions{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:10px}.round-summary-actions>div{flex-direction:column;gap:0}.round-summary-actions>div>button{padding:4px 6px;font-size:12px}.round-summary-qualities{font-size:11px;gap:4px 10px}}
+@media(prefers-reduced-motion:reduce){.round-summary.is-entering .round-summary-stamp{display:none}}
+
+.round-summary [hidden]{display:none!important}
+.round-summary-actions .round-summary-purchases{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.round-summary-actions .round-summary-purchases>button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:52px;padding:9px 5px;background:#e0bc69;color:#203438;font-size:14px}
+.round-summary-purchases>button small{font-size:11px;font-weight:400;white-space:nowrap}
+.round-summary-actions .round-summary-purchases>button:disabled{background:#304448;color:#9aadae;cursor:default}
+.round-summary-wallet{font-size:12px;line-height:1.4;color:#bdceca;margin:0;text-align:center}
+.round-summary[data-mode="purchase"] .round-summary-totals strong{font-size:27px}
+@media(max-height:650px){.round-summary[data-mode="purchase"] .round-summary-actions{display:flex}.round-summary[data-mode="purchase"] .round-summary-actions>div:not(.round-summary-purchases){flex-direction:row}.round-summary[data-mode="purchase"] .round-summary-totals strong{font-size:22px}}
+/* Completed-round view: reads the saved receipt and never replays reward settlement. */
+(() => {
+  'use strict';
+  const G=PackGame,P=PackProgression,FX=KaikaFX;
+  const root=document.createElement('section');root.className='round-summary';root.hidden=true;root.setAttribute('role','region');root.setAttribute('aria-labelledby','roundSummaryTitle');root.tabIndex=-1;
+  root.innerHTML='<div class="round-summary-stamp" aria-hidden="true">时间到！</div><header class="round-summary-heading"><h2 id="roundSummaryTitle">本局收获</h2><span>收获已保存</span></header><div class="round-summary-totals"><div><span id="roundSummaryCoinLabel">本局金币</span><strong id="roundSummaryCoins">+0</strong></div><div><span>获得卡牌</span><strong id="roundSummaryCount">0 <small>张</small></strong></div></div><dl class="round-summary-stats"><div><dt>打开卡包</dt><dd id="roundSummaryOpened">0</dd></div><div><dt>最高连击</dt><dd id="roundSummaryCombo">0</dd></div><div><dt>本局用时</dt><dd id="roundSummarySeconds">0 秒</dd></div></dl><div id="roundSummaryQualities" class="round-summary-qualities"></div><div class="round-summary-list-heading"><h3 id="roundSummaryListTitle">本局掉落</h3><button id="roundSummaryReveal" type="button">翻开全部</button></div><div id="roundSummaryGrid" class="round-summary-grid" tabindex="0" role="group" aria-label="本局掉落卡牌，可上下滚动"></div><p id="roundSummaryNote" class="round-summary-note" hidden></p><footer class="round-summary-actions"><div id="roundSummaryPurchases" class="round-summary-purchases" hidden><button id="roundSummaryAgainTen" type="button"></button><button id="roundSummaryAgainHundred" type="button"></button></div><p id="roundSummaryWallet" class="round-summary-wallet" hidden></p><button id="roundSummaryNext" class="start-button" type="button">再开一局 ↗</button><div><button id="roundSummaryDeck" type="button">查看卡组</button><button id="roundSummarySkills" type="button">升级天赋</button></div></footer>';
+  document.body.append(root);
+  const $=id=>root.querySelector('#'+id),grid=$('roundSummaryGrid'),qualities=$('roundSummaryQualities'),cards=new Map(),timers=new Set(),visible=new Set(),scheduled=new Set();
+  let observer=null,recapReady=false,lastRun=null,sequence=null,activePurchase=null;
+  function later(fn,ms){const id=setTimeout(()=>{timers.delete(id);fn();},ms);timers.add(id);}
+  function release(){observer?.disconnect();observer=null;for(const id of timers)clearTimeout(id);timers.clear();for(const card of cards.values()){card.front.destroy();card.back.destroy();}cards.clear();visible.clear();scheduled.clear();grid.replaceChildren();}
+  function flip(button,immediate=false){
+    if(button.dataset.animate!=='1'||button.dataset.revealed==='1'||!cards.has(button)||!recapReady||document.hidden)return;
+    button.dataset.revealed='1';button.setAttribute('aria-label',button.dataset.faceLabel+'，单击查看');
+    if(immediate||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    const q=Number(button.dataset.quality);globalThis.PackHaptics?.play('reveal',{quality:q});FX.Sound.play('flip_r'+q,-7,1+Number(button.dataset.index)%3*.035);
+    later(()=>{if(root.hidden||!button.isConnected)return;button.classList.add('is-reveal-glint');later(()=>button.classList.remove('is-reveal-glint'),350);},Number(button.dataset.flipDuration)*.48);
+  }
+  function scheduleFlip(button){
+    if(button.dataset.animate!=='1'||!recapReady||document.hidden||!visible.has(button)||button.dataset.revealed==='1'||scheduled.has(button))return;
+    scheduled.add(button);later(()=>{scheduled.delete(button);if(!root.hidden&&visible.has(button))flip(button);},280+(Number(button.dataset.index)%6)*115);
+  }
+  function revealRecap(){
+    recapReady=true;for(const button of visible)scheduleFlip(button);
+  }
+  function mount(button,row,index){
+    if(cards.has(button)||root.hidden||!button.isConnected)return;
+    const model=FX.dropPops.model(row);if(!model)return;
+    const front=new FX.Card(button.querySelector('.round-summary-card-front'),{...model,canvasOnly:true,materialTime:0}),back=new FX.Card(button.querySelector('.round-summary-card-back'),{name:'开了个开',rarity:0,canvasOnly:true,materialTime:0});
+    back.state.faceDown=true;back.refresh();cards.set(button,{front,back});
+  }
+  function hide(){sequence?.cancel();sequence=null;activePurchase=null;root.hidden=true;root.classList.remove('is-entering','is-cinematic');release();}
+  function show(options={}){
+    const purchase=options.purchase===true,h=purchase?G.save.cardPurchase:G.save.runHarvest;
+    if(purchase?(!h||h.dismissed):(G.state!=='round-result'||!h.completed||(globalThis.PackPages&&PackPages.current!=='arena')))return;
+    hide();activePurchase=purchase?h:null;recapReady=false;root.dataset.mode=purchase?'purchase':'round';FX.dropPops.clear();const total=P.sum(h.qualities),rows=(h.loot||[]).map(v=>({...v})).sort((a,b)=>b.quality-a.quality||Number(b.shiny)-Number(a.shiny)||a.id.localeCompare(b.id)),revealRows=purchase?rows:P.runRevealRows(h),revealKeys=new Set(revealRows.map(v=>v.id+':'+v.quality+':'+Number(v.shiny)));
+    $('roundSummaryTitle').textContent=purchase?(h.count===100?'100连抽结算':'10连抽结算'):'本局收获';$('roundSummaryCoinLabel').textContent=purchase?'本次消耗':'本局金币';$('roundSummaryListTitle').textContent=purchase?'本次抽卡':'本局掉落';root.querySelector('.round-summary-stats').hidden=purchase;$('roundSummaryNext').hidden=purchase;$('roundSummarySkills').textContent=purchase?'返回技能树':'升级天赋';grid.setAttribute('aria-label',purchase?'本次抽卡结果，可上下滚动':'本局掉落卡牌，可上下滚动');refreshPurchaseActions();
+    $('roundSummaryCoins').textContent=(purchase?'−':'+')+P.format(purchase?h.spent:h.coins);$('roundSummaryCount').innerHTML=P.format(total)+' <small>张</small>';
+    $('roundSummaryOpened').textContent=h.tracking?P.format(h.opened):'—';$('roundSummaryCombo').textContent=h.tracking?P.format(h.bestCombo):'—';$('roundSummarySeconds').textContent=h.tracking?P.format(Math.round(h.seconds))+' 秒':'—';
+    qualities.innerHTML=P.QUALITIES.map((q,i)=>h.qualities[i]?'<span style="color:'+q.color+'">'+q.name+' <b>×'+P.format(h.qualities[i])+'</b></span>':'').join('');grid.append(qualities);
+    const known=rows.reduce((n,v)=>n+v.count,0);$('roundSummaryNote').hidden=purchase?!h.coins:known>=total;$('roundSummaryNote').textContent=purchase?'重复卡兑换返还 '+P.format(h.coins)+' 金币':P.format(total-known)+' 张已计入上方品质统计';
+    $('roundSummaryReveal').hidden=!revealRows.length;$('roundSummaryReveal').textContent=purchase?'重看本次抽卡':'重看新卡／进化';
+    root.hidden=false;const intro=revealRows.length&&((lastRun!==h&&!h.presented)||options.replay);lastRun=h;
+    if(!rows.length){const empty=document.createElement('div');empty.className='round-summary-empty';const title=document.createElement('strong'),text=document.createElement('p');title.textContent=total?'本局共获得 '+P.format(total)+' 张卡牌':'这局没有开出卡牌';text.textContent=total?'收获已记入品质统计。':'下局继续划包，收集新的卡牌。';empty.append(title,text);grid.append(empty);}
+    else{
+      observer=new IntersectionObserver(entries=>{for(const entry of entries){const button=entry.target,index=Number(button.dataset.index);if(entry.isIntersecting){visible.add(button);mount(button,rows[index],index);scheduleFlip(button);}else{visible.delete(button);const card=cards.get(button);if(card){card.front.destroy();card.back.destroy();cards.delete(button);}}}},{root:grid,threshold:.12});
+      rows.forEach((row,index)=>{const data=FX.dropPops.model(row),button=document.createElement('button'),animate=revealKeys.has(row.id+':'+row.quality+':'+Number(row.shiny));button.type='button';button.className='round-summary-card';button.dataset.index=index;button.dataset.cardId=row.id;button.dataset.quality=row.quality;button.dataset.animate=animate?'1':'0';button.dataset.revealed=animate?'0':'1';button.dataset.faceLabel=data.name+'，'+P.QUALITIES[row.quality].name+'，'+row.count+' 张';button.setAttribute('aria-label',animate?'待翻开的卡牌，单击翻开':button.dataset.faceLabel+'，单击查看');
+        const duration=480+row.quality*40;button.dataset.flipDuration=duration;button.style.setProperty('--flip-duration',duration+'ms');button.style.setProperty('--reveal-color',FX.config.colors[row.quality]);
+        const turn=document.createElement('div');turn.className='round-summary-card-turn';for(const side of ['front','back']){const face=document.createElement('div');face.className='round-summary-card-face round-summary-card-'+side;face.setAttribute('aria-hidden','true');turn.append(face);}const count=document.createElement('span');count.className='round-summary-card-count';count.textContent='×'+P.format(row.count);turn.append(count);button.append(turn);
+        button.onclick=()=>{mount(button,row,index);if(button.dataset.revealed!=='1'){flip(button);return;}FX.play('inspect',data,{confirm:purchase?'返回抽卡结算':'返回本局收获',note:''});};grid.append(button);observer.observe(button);
+      });
+    }
+    grid.scrollTop=0;root.focus({preventScroll:true});
+    if(intro&&globalThis.PackSettlement){root.classList.add('is-cinematic');sequence=PackSettlement.play(root,h,revealRows,()=>{sequence=null;if(root.hidden)return;root.classList.remove('is-cinematic');markViewed();if(!purchase)FX.UI.rollNumber($('roundSummaryCoins'),0,h.coins,.45,n=>'+'+P.format(n));for(const el of [root.querySelector('.round-summary-heading'),root.querySelector('.round-summary-totals'),grid,root.querySelector('.round-summary-actions')])el.animate?.([{opacity:0,transform:'translateY(12px)'},{opacity:1,transform:'translateY(0)'}],{duration:260,easing:'cubic-bezier(.2,.7,.3,1)'});revealRecap();FX.Sound.play('reveal_done',-3);},{purchase,title:purchase?(h.count===100?'100连抽！':'10连抽！'):'时间到！',allCards:purchase});}else{markViewed();revealRecap();}
+    function markViewed(){if(purchase)G.markCardPurchaseViewed(h);else G.markSettlementViewed();}
+  }
+  $('roundSummaryReveal').onclick=()=>show({purchase:!!activePurchase,replay:true});
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!root.hidden)for(const button of visible)scheduleFlip(button);});
+  $('roundSummaryNext').onclick=()=>G.startNextRound();
+  function leave(page){if(activePurchase)G.dismissCardPurchase();hide();PackPages.show(page);}
+  $('roundSummaryDeck').onclick=()=>leave('deck');$('roundSummarySkills').onclick=()=>leave('skills');
+  function refreshPurchaseActions(){
+    const purchase=!!activePurchase;$('roundSummaryPurchases').hidden=!purchase;$('roundSummaryWallet').hidden=!purchase;if(!purchase)return;
+    for(const [id,button,label]of [['tenPull','roundSummaryAgainTen','再次10连'],['hundredPull','roundSummaryAgainHundred','再次100连']]){const el=$(button),allowed=P.unlocked(G.save,id),cost=P.cost(G.save,id);el.hidden=id==='hundredPull'&&!allowed;el.disabled=G.blocked||!allowed||G.save.coins<cost;el.innerHTML='<span>'+label+'</span><small>'+P.format(cost)+' 金币</small>';}
+    $('roundSummaryWallet').textContent=G.blocked?'存档已更新，请刷新后再购买':'可用金币 '+P.format(G.save.coins);
+  }
+  $('roundSummaryAgainTen').onclick=()=>{if(recapReady&&!G.buyCards('tenPull'))refreshPurchaseActions();};$('roundSummaryAgainHundred').onclick=()=>{if(recapReady&&!G.buyCards('hundredPull'))refreshPurchaseActions();};
+  globalThis.PackRoundSummary={show,showPurchase:options=>show({...options,purchase:true}),hide,get visible(){return!root.hidden;},get phase(){return sequence?.phase||'recap';}};
+  if(G.save.cardPurchase&&!G.save.cardPurchase.dismissed)queueMicrotask(()=>show({purchase:true}));else if(G.state==='round-result')queueMicrotask(show);
+})();
+/* Explicit A/B renderer for diagnosis; device detection is not a bug diagnosis. */
+(() => {
+  'use strict';
+  const android=/Android/i.test(navigator.userAgent||'');
+  const renderer=null,safeCanvas=false;
+  const tbs=android&&/TBS\/|MQQBrowser\//i.test(navigator.userAgent||'');
+  // Keep the compatibility default, but honor an explicit original-renderer
+  // comparison: software-backed Canvas2D also lost its context on the affected phone.
+  const software2D=renderer==='software'||(tbs&&renderer!=='original'),canvas2D=Object.freeze(software2D?{willReadFrequently:true}:{});
+  // The arena's Canvas2D compatibility setting is not a card shader failure.
+  // Both phone and desktop cards use the same WebGL material. Only an explicit
+  // diagnostic renderer forces card fallback; production removes that override.
+  const disableCardWebGL=renderer==='software'||safeCanvas,cardCanvas2D=Object.freeze(disableCardWebGL?canvas2D:{});
+  const profile=Object.freeze({android,tbs,software2D,canvas2D,disableWebGL:software2D||safeCanvas,disableCardWebGL,cardCanvas2D,safeCanvas,maxDPR:safeCanvas?1:2,effectDPR:safeCanvas?1:2,fps:safeCanvas?30:60,openingLimit:safeCanvas?6:18,treasureLimit:safeCanvas?32:128,treasurePerPack:safeCanvas?8:32,dropLimit:safeCanvas?2:4,particleLimit:safeCanvas?80:260});
+  globalThis.KaikaRuntime=profile;
+  document.documentElement.classList.toggle('android-canvas',safeCanvas);
+})();
+.round-summary.is-cinematic{background:transparent}.round-summary.is-cinematic>:not(.round-settlement){visibility:hidden;pointer-events:none}
+.round-settlement{position:absolute;inset:0;z-index:8;overflow:hidden;background:transparent;color:#ecede0;isolation:isolate}
+.settlement-scene{position:absolute;inset:0}.round-settlement .kk-embedded-stage{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;background:#17242a;border:0;border-radius:0;box-shadow:none;margin:0;padding:0}
+.round-settlement .kk-stage-content{display:grid;grid-template-rows:40px minmax(0,1fr) 46px 44px;justify-items:center;align-items:center;gap:12px;padding:58px 20px 16px}
+.round-settlement .kk-stage-title{font-size:21px;line-height:1.3;min-height:0;color:#f1d598;text-shadow:0 2px #0c1c24}
+.round-settlement .kk-stage-card{position:relative;width:min(66vw,245px,calc((100dvh - 324px)*.73));align-self:center}
+.round-settlement .kk-stage-result{font-size:12px;line-height:1.65;min-height:0;max-height:46px;overflow:hidden;color:#c2d0c9;margin:0;text-align:center}
+.round-settlement .kk-stage-actions{gap:10px;min-height:44px;width:100%}.round-settlement .kk-stage-actions button{font-size:14px;padding:8px 16px;min-height:42px;border-width:2px}
+.settlement-intro{position:absolute;inset:0;width:100%;height:100%;z-index:8;image-rendering:pixelated}.settlement-intro[hidden]{display:none}
+.settlement-bar{position:absolute;left:0;right:0;top:0;z-index:12;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:8px 16px;background:#17242a;font:13px KaikaPixel,sans-serif;color:#b5c5be}
+.settlement-all{border:0;background:transparent;box-shadow:none;color:#e6c78d;font:12px KaikaPixel,sans-serif;padding:7px 0;cursor:pointer}
+.settlement-caption{position:absolute;left:0;right:0;bottom:28px;text-align:center;z-index:9;color:#a5b5b0;font:12px KaikaPixel,sans-serif;margin:0;pointer-events:none}.settlement-caption[hidden]{display:none}
+.settlement-quantity{position:absolute;right:-8px;bottom:3px;z-index:8;color:#f4d185;background:#16262bd9;padding:3px 7px;font:18px KaikaPixel,sans-serif;pointer-events:none}.settlement-quantity:empty{display:none}
+@media(max-height:650px){.round-settlement .kk-stage-content{padding:50px 12px 12px;grid-template-rows:28px minmax(0,1fr) 34px 42px;gap:8px}.round-settlement .kk-stage-title{font-size:18px}.round-settlement .kk-stage-result{font-size:11px;max-height:34px}.settlement-bar{font-size:12px}.settlement-quantity{font-size:15px}}
+/* Reference settlement choreography: stamp -> gather -> rarity reveal -> collect -> recap. */
+(() => {
+  'use strict';
+  const FX=KaikaFX,P=PackProgression,E=PackEffects,A=PackCardArt;
+  const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),lerp=(a,b,k)=>a+(b-a)*k,out=k=>1-(1-k)**3;
+  function atLevel(row,level){return A.loadoutModel(PackGame.save.loadout,PackDeckRules.CARDS.findIndex(c=>c.id===row.id),{level:Math.max(1,level),quality:row.quality,shiny:!!row.shiny,forceKnown:true});}
+  function play(parent,harvest,sourceRows,complete,options={}){
+    const allowed=options.allCards?sourceRows:P.runRevealRows(harvest),rows=sourceRows.filter(v=>allowed.some(a=>a.id===v.id&&a.quality===v.quality&&a.shiny===v.shiny)).map(v=>({...v})).sort((a,b)=>a.quality-b.quality||a.id.localeCompare(b.id)),total=rows.reduce((n,v)=>n+v.count,0),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const host=document.createElement('div');host.className='round-settlement';host.dataset.phase='stamp';
+    host.innerHTML='<div class="settlement-bar"><span class="settlement-progress">本局结算</span><button type="button" class="settlement-all">全部翻开</button></div><div class="settlement-scene"></div><canvas class="settlement-intro" aria-hidden="true"></canvas><p class="settlement-caption">点击加速</p>';
+    parent.append(host);host.querySelector('.settlement-progress').textContent=options.purchase?'抽卡结算':'本局结算';const scene=host.querySelector('.settlement-scene'),canvas=host.querySelector('canvas'),ctx=canvas.getContext('2d'),bar=host.querySelector('.settlement-progress'),caption=host.querySelector('.settlement-caption');
+    let cancelled=false,stage=null,speed=1,raf=0,advance=null,abortAnimation=null,gameCanvas=null,previousVisibility='',shown=new Set();
+    const done=new Promise(resolve=>{
+      const cleanup=()=>{cancelled=true;if(raf)cancelAnimationFrame(raf);abortAnimation?.();advance?.();advance=null;stage?.finish();stage=null;if(gameCanvas)gameCanvas.style.visibility=previousVisibility;removeEventListener('resize',resize);document.removeEventListener('keydown',key);host.remove();resolve();};
+      const finish=()=>{if(cancelled)return;cleanup();complete();};
+      const key=e=>{if(e.key==='Escape'){e.preventDefault();finish();}};
+      const resize=()=>{const r=host.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);canvas.width=Math.round(r.width*d);canvas.height=Math.round(r.height*d);ctx.setTransform(d,0,0,d,0,0);stage?.resize();};
+      const anim=(seconds,draw)=>new Promise((res,rej)=>{abortAnimation=()=>rej(new DOMException('Closed','AbortError'));let elapsed=0,last=performance.now();const frame=now=>{if(cancelled){rej(new DOMException('Closed','AbortError'));return;}if(!document.hidden)elapsed+=Math.min(.05,(now-last)/1000)*speed;last=now;const k=seconds<=0?1:clamp(elapsed/seconds,0,1);draw(k);if(k===1){abortAnimation=null;res();return;}raf=requestAnimationFrame(frame);};raf=requestAnimationFrame(frame);});
+      const makeStage=row=>{
+        const progress=harvest.progress?.[row.id],before=progress&&!shown.has(row.id)?Math.max(1,progress.before):FX.dropPops.model(row).level;
+        stage=FX.createEmbedded(scene,atLevel(row,before));if(!stage)throw Error('Card stage is occupied');
+        stage.fast=reduce;stage.dialog.dataset.kind='settlement-reveal';stage.dialog.querySelector('.kk-stage-close').hidden=true;
+        const old=stage.confirm,button=old.cloneNode(true);old.replaceWith(button);stage.confirm=button;
+        button.addEventListener('click',()=>{advance?.();advance=null;});stage.dialog.style.visibility='hidden';stage.card.state.faceDown=true;stage.card.state.flip=Math.PI;stage.card.state.info=0;
+        return stage;
+      };
+      const intro=async()=>{
+        const r=host.getBoundingClientRect(),w=r.width,h=r.height,game=document.getElementById('game'),gr=game.getBoundingClientRect(),snapshot=document.createElement('canvas');snapshot.width=game.width;snapshot.height=game.height;snapshot.getContext('2d').drawImage(game,0,0);
+        gameCanvas=game;previousVisibility=game.style.visibility;game.style.visibility='hidden';
+        const shownCards=rows.length?Math.min(12,total):0,center={x:w*.5,y:h*.51},bigWidth=stage?.holder.getBoundingClientRect().width||Math.min(w*.62,245),cardHeight=bigWidth*756/552,stagger=clamp(.5/Math.max(1,shownCards),.05,.11),gatherTime=shownCards?.24+stagger*(shownCards-1)+.34:.5,span=.43+gatherTime+.24;
+        const slots=Array.from({length:shownCards},(_,i)=>{let offset=i===shownCards-1?total-1:Math.floor(i*total/Math.max(1,shownCards));const row=rows.find(v=>(offset-=v.count)<0),quality=row?.quality||0,el=document.querySelector('#harvestQualities [data-quality="'+quality+'"]')||document.getElementById('harvestQualities'),source=options.purchase?parent.querySelector('#roundSummaryCount'):el,b=source.getBoundingClientRect();return{from:{x:b.x+b.width/2-r.x,y:b.y+b.height/2-r.y},delay:.43+i*stagger,sign:i%2?1:-1,quality};});
+        const pieces=PackGame.packs.flatMap((p,i)=>Array.from({length:6},(_,j)=>({x:gr.x+p.x-r.x,y:gr.y+p.y-r.y,vx:Math.cos(i*2+j)*80,vy:Math.sin(i+j)*60-35,size:3+j%3,color:j%2?'#d8cdb9':'#625b55'}))).slice(0,90);
+        const source=stage?.card.canvas;let stampSound=false,lastLanded=0;
+        await anim(reduce?.06:span,k=>{
+          const t=k*span;ctx.clearRect(0,0,w,h);ctx.globalAlpha=t<.43?1:Math.max(0,1-(t-.43)/.3);ctx.drawImage(snapshot,gr.x-r.x,gr.y-r.y,gr.width,gr.height);
+          ctx.globalAlpha=t<.15?.32*t/.15:lerp(.32,.98,clamp((t-.43)/.3,0,1));ctx.fillStyle='#111e25';ctx.fillRect(0,0,w,h);
+          if(t>.15&&t<.45&&!reduce){const q=(t-.15)/.3;ctx.globalAlpha=(1-q)*.65;ctx.strokeStyle='#ecd2a6';ctx.lineWidth=2;ctx.beginPath();ctx.arc(w*.5,h*.38,out(q)*w*.7,0,Math.PI*2);ctx.stroke();}
+          if(t>.61&&t<span-.24&&rows.length&&!reduce){const rarity=rows.at(-1).quality,glow=[0,.22,.34,.5,.66,.85][rarity];ctx.globalAlpha=glow*.2;ctx.fillStyle=FX.config.colors[rarity];ctx.beginPath();ctx.ellipse(center.x,center.y,bigWidth*.48,cardHeight*.38,0,0,Math.PI*2);ctx.fill();}
+          if(t>.15&&t<.65&&!reduce)for(const p of pieces){const e=t-.15;ctx.globalAlpha=Math.max(0,1-e/.5);ctx.fillStyle=p.color;ctx.fillRect(p.x+p.vx*e,p.y+p.vy*e+160*e*e,p.size,p.size);}
+          if(t<.61&&!reduce){const a=t<.43?1:1-(t-.43)/.18,q=clamp(t/.15,0,1),scale=t<.15?lerp(2.6,1,q*q):1;ctx.save();ctx.translate(w*.5,h*.38);ctx.rotate(lerp(.2,-.07,q));ctx.scale(scale,scale);ctx.globalAlpha=Math.max(0,a);ctx.textAlign='center';ctx.font='900 '+Math.min(52,w*.13)+'px KaikaPixel';ctx.lineWidth=8;ctx.strokeStyle='#102028';ctx.strokeText(options.title||'时间到！',0,0);ctx.fillStyle='#f5d5a2';ctx.fillText(options.title||'时间到！',0,0);ctx.restore();}
+          if(t>=.15&&!stampSound){stampSound=true;if(!options.purchase)globalThis.PackHaptics?.play('round-end');FX.Sound.play(options.purchase?'card_land':'time_up',-3);}let landed=0;
+          for(const [i,slot]of slots.entries()){
+            const q=clamp((t-slot.delay)/.24,0,1);if(q<=0)continue;if(q===1)landed++;
+            const e=1-(1-q)**2,to={x:center.x,y:center.y-i*3.5},cx=(slot.from.x+to.x)/2+slot.sign*w*.35,cy=(slot.from.y+to.y)/2-h*.3;
+            let x=(1-e)**2*slot.from.x+2*(1-e)*e*cx+e*e*to.x,y=(1-e)**2*slot.from.y+2*(1-e)*e*cy+e*e*to.y,scale=lerp(.08,.42,e),angle=lerp(slot.sign*.5,i%2?.025:-.025,e),alpha=1;
+            const landedAge=t-slot.delay-.24;if(landedAge>0&&landedAge<.14)scale*=1+(.035+i*.005)*Math.sin(landedAge/.14*Math.PI);
+            const enter=clamp((t-(span-.24))/.24,0,1);if(enter>0){if(i===slots.length-1){const b=stage.holder.getBoundingClientRect();x=lerp(x,b.x+b.width/2-r.x,out(enter));y=lerp(y,b.y+b.height/2-r.y,out(enter));scale=lerp(.42,1,out(enter));angle*=1-enter;}else alpha=1-enter;}
+            ctx.save();ctx.translate(x,y);ctx.rotate(angle);ctx.globalAlpha=alpha;ctx.imageSmoothingEnabled=false;const drawWidth=bigWidth*752/552*scale,drawHeight=cardHeight*976/756*scale;if(source?.width)ctx.drawImage(source,-drawWidth/2,-drawHeight/2,drawWidth,drawHeight);ctx.restore();
+          }
+          if(t>.55&&t<span-.2){ctx.globalAlpha=1;ctx.textAlign='center';ctx.fillStyle='#f0c577';ctx.font='20px KaikaPixel';ctx.fillText(shownCards?'收拢卡牌  '+P.format(Math.min(total,Math.round(landed/shownCards*total)))+' / '+P.format(total):total?'本局获得 '+P.format(total)+' 张卡牌':'这局没有开出卡牌',w*.5,h*.76);}
+          if(landed>lastLanded){FX.Sound.play('card_land',-8+Math.min(4,landed*.4),1.3-Math.min(.3,landed*.025));lastLanded=landed;}
+          host.dataset.phase=t<.43?'stamp':t<span-.24?'gather':'enter';
+        });
+        snapshot.width=snapshot.height=0;canvas.hidden=true;caption.hidden=true;
+      };
+      host.querySelector('.settlement-all').onclick=e=>{e.stopPropagation();finish();};canvas.onclick=()=>{speed=3;caption.textContent='加速中';};document.addEventListener('keydown',key);addEventListener('resize',resize);resize();
+      host.cancel=cleanup;
+      (async()=>{
+        try{
+          if(rows.length)makeStage(rows[0]);await intro();if(cancelled)return;
+          if(!rows.length){finish();return;}
+          for(let i=0;i<rows.length;i++){
+            const row=rows[i];if(i)makeStage(row);if(cancelled)return;
+            bar.textContent=(options.purchase?'抽卡结算  ':'本局结算  ')+(i+1)+' / '+rows.length;host.dataset.phase='reveal';host.dataset.index=String(i);stage.dialog.style.visibility='';stage.running=true;
+            const qty=document.createElement('span');qty.className='settlement-quantity';qty.textContent=row.count>1?'×'+P.format(row.count):'';stage.holder.append(qty);
+            if(reduce){stage.card.state.faceDown=false;stage.card.state.flip=0;stage.card.state.info=1;stage.title.textContent=FX.config.names[row.quality]+' · '+stage.card.model.name;stage.result.textContent=stage.card.model.description;}else await stage.reveal();
+            if(cancelled)return;stage.running=false;stage.skip.hidden=true;stage.confirm.hidden=false;stage.confirm.textContent=i===rows.length-1?'收好，查看总结':'收好，下一张';host.dataset.phase='choose';stage.confirm.focus({preventScroll:true});
+            await new Promise(res=>{advance=res;});if(cancelled)return;
+            stage.confirm.hidden=true;const progress=harvest.progress?.[row.id],target=progress?atLevel(row,progress.after):FX.dropPops.model(row);
+            if(progress&&!shown.has(row.id)&&target.stage>stage.card.model.stage&&!reduce){stage.next=target;host.dataset.phase='evolve';await stage.evolve();await stage.wait(.3);}else if(progress)stage.card.set(target);
+            shown.add(row.id);host.dataset.phase='collect';if(!reduce)await stage.collect();stage.finish();stage=null;
+          }
+          finish();
+        }catch(error){if(error.name!=='AbortError'&&!cancelled){console.error('Settlement sequence:',error);finish();}}
+      })();
+    });
+    return{done,cancel:()=>host.cancel?.(),get phase(){return host.dataset.phase;}};
+  }
+  globalThis.PackSettlement={play};
+})();
+/* Fixed orthogonal layout for the 26 talents. Labels have their own clear gutters. */
+(() => {
+  'use strict';
+  const nodes={
+    time:[800,80,'时','root'],
+    capacity:[160,280,'量','energy'],sharp:[480,280,'斩','blade'],supply:[800,280,'速','supply'],value:[1280,280,'财','fortune'],
+    recharge:[160,500,'回','energy'],range:[480,500,'域','blade'],pack2:[800,500,'贰','supply'],fallSlow:[1040,500,'缓','supply'],spirit:[1280,500,'灵','fortune'],cardGain:[1520,500,'叠','fortune'],
+    infiniteUnlock:[160,720,'启','energy'],boss:[480,720,'丑','blade'],pack3:[800,720,'叁','supply'],packBurst:[1040,720,'群','supply'],shinyUnlock:[1280,720,'异','fortune'],luck:[1520,720,'幸','fortune'],
+    infinite:[160,940,'∞','energy'],pack4:[800,940,'肆','supply'],packRain:[1040,940,'雨','supply'],shinyChance:[1280,940,'彩','fortune'],experience:[1520,940,'历','fortune'],
+    pack5:[800,1160,'伍','supply'],goldEvent:[1760,1160,'金','fortune'],tenPull:[1760,1380,'抽','fortune'],hundredPull:[1760,1600,'百','fortune']
+  };
+  const routes={
+    'time:capacity':[[800,80],[320,80],[320,220],[160,220],[160,280]],
+    'time:sharp':[[800,80],[600,80],[600,200],[480,200],[480,280]],
+    'time:supply':[[800,80],[980,80],[980,200],[800,200],[800,280]],
+    'time:value':[[800,80],[1100,80],[1100,220],[1280,220],[1280,280]],
+    'capacity:recharge':[[160,280],[60,280],[60,500],[160,500]],
+    'capacity:infiniteUnlock':[[160,280],[280,280],[280,720],[160,720]],
+    'recharge:infiniteUnlock':[[160,500],[240,500],[240,670],[160,670],[160,720]],
+    'infiniteUnlock:infinite':[[160,720],[60,720],[60,940],[160,940]],
+    'sharp:range':[[480,280],[360,280],[360,500],[480,500]],
+    'sharp:boss':[[480,280],[580,280],[580,650],[480,650],[480,720]],
+    'supply:boss':[[800,280],[640,280],[640,720],[480,720]],
+    'supply:fallSlow':[[800,280],[1040,280],[1040,500]],
+    'supply:packBurst':[[800,280],[1120,280],[1120,720],[1040,720]],
+    'packBurst:packRain':[[1040,720],[960,720],[960,940],[1040,940]],
+    'supply:pack2':[[800,280],[920,280],[920,500],[800,500]],
+    'pack2:pack3':[[800,500],[700,500],[700,720],[800,720]],
+    'pack3:pack4':[[800,720],[920,720],[920,940],[800,940]],
+    'pack4:pack5':[[800,940],[680,940],[680,1160],[800,1160]],
+    'spirit:pack5':[[1280,500],[1400,500],[1400,1160],[800,1160]],
+    'tenPull:hundredPull':[[1760,1380],[1880,1380],[1880,1600],[1760,1600]],
+    'goldEvent:tenPull':[[1760,1160],[1640,1160],[1640,1380],[1760,1380]],
+    'value:goldEvent':[[1280,280],[1840,280],[1840,1160],[1760,1160]],
+    'value:spirit':[[1280,280],[1160,280],[1160,500],[1280,500]],
+    'value:cardGain':[[1280,280],[1520,280],[1520,500]],
+    'spirit:shinyUnlock':[[1280,500],[1400,500],[1400,720],[1280,720]],
+    'shinyUnlock:shinyChance':[[1280,720],[1160,720],[1160,940],[1280,940]],
+    'cardGain:luck':[[1520,500],[1640,500],[1640,720],[1520,720]],
+    'cardGain:experience':[[1520,500],[1680,500],[1680,940],[1520,940]]
+  };
+  const groups={all:Object.keys(nodes),energy:['capacity','recharge','infiniteUnlock','infinite'],blade:['sharp','range','boss'],supply:['supply','packBurst','packRain','fallSlow','pack2','pack3','pack4','pack5'],fortune:['value','spirit','cardGain','shinyUnlock','shinyChance','luck','experience','goldEvent','tenPull','hundredPull']};
+  globalThis.PackSkillLayout={width:1960,height:1740,nodes,routes,groups};
+})();
+*{box-sizing:border-box} :root{--ground:#101110;--surface:#1b1d1a;--raised:#282c24;--text:#f4f5ec;--muted:#a7ae9d;--accent:#d0ef89;--border:#30362b;--dim:#838d78;font-family:Inter,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--text);background:var(--ground);font-synthesis:none}body{margin:0}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;transition:background .18s,color .18s,transform .18s}a{color:inherit;text-decoration:none}button:disabled{cursor:not-allowed;color:#929987}button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}button:not(:disabled):active{transform:translateY(1px)}[hidden]{display:none!important}.app{max-width:1560px;margin:auto;padding:0 36px}.header{height:85px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border)}.brand{display:flex;gap:11px;align-items:center}.brand svg{width:31px;height:36px;stroke:var(--accent);fill:none;stroke-width:2.2}.brand>span{font-weight:700;font-size:22px;letter-spacing:-1.2px}.brand small{display:block;letter-spacing:1.3px;font-size:11px;font-weight:400;color:var(--muted);margin-top:3px}.header nav{display:flex;gap:35px;align-self:stretch}.nav{font-size:13px;color:var(--muted);position:relative;padding:0 2px}.nav.active{color:var(--text)}.nav.active:after{content:"";height:2px;background:var(--text);position:absolute;bottom:-1px;left:0;right:0}.nav>span{font-size:11px;padding:3px 7px;background:var(--raised);border-radius:4px;margin-left:5px}.header-end{display:flex;align-items:center;gap:12px}.local-save{font-size:11px;color:var(--muted);display:flex;gap:7px;align-items:center;margin-right:8px}.local-save i,.live-label i{height:5px;width:5px;background:var(--accent);border-radius:50%}.icon-button{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--border);border-radius:50%;font-size:15px;line-height:1;flex-shrink:0}.icon-button:hover{background:var(--raised)}.icon-button svg{width:16px;height:16px;stroke:currentColor;stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round}.page-heading{display:flex;align-items:center;justify-content:space-between;padding:26px 0 23px}.page-heading h1{font-size:27px;font-weight:600;letter-spacing:-1px;margin:0}.page-heading p{font-size:12px;color:var(--muted);margin:8px 0 0}.lifetime{display:flex;align-items:baseline;gap:8px;color:var(--muted);font-size:11px}.lifetime strong{color:var(--text);font-size:22px;font-weight:500;font-variant-numeric:tabular-nums}.resource-strip{display:grid;grid-template-columns:1.18fr 1fr 1fr 1fr;padding:0 0 24px;gap:20px}.resource{display:flex;align-items:flex-start;flex-direction:column;gap:5px;border-right:1px solid var(--border);padding-left:23px;min-width:0;text-align:left}.resource:first-child{padding-left:0}.resource:last-child{border:0}.resource>span{font-size:12px;color:var(--muted)}.resource strong{font-size:30px;font-weight:500;letter-spacing:-1px;font-variant-numeric:tabular-nums;line-height:1.2}.resource.coins strong{color:var(--accent)}.resource small{font-size:11px;color:var(--dim);line-height:1.4}.inventory-resource:hover strong{color:var(--accent)}.inventory-resource>span{width:100%;display:flex;justify-content:space-between;padding-right:10px}.play-layout{display:grid;grid-template-columns:minmax(0,1fr) 314px;gap:24px;align-items:start}.play-column{min-width:0}.arena{height:430px;position:relative;background:var(--surface);border-radius:14px;overflow:hidden;isolation:isolate}.arena canvas{position:absolute;inset:0;display:block;width:100%;height:100%;touch-action:none}.arena.is-playing{cursor:crosshair}.arena-top{position:absolute;z-index:2;inset:18px 22px auto;display:flex;align-items:center;justify-content:flex-end;pointer-events:none;gap:12px}.arena-top button{pointer-events:auto}.live-label{font-size:11px;display:flex;align-items:center;gap:7px;color:#bdc5b1;white-space:nowrap}.live-label i{background:#8a947d}.is-playing .live-label i{background:var(--accent)}.stage-tools{display:flex;gap:12px;align-items:center}.stage-level{font-size:11px;color:#a0ad91}.idle-copy{position:absolute;left:6.5%;top:22%;pointer-events:none;z-index:1}.arena-kicker{font-size:11px;color:#b3bbaa;margin:0}.idle-copy h2{font-size:35px;line-height:1.35;letter-spacing:-1.6px;font-weight:600;margin:13px 0}.idle-copy>p:last-child{font-size:12px;line-height:1.9;color:#a8b09e;letter-spacing:.3px;margin:16px 0 0}.arena-bottom{position:absolute;left:6.5%;bottom:52px;z-index:2}.start-button{display:flex;align-items:center;justify-content:space-between;gap:32px;background:var(--text);color:#1c2415;border-radius:6px;padding:14px 19px;font-size:13px;font-weight:600;min-height:46px}.start-button:hover{background:var(--accent)}.start-button:disabled{background:#363e2d;color:#929e84}.start-button span{font-size:18px}.gesture{color:#9ca68f;font-size:11px;margin-top:11px}.stage-caption{position:absolute;bottom:17px;left:22px;right:22px;display:flex;justify-content:space-between;font-size:11px;color:#8b997a;pointer-events:none;gap:14px}.field-info{position:absolute;top:62px;left:22px;display:flex;gap:14px;pointer-events:none}.field-info span{font-size:11px;color:#98a687}.playing-tip{position:absolute;bottom:45px;left:16px;right:16px;text-align:center;color:#9aa98a;font-size:11px;pointer-events:none}.combo{position:absolute;pointer-events:none;top:70px;right:24px;color:var(--accent);font-size:22px;font-weight:600;opacity:0;transition:opacity .2s;text-align:right}.combo.show{opacity:1}.combo small{display:block;font-size:11px;font-weight:400;margin-top:4px;color:var(--muted)}.frenzy-banner{position:absolute;top:112px;left:22px;color:var(--accent);font-size:18px;font-weight:600;pointer-events:none}.frenzy-banner span{display:block;font-size:11px;font-weight:400;margin-top:6px}.pause-overlay{position:absolute;inset:0;background:#1b1d1af5;display:flex;flex-direction:column;justify-content:center;align-items:center;z-index:4;text-align:center;padding:25px}.pause-overlay p{font-size:12px;color:var(--muted)}.pause-overlay h2{font-size:34px;margin:12px 0 27px;font-weight:500;letter-spacing:-1px}.blade-momentum{display:flex;gap:12px;align-items:center;margin:17px 0 20px;flex-wrap:wrap}.blade-momentum>div:first-child{display:flex;gap:12px;align-items:center;font-size:11px}.blade-momentum strong{color:var(--accent);font-size:11px;font-weight:500;min-width:42px}.energy-track{width:100px;height:4px;background:#343d2b;overflow:hidden;border-radius:4px}.energy-track i,.goal-track i{display:block;height:100%;width:0;background:var(--accent);border-radius:4px;transition:width .15s}.blade-momentum p{font-size:11px;color:var(--dim);margin:0}.journey{padding:18px 0 0;border-top:1px solid var(--border)}.journey-header{display:flex;align-items:center;justify-content:space-between;gap:15px}.journey h2{font-size:14px;font-weight:500;margin:0}.tier-control{display:flex;align-items:center;gap:8px;font-size:11px}.tier-control>span{color:var(--muted);margin-right:5px}.tier-control button{height:25px;width:25px;background:var(--raised);border-radius:5px;font-size:16px}.tier-control button:hover:not(:disabled){background:#3d4b2d}.tier-control button:disabled{opacity:.4}.tier-control strong{font-weight:500;min-width:17px;text-align:center;font-variant-numeric:tabular-nums}.regions{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:15px}.region{display:flex;gap:10px;align-items:center;padding:12px;background:var(--surface);border-radius:8px;text-align:left;min-width:0;position:relative}.region.active{background:#2a3320}.region:not(:disabled):hover{background:#303a25}.region.active:after{content:"";position:absolute;right:12px;top:15px;width:5px;height:5px;background:var(--accent);border-radius:50%}.region svg{width:25px;height:35px;flex-shrink:0}.region b{display:block;font-size:12px;font-weight:500;margin-bottom:6px}.region small{font-size:11px;display:block;color:var(--dim);line-height:1.3}.region:disabled svg{opacity:.4;filter:grayscale(1)}.journey-note{font-size:11px;color:var(--dim);line-height:1.7;margin:12px 0 0}.workshop{background:var(--surface);border-radius:14px;padding:22px}.workshop-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}.workshop-heading h2{font-size:17px;margin:0;font-weight:500}.workshop-heading p{color:var(--dim);font-size:11px;margin:7px 0 0}.workshop-heading>span{font-size:11px;color:var(--muted)}.upgrade{padding:15px 0;border-top:1px solid #30362b}.upgrade-heading{display:flex;align-items:center;gap:10px}.upgrade-icon{width:27px;flex-shrink:0;stroke:#c4d2b0;fill:none;stroke-width:1.4;height:27px}.upgrade-name{flex:1}.upgrade-name h3{font-size:13px;font-weight:500;margin:0}.upgrade-name small{display:block;font-size:11px;color:var(--dim);margin-top:5px}.upgrade-level{font-size:11px;color:var(--muted)}.upgrade-effect{font-size:12px;color:#c4d7af;margin:13px 0 11px;line-height:1.5}.upgrade-effect span{color:var(--dim);margin:0 7px}.upgrade-buy{width:100%;display:flex;justify-content:space-between;align-items:center;font-size:12px;padding:10px 12px;background:#343e29;border-radius:5px;min-height:38px;color:var(--accent)}.upgrade-buy:hover:not(:disabled){background:#495c33}.upgrade-buy:disabled{background:#262c22;color:#909b82}.upgrade-buy strong{font-size:12px;font-weight:500;font-variant-numeric:tabular-nums}.upgrade-buy small{font-size:11px}.next-goal{border-top:1px solid #30362b;margin-top:1px;padding-top:17px}.goal-label{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:11px;gap:7px}.next-goal h3{font-weight:500;font-size:13px;margin:11px 0 7px}.next-goal p{color:var(--dim);font-size:11px;line-height:1.7;margin:0}.goal-track{height:3px;border-radius:3px;overflow:hidden;background:#38422e;margin-top:13px}.warehouse-link{display:flex;justify-content:space-between;gap:12px;text-align:left;align-items:center;width:100%;padding:17px 0 0;margin-top:18px;border-top:1px solid #30362b}.warehouse-link>span{font-size:22px;color:var(--accent)}.warehouse-link div>span{font-size:12px}.warehouse-link small{display:block;color:var(--dim);font-size:11px;margin-top:7px}.warehouse-link:hover div>span{color:var(--accent)}.footer{display:flex;justify-content:space-between;font-size:11px;color:var(--dim);padding:23px 0 26px;gap:15px}.mini-pack{width:32px;height:43px;flex-shrink:0;transform:rotate(-8deg)}dialog{background:#1b1d1a;color:var(--text);border:1px solid #3d4434;border-radius:14px;width:min(820px,calc(100% - 32px));max-height:88vh;padding:28px;scrollbar-color:#465238 #1b1d1a;scrollbar-width:thin}dialog::backdrop{background:#090b09d9}.dialog-heading{display:flex;align-items:center;justify-content:space-between;gap:15px}.dialog-heading h2{font-size:25px;font-weight:500;letter-spacing:-1px;margin:0;line-height:1.5}.dialog-heading h2 small{font-size:12px;color:var(--muted);margin-left:10px;font-weight:400;letter-spacing:0;display:inline-block}.dialog-heading p{font-size:12px;color:var(--muted);margin:8px 0 0}.dialog-heading .icon-button{font-size:23px}.collection-tabs{display:flex;gap:25px;margin:22px 0;border-bottom:1px solid var(--border)}.collection-tabs button{font-size:13px;color:var(--muted);padding:0 0 13px;position:relative}.collection-tabs button.selected{color:var(--text)}.collection-tabs button.selected:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:2px;background:var(--accent)}.collection-tabs button span{font-size:11px;margin-left:6px}.collection-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.collection-item{text-align:center;padding:24px 15px 17px;background:#252c20;border-radius:9px}.collection-item>.mini-pack{width:74px;height:106px;margin-bottom:12px}.collection-item h3{font-size:14px;font-weight:500;margin:0}.collection-item p{font-size:11px;color:var(--muted);margin:9px 0 12px;line-height:1.7}.collection-item strong{font-size:23px;font-weight:500;display:block;color:var(--accent);margin-bottom:15px}.collection-item button{width:100%;background:#3a472b;color:var(--accent);border-radius:5px;min-height:38px;font-size:12px}.collection-item button:disabled{background:#30362b;color:var(--dim)}.open-all-row{display:flex;justify-content:space-between;gap:20px;align-items:center;margin:20px 0 0}.open-all-row p{font-size:11px;color:var(--muted);line-height:1.8;margin:0}.open-all-row .start-button{flex-shrink:0}.cards-summary{font-size:12px;color:var(--accent);line-height:1.9;margin-bottom:15px;display:flex;flex-wrap:wrap;gap:4px 20px}.cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.collection-card{padding:19px;background:#252c20;border-radius:8px;position:relative;overflow:hidden;min-height:190px}.collection-card:before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--card-color)}.collection-card.unknown{background:#22271f}.collection-card.unknown:before{background:#3e4934}.collection-card .card-symbol{width:40px;height:40px;color:var(--card-color);margin:8px 0 18px}.card-symbol svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.4}.collection-card.unknown .card-symbol{color:#7b886b}.collection-card h3{font-size:14px;font-weight:500;margin:0}.collection-card .card-effect{color:var(--accent);font-size:12px;margin:10px 0}.collection-card.unknown .card-effect{color:var(--dim)}.card-count{display:flex;justify-content:space-between;gap:5px;font-size:11px;color:var(--muted);margin-top:17px}.card-progress{height:3px;background:#3b4631;margin-top:9px}.card-progress i{display:block;height:100%;background:var(--card-color)}.storage-note{font-size:11px;color:var(--dim);margin:22px 0 0;line-height:1.7}.reveal-area{background:#303c24;border-radius:7px;padding:17px;margin-top:20px;color:var(--accent);font-size:12px;line-height:1.9}.reveal-area b{font-weight:500;color:var(--text);display:block;margin-bottom:6px}.reveal-area .reveal-list{display:flex;gap:5px 18px;flex-wrap:wrap}.how-list{padding:0;list-style:none;counter-reset:how;margin:23px 0}.how-list li{counter-increment:how;position:relative;padding:8px 0 13px 35px}.how-list li:before{content:counter(how) ".";position:absolute;left:0;color:var(--accent);font-size:15px}.how-list b{font-size:14px;font-weight:500}.how-list p{font-size:12px;color:var(--muted);line-height:1.9;margin:8px 0}.help-foot{color:#a3af94;line-height:1.9;font-size:11px;margin:12px 0 23px}.offline-intro{font-size:13px;color:var(--muted);margin:20px 0}.offline-stats{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:25px 0}.offline-stats>div{display:flex;flex-direction:column;gap:10px;background:#293421;border-radius:8px;padding:20px}.offline-stats span,.offline-stats small{font-size:12px;color:var(--muted)}.offline-stats strong{color:var(--accent);font-size:36px;font-weight:500;font-variant-numeric:tabular-nums}#toast{position:fixed;bottom:25px;left:50%;transform:translate(-50%,20px);background:var(--text);color:#17200e;border-radius:7px;padding:13px 20px;font-size:12px;z-index:10;opacity:0;pointer-events:none;transition:.25s;max-width:90%;text-align:center;line-height:1.7}#toast.show{opacity:1;transform:translate(-50%,0)}.upgrade.just-bought .upgrade-name h3{color:var(--accent)}@media(min-width:1450px){.app{padding:0 48px}.arena{height:475px}.play-layout{grid-template-columns:minmax(0,1fr) 330px;gap:28px}.idle-copy h2{font-size:40px}.arena-bottom{bottom:58px}}@media(max-width:1100px){.app{padding:0 24px}.play-layout{grid-template-columns:minmax(0,1fr) 282px;gap:18px}.workshop{padding:19px}.arena{height:460px}.idle-copy h2{font-size:32px}.idle-copy>p:last-child{max-width:215px}.stage-caption span:last-child{display:none}.regions{gap:7px}.region{padding:11px 8px;gap:7px}.region svg{display:none}.region.active:after{right:8px;top:12px}.region b{font-size:11px}.region small{font-size:11px}.journey-header{align-items:flex-start;flex-direction:column}.local-save{display:none}.blade-momentum{gap:10px}.blade-momentum p{width:100%}}@media(max-width:800px){.app{padding:0 18px}.header{height:76px}.brand>span{font-size:20px}.brand svg{width:27px}.brand small{font-size:11px;letter-spacing:.4px}.header nav{gap:20px}.nav{font-size:12px}.header-end{gap:7px}.header-end #helpBtn{display:none}.icon-button{width:32px;height:32px}.page-heading{padding:23px 0 21px}.page-heading h1{font-size:24px}.page-heading p{font-size:11px;max-width:235px;line-height:1.7}.lifetime{gap:5px}.lifetime strong{font-size:20px}.lifetime span:first-child{display:none}.resource-strip{gap:14px;padding-bottom:21px}.resource{padding-left:14px}.resource strong{font-size:25px}.resource>span{font-size:11px}.resource small{font-size:11px}.play-layout{grid-template-columns:minmax(0,1fr) 252px;gap:15px}.workshop{padding:16px}.workshop-heading h2{font-size:15px}.upgrade-name h3{font-size:12px}.upgrade-icon{width:23px}.upgrade-effect{font-size:11px}.arena{height:495px}.idle-copy h2{font-size:29px}.idle-copy{top:20%}.idle-copy>p:last-child{max-width:180px}.arena-bottom{bottom:58px}.gesture{font-size:11px;max-width:150px;line-height:1.7}.arena-top{inset:16px 15px auto}.stage-level{font-size:11px;max-width:115px;line-height:1.5;text-align:right}.stage-tools{gap:7px}.field-info{left:15px;top:65px;gap:8px;flex-wrap:wrap;max-width:170px}.stage-caption{left:15px;right:15px;font-size:11px}.frenzy-banner{left:15px;top:105px}.combo{font-size:19px;right:15px;top:105px}.playing-tip{font-size:11px;line-height:1.7;bottom:43px;max-width:230px;margin:auto}.region small{line-height:1.5}.journey h2{font-size:13px}.footer{font-size:11px}.footer span:last-child{display:none}}@media(max-width:650px){.app{padding:0 16px}.header nav{gap:15px}.brand{gap:7px}.brand>span{font-size:18px}.brand small{font-size:11px;letter-spacing:0}.brand svg{width:25px}.nav{font-size:11px}.nav>span{margin-left:2px;padding:3px 5px}.header-end .icon-button{width:29px;height:29px}.page-heading p{max-width:265px}.resource-strip{grid-template-columns:repeat(2,1fr);gap:18px 20px}.resource{padding-left:19px}.resource:nth-child(odd){padding-left:0}.resource:nth-child(even){border:0}.resource strong{font-size:27px}.resource small{font-size:11px}.resource>span{font-size:12px}.play-layout{display:flex;flex-direction:column;gap:25px}.play-column,.workshop{width:100%}.arena{height:500px}.idle-copy{top:18%;left:7%}.idle-copy h2{font-size:34px}.idle-copy>p:last-child{max-width:none;font-size:11px}.arena-bottom{left:7%;bottom:58px}.gesture{max-width:none}.stage-level{max-width:none}.field-info{max-width:none;top:65px}.playing-tip{max-width:none}.workshop{padding:21px}.workshop-heading h2{font-size:17px}.upgrade{padding:16px 0}.upgrade-name h3{font-size:14px}.upgrade-name small{font-size:12px}.upgrade-level{font-size:12px}.upgrade-icon{width:28px;height:28px}.upgrade-effect{font-size:13px}.upgrade-buy{font-size:13px;min-height:43px}.upgrade-buy strong{font-size:13px}.journey-header{flex-direction:row;align-items:center;gap:10px}.journey h2{max-width:125px;line-height:1.6;font-size:13px}.tier-control{gap:5px}.tier-control>span{margin-right:2px}.regions{gap:8px;margin-top:14px}.region{padding:13px 9px;min-height:74px}.region b{font-size:12px}.region small{font-size:11px}.region.active:after{top:10px;right:9px;width:4px;height:4px}.blade-momentum{margin:17px 0}.blade-momentum p{font-size:11px}.collection-grid{gap:9px}.collection-item{padding:20px 10px 13px}.collection-item>.mini-pack{width:50px;height:72px}.collection-item h3{font-size:12px}.collection-item p{font-size:11px}.collection-item strong{font-size:20px}.collection-item button{font-size:11px;padding:8px 4px}.dialog-heading h2{font-size:22px}.dialog-heading h2 small{display:block;margin:3px 0 0;font-size:12px}.dialog-heading p{font-size:11px}.collection-tabs{gap:23px}.collection-tabs button{font-size:12px}.cards-grid{grid-template-columns:repeat(2,1fr);gap:10px}.collection-card{padding:16px;min-height:185px}.collection-card h3{font-size:13px}.card-count{font-size:11px;flex-wrap:wrap}.open-all-row{flex-direction:column;align-items:stretch;gap:13px}.open-all-row .start-button{align-self:flex-end;min-width:150px}.collection-tabs button span{margin-left:3px}.reveal-area{padding:14px}dialog{padding:22px 18px}.offline-stats{gap:12px}.offline-stats>div{padding:17px}.offline-stats strong{font-size:29px}.help-foot{font-size:11px}.how-list{margin:18px 0}.how-list li{padding-left:28px}.how-list p{font-size:12px}.footer{line-height:1.8}.next-goal p{font-size:12px}.next-goal h3{font-size:14px}.warehouse-link div>span{font-size:13px}}@media(prefers-reduced-motion:reduce){button,.combo,#toast,.energy-track i,.goal-track i{transition:none}}
+
+.region.active small{color:#bac9a7}
+@media(min-width:651px){.upgrade{display:grid;grid-template-columns:minmax(0,1fr) 128px;gap:0 8px;padding:12px 0}.upgrade-heading{grid-column:1/-1;min-height:25px}.upgrade-icon{width:24px;height:24px}.upgrade-effect{margin:10px 0 0;font-size:11px;align-self:center;line-height:1.6}.upgrade-buy{width:128px;margin-top:10px;min-height:35px;font-size:11px;padding:8px 9px}.upgrade-buy strong{font-size:11px}.upgrade-name h3{font-size:13px}.upgrade-level{font-size:11px}}
+@media(min-width:651px) and (max-width:900px){.upgrade{grid-template-columns:1fr}.upgrade-heading{grid-column:auto}.upgrade-buy{width:100%;margin-top:8px}.upgrade-effect{margin-top:8px}.workshop{padding:16px}}
+
+.quick-upgrades{display:none}
+@media(max-width:650px){.header{position:sticky;top:0;background:var(--ground);z-index:5}.quick-upgrades{display:flex;position:fixed;z-index:5;bottom:0;left:0;right:0;padding:10px 16px max(10px,env(safe-area-inset-bottom));gap:10px;background:#1b1d1a;border-top:1px solid #38412e}.quick-upgrades button{flex:1;display:flex;flex-direction:column;text-align:left;gap:5px;background:#36462a;border-radius:5px;padding:9px 12px;color:var(--accent);min-height:49px}.quick-upgrades button:disabled{background:#282e23;color:#919e82}.quick-upgrades span{font-size:11px}.quick-upgrades strong{font-size:12px;font-weight:500}.app{padding-bottom:80px}#toast{bottom:91px}}
+
+/* Connected skill tree: the graph expresses actual purchase prerequisites. */
+.play-layout{grid-template-columns:minmax(0,1fr) 370px}.skill-tree{padding:22px;scroll-margin-top:90px}.skill-tree .workshop-heading{margin-bottom:17px}.tree-legend{display:flex;gap:17px;margin-bottom:20px;color:var(--muted);font-size:11px}.tree-legend span{display:flex;gap:6px;align-items:center}.tree-legend i{width:6px;height:6px;border-radius:50%;display:block}.learned-dot{background:var(--accent)}.ready-dot{border:1px solid #d7e4c8}.locked-dot{background:#626e55}.skill-nodes{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(4,64px);row-gap:18px;isolation:isolate}.skill-lines{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;fill:none;stroke:#48543b;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}.skill-lines path.available{stroke:#81946a}.skill-lines path.learned{stroke:var(--accent)}.skill-node{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;margin:0 6px;background:#292f24;border:1px solid #526143;border-radius:7px;position:relative;min-width:0;padding:6px 3px;color:#d1dbc5}.skill-node .skill-icon{width:17px;height:17px}.skill-icon svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.skill-node b{font-size:12px;font-weight:500;line-height:1.15}.skill-node small{font-size:11px;color:#a9b69b;line-height:1.1}.skill-node.locked{background:#20241d;border-color:#363f2e;color:#8f9a83}.skill-node.locked small{color:#8f9a83}.skill-node.learned{background:#303f22;color:var(--accent);border-color:#839c61}.skill-node.learned small{color:#c2d8a8}.skill-node.affordable{border-color:#bccdaf}.skill-node.selected{outline:2px solid var(--accent);outline-offset:3px}.skill-node:hover:not(:disabled){background:#37482a;border-color:#a7bc8b;color:#e5efd7}.skill-node.locked:hover:not(:disabled){background:#2b3324}.branch-labels{display:grid;grid-template-columns:repeat(3,1fr);font-size:11px;color:var(--muted);text-align:center;padding-top:13px;margin-bottom:18px}.skill-detail{border-top:1px solid #3c4733;padding-top:17px}.skill-detail-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}.skill-detail-heading h3{font-size:16px;font-weight:500;margin:0}.skill-detail-heading>span{color:var(--muted);font-size:11px}.skill-detail>p{font-size:12px;color:var(--muted);line-height:1.75;margin:9px 0 10px;min-height:42px}.skill-detail>strong{font-size:12px;line-height:1.6;font-weight:400;color:var(--accent);display:block}.skill-detail .skill-requirements{font-size:11px;color:#b4c2a4;margin:10px 0 13px;min-height:0}.skill-detail .skill-requirements.unmet{color:#dfba88}.skill-buy{width:100%;min-height:42px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px;background:var(--text);color:#1c2415;border-radius:5px;font-size:12px}.skill-buy strong{font-size:12px;font-weight:500}.skill-buy:hover:not(:disabled){background:var(--accent)}.skill-buy:disabled{background:#303a26;color:#a6b496}.skill-budget{text-align:right;font-size:11px;color:var(--muted);margin-top:9px}.skill-tree .warehouse-link{margin-top:17px;padding-top:15px}.skill-tree .warehouse-link small{font-size:11px}.skill-tree .warehouse-link div>span{font-size:12px}
+@media(min-width:1450px){.play-layout{grid-template-columns:minmax(0,1fr) 390px}}
+@media(max-width:1100px) and (min-width:1001px){.play-layout{grid-template-columns:minmax(0,1fr) 335px}.skill-tree{padding:20px}}
+@media(max-width:1000px){.play-layout{display:flex;flex-direction:column;gap:25px}.play-column,.skill-tree{width:100%}.skill-tree{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:30px}.skill-tree .workshop-heading{grid-column:1/-1}.tree-legend{grid-column:1;grid-row:2;margin-bottom:18px}.skill-nodes{grid-column:1;grid-row:3}.branch-labels{grid-column:1;grid-row:4;margin:0}.skill-detail{grid-column:2;grid-row:2/5;padding-top:0;border-top:0;align-self:start}.skill-tree .warehouse-link{grid-column:2;grid-row:3/5;align-self:end;margin:0}.skill-detail>p{min-height:0}.arena{height:460px}.idle-copy>p:last-child{max-width:none}.journey-header{flex-direction:row;align-items:center}.region svg{display:block}.region b{font-size:12px}}
+@media(max-width:650px){.skill-tree{display:block;padding:22px 18px}.skill-tree .workshop-heading{margin-bottom:18px}.tree-legend{margin-bottom:22px}.skill-nodes{max-width:430px;margin:auto}.skill-node{margin:0 6px}.skill-node b{font-size:13px}.skill-node small{font-size:11px}.skill-detail{border-top:1px solid #3c4733;padding-top:17px;margin-top:17px}.branch-labels{margin-bottom:17px}.skill-detail>p{min-height:0;font-size:12px}.skill-buy{min-height:46px;font-size:13px}.skill-tree .warehouse-link{margin-top:20px;padding-top:17px}.arena{height:500px}.region svg{display:none}#quickTree{background:#f4f5ec;color:#25331b}.tier-control button{height:36px;width:32px}}
+
+.skill-detail>strong{margin:10px 0 12px}.skill-detail>p{min-height:0}.skill-detail .skill-requirements{margin:10px 0 6px}
+
+.blade-charge{display:flex;align-items:center;gap:12px;margin-top:17px;flex-wrap:wrap}.blade-charge-label{font-size:11px;color:var(--text)}.blade-charge-track{width:140px;height:5px;background:#38432e;border-radius:4px;overflow:hidden}.blade-charge-track i{display:block;width:100%;height:100%;background:var(--accent);transition:width .1s linear}.blade-charge-track.empty i{background:#dfba88}.blade-charge p{font-size:11px;color:var(--muted);margin:0;line-height:1.6}.blade-exhausted .live-label i{background:#dfba88}.blade-charge+.blade-momentum{margin-top:12px}.resource #bladeEnergyValue{font-size:27px;letter-spacing:-1.1px}@media(max-width:650px){.blade-charge{gap:10px}.blade-charge-track{flex:1;min-width:110px}.blade-charge p{width:100%}.resource #bladeEnergyValue{font-size:24px}}@media(prefers-reduced-motion:reduce){.blade-charge-track i{transition:none}}
+
+/* Optional boss stages have a separate timer; normal play stays untimed. */
+.header nav{gap:27px}.boss-nav{color:#e0b58b}.boss-portal{display:flex;align-items:center;gap:15px;margin-top:23px;padding:17px 18px;background:#28231e;border-radius:9px}.boss-portal-mark{flex-shrink:0;width:38px;height:42px}.boss-portal-mark svg{width:100%;height:100%;fill:none;stroke:#ddb08d;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.boss-portal>div:nth-child(2){flex:1;min-width:0}.boss-portal h2{font-size:14px;font-weight:500;margin:0;color:#ecd2b8}.boss-portal p{font-size:11px;line-height:1.7;color:#b5a696;margin:7px 0 0}.boss-portal>button{display:flex;gap:14px;align-items:center;font-size:12px;min-height:40px;color:#edd1b3;flex-shrink:0}.boss-portal>button:hover{color:#fff0da}.boss-stage-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}.boss-stage-card{background:#292820;border-radius:9px;padding:19px;display:flex;flex-direction:column;min-width:0}.boss-card-art{height:118px;display:flex;justify-content:center;align-items:center;margin-bottom:18px}.boss-card-art svg{width:105px;height:118px;transform:rotate(-5deg)}.boss-card-meta{display:flex;justify-content:space-between;gap:10px;color:var(--boss-color);font-size:11px}.boss-stage-card h3{font-size:17px;font-weight:500;letter-spacing:-.5px;margin:12px 0}.boss-stage-card>p{font-size:12px;line-height:1.8;color:var(--muted);margin:0;min-height:65px}.boss-card-stats{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:#c2b8a9;margin:18px 0 12px}.boss-stage-card .boss-card-reward{font-size:11px;color:var(--boss-color);min-height:0;margin:0 0 10px;line-height:1.7}.boss-stage-card>small{color:var(--dim);font-size:11px;line-height:1.7;margin-bottom:18px}.boss-stage-card>button{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding:12px;border-radius:5px;background:#474032;color:#f3dfbf;font-size:12px;min-height:43px}.boss-stage-card>button:hover{background:#5c4d34}#bossSelectDialog{width:min(900px,calc(100% - 32px))}.boss-hud{position:absolute;top:17px;left:22px;right:70px;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) 68px;gap:5px 15px;pointer-events:none}.boss-hud-name{display:flex;align-items:center;gap:13px;min-width:0}.boss-hud-name strong{font-size:13px;font-weight:500;color:#ecd0ad}.boss-hud-name span{font-size:11px;color:#bcae9b}.boss-timer{display:flex;align-items:baseline;justify-content:flex-end;gap:4px;grid-column:2;grid-row:1/3}.boss-timer strong{font-size:30px;line-height:1;font-weight:500;font-variant-numeric:tabular-nums}.boss-timer span{font-size:11px;color:#bcae9b}.boss-timer strong.urgent{color:#f0a289}.boss-health-track{height:4px;background:#534435;border-radius:3px;overflow:hidden;grid-column:1}.boss-health-track i{display:block;height:100%;width:100%;background:#e7ba87;transition:width .1s}.boss-score{grid-column:1/-1;font-size:11px;color:#c2ad95}.boss-mode .live-label{visibility:hidden}.boss-mode .stage-level,.boss-mode .stage-caption{display:none}.exit-boss{position:absolute;bottom:15px;right:21px;z-index:3;font-size:11px;padding:8px 0;color:#ceb69a}.exit-boss:hover{color:#f7dfc0}.boss-result{position:absolute;inset:0;z-index:5;background:#211f1af5;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px}.boss-result>p:first-child{font-size:12px;color:#c4b59c;line-height:1.8;margin:0}.boss-result h2{font-size:31px;font-weight:500;letter-spacing:-1px;line-height:1.4;margin:14px 0 18px}.boss-result>p{font-size:12px;color:#aeb3a1;line-height:1.8}.boss-result>strong{font-size:13px;font-weight:500;color:#e3c795;line-height:1.9;margin:10px 0 26px}.boss-result-actions{display:flex;gap:12px;align-items:center}.secondary-button{border:1px solid #59624b;border-radius:6px;min-height:46px;padding:12px 19px;font-size:12px}.secondary-button:hover{background:#35412a}.boss-mode .arena-top{pointer-events:none}.boss-mode .arena-top button{pointer-events:auto}
+@media(max-width:800px){.header nav{gap:15px}.boss-portal{gap:11px}.boss-portal h2{font-size:13px}.boss-portal p{font-size:11px}.boss-portal>button{font-size:11px;gap:8px}.boss-stage-card{padding:16px}.boss-card-stats{flex-wrap:wrap}.boss-stage-card h3{font-size:16px}}
+@media(max-width:650px){.header nav{gap:11px}.nav{font-size:11px}.nav>span{padding:2px 4px}.brand>span{font-size:17px}.brand svg{width:22px}.brand small{font-size:11px}.header-end .icon-button{width:27px;height:27px}.boss-stage-grid{grid-template-columns:1fr;gap:14px}.boss-stage-card{display:grid;grid-template-columns:78px minmax(0,1fr);gap:0 18px;padding:18px}.boss-card-art{grid-column:1;grid-row:1/5;height:108px;align-self:center;margin:0}.boss-card-art svg{width:77px;height:104px}.boss-card-meta,.boss-stage-card h3,.boss-stage-card>p,.boss-card-stats,.boss-stage-card>small,.boss-stage-card>button{grid-column:2}.boss-stage-card>p{min-height:0;font-size:12px}.boss-stage-card h3{margin:8px 0}.boss-card-stats{margin:12px 0 10px}.boss-stage-card .boss-card-reward{grid-column:1/-1;margin-top:12px}.boss-stage-card>small{grid-column:1/-1;margin:0 0 13px}.boss-stage-card>button{grid-column:1/-1;min-height:44px}.boss-portal{padding:15px 13px;gap:10px;flex-wrap:wrap}.boss-portal-mark{width:31px;height:36px}.boss-portal p{max-width:240px}.boss-portal>button{margin-left:41px;min-height:32px}.boss-hud{left:16px;right:58px;top:17px;gap:6px 8px;grid-template-columns:minmax(0,1fr) 55px}.boss-hud-name{gap:7px;flex-wrap:wrap}.boss-hud-name strong{font-size:12px}.boss-hud-name span{font-size:11px}.boss-timer strong{font-size:28px}.boss-score{font-size:11px}.exit-boss{right:16px;bottom:17px}.boss-result{padding:24px 17px}.boss-result h2{font-size:27px}.boss-result>strong{font-size:12px}.boss-result-actions{gap:10px}.boss-result-actions .start-button{gap:22px}.boss-result-actions .secondary-button{padding:12px 15px}}
+@media(prefers-reduced-motion:reduce){.boss-health-track i{transition:none}}
+.skill-detail.is-repeatable .talent-progress{display:none}
+.ten-pull-result{grid-column:1/-1;grid-row:5;margin-top:5px;padding:10px 12px;background:#203438;min-width:0;color:#e4ece6}
+.ten-pull-result[hidden]{display:none!important}.ten-pull-result>b{display:block;font-size:14px;font-weight:400;line-height:1.5;color:#f0d18c}
+.ten-pull-loot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px;list-style:none;padding:0;margin:9px 0 0;max-height:150px;overflow:auto;overscroll-behavior:contain}
+.ten-pull-loot li{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}.ten-pull-loot li>span{display:flex;flex-direction:column;min-width:0}
+.ten-pull-loot b{font-size:13px;font-weight:400;line-height:1.4}.ten-pull-loot small{font-size:11px;line-height:1.5;color:#b8caca}.ten-pull-loot strong{font-size:13px;font-weight:400;white-space:nowrap;color:#f0d18c}
+.ten-pull-result>p{font-size:11px;line-height:1.6;color:#b8caca;margin:8px 0 0}
+.treasure-flight{position:fixed;inset:0;width:100%;height:100%;z-index:41;pointer-events:none;image-rendering:pixelated;contain:strict}
+.harvest-gold{position:relative}
+.harvest-gold #treasureCollector{position:absolute;right:8px;top:12px;width:20px;height:20px;image-rendering:pixelated;pointer-events:none}
+.harvest-gold #harvestGold{display:block;transform-origin:left center;will-change:transform;color:#f0bf59}
+.harvest-gold #harvestGold.is-collecting{color:#fff0b2;text-shadow:0 0 8px #ffd16b}
+/* Pixel talent atlas. Geometry is fixed; panning and zooming preserve every prerequisite. */
+.node-tree-app #skillTree{grid-template-columns:minmax(0,1fr) 292px;grid-template-rows:minmax(0,1fr);gap:18px;padding:0;background:transparent;border-radius:0}
+.node-tree-app #skillTree>.workshop-heading,.node-tree-app .tree-board>.branch-labels,.node-tree-app .tree-board>.tree-legend{display:none!important}
+.node-tree-app .tree-board{grid-column:1;grid-row:1;display:grid;grid-template-rows:24px minmax(0,1fr);gap:0;max-width:none;overflow:hidden;min-width:0;margin:0;height:100%;background:#223034;border:2px solid #34474b;border-radius:0;padding:10px 14px}
+.node-tree-app .tree-map-toolbar{display:flex;align-items:center;justify-content:flex-end;min-width:0}
+.node-tree-app #skillCount{font-size:12px;color:#bdcccc;white-space:nowrap;font-variant-numeric:tabular-nums}
+.node-tree-app .tree-map-viewport{position:relative;grid-row:2;grid-column:1;width:100%;height:100%;min-height:0;overflow:hidden;touch-action:none;cursor:grab;isolation:isolate;outline:none;background:#223034;border-radius:0}
+.node-tree-app .tree-map-viewport.dragging{cursor:grabbing}.node-tree-app .tree-map-viewport:focus-visible{outline:2px solid #b4d4df;outline-offset:-2px}
+.node-tree-app #skillNodes{position:absolute;inset:0 auto auto 0;display:block;width:var(--tree-width,1160px);height:var(--tree-height,780px);max-width:none;min-height:0;margin:0;transform-origin:0 0;isolation:isolate;will-change:transform}
+.node-tree-app .tree-map-lines{position:absolute;inset:0;width:var(--tree-width,1160px);height:var(--tree-height,780px);z-index:-1;pointer-events:none;fill:none;stroke-linecap:square;stroke-linejoin:miter}
+.node-tree-app .tree-map-lines path{stroke:#43575c;stroke-width:3;opacity:.8}.node-tree-app .tree-map-lines path.available{stroke:#6c8589;opacity:1}
+.node-tree-app .tree-map-lines path.learned,.node-tree-app .tree-map-lines path.selected-route.learned{stroke:#e4b85c;stroke-width:5;stroke-dasharray:none;opacity:1}
+.node-tree-app .tree-map-lines path.selected-route:not(.learned){stroke:#a4c9d2;stroke-width:3;stroke-dasharray:5 8;opacity:.9}
+.node-tree-app #skillNodes>.skill-node,.node-tree-app #skillNodes>.skill-node:active{position:absolute;inset:auto;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:5px;width:142px;max-width:none;min-height:0;height:116px;margin:0;padding:0;transform-origin:50% 30px;transform:translate(-50%,-30px) scale(calc(var(--node-scale,1) / var(--tree-scale,1)));border:0!important;outline:0!important;background:none!important;box-shadow:none!important;border-radius:0;overflow:visible;touch-action:none;color:#edf2f0;cursor:pointer;pointer-events:none;transition:none}
+.node-tree-app #skillNodes .skill-core{display:grid!important;position:relative;place-items:center;flex-shrink:0;width:60px;height:64px;background:none!important;border:0!important;border-radius:0;box-shadow:none;overflow:visible;pointer-events:auto;color:#d1dfdb;--medal-rim:#718c91;--medal-inset:#15262a;--medal-face:#2b3e43;--medal-light:#a3b8b6;outline:none!important}
+.node-tree-app .node-medal{position:absolute;inset:0;width:100%;height:100%;shape-rendering:crispEdges;overflow:visible;pointer-events:none}
+.node-tree-app .medal-base{fill:#142125}.node-tree-app .medal-rim{fill:var(--medal-rim)}.node-tree-app .medal-inset{fill:var(--medal-inset)}.node-tree-app .medal-face{fill:var(--medal-face)}.node-tree-app .medal-trim{fill:var(--medal-rim);opacity:.35}.node-tree-app .medal-light{fill:var(--medal-light)}
+.node-tree-app .node-glyph{position:relative;z-index:1;display:block;width:44px;height:44px;fill:currentColor;stroke:none;margin-top:-4px;pointer-events:none}
+.node-tree-app .node-glyph text{font:34px KaikaPixel,sans-serif;fill:currentColor;stroke:none}
+.node-tree-app .node-mini-level{position:absolute;bottom:-5px;right:50%;transform:translateX(50%);min-width:32px;height:18px;padding:1px 5px;border:2px solid #17282c;background:#e4c478;border-radius:0;font-size:11px;line-height:12px;color:#29382f;font-variant-numeric:tabular-nums;z-index:2}
+.node-tree-app .node-mini-level:empty{display:none}
+.node-tree-app #skillNodes>.skill-node b{font-size:14px;font-weight:500;line-height:18px;margin-top:4px;color:#d2dfdf;white-space:nowrap;padding:0;pointer-events:auto}
+.node-tree-app #skillNodes>.skill-node>small{display:none}.node-tree-app .node-price{display:flex;align-items:center;gap:5px;font-size:12px;line-height:15px;color:#a3b7ba;white-space:nowrap;padding:0;pointer-events:auto;font-variant-numeric:tabular-nums}
+.node-tree-app .node-price::before{content:'◆';font-size:9px;color:#a79060}
+.node-tree-app #skillNodes>.skill-node.affordable:not(.learned) .skill-core{--medal-rim:var(--branch-color);--medal-light:#e0ede0;--medal-inset:#35555a;--medal-face:#253a3e;color:#e3ece2}
+.node-tree-app #skillNodes>.skill-node.affordable .node-price{color:#d4dfd4}
+.node-tree-app #skillNodes>.skill-node.learned .skill-core{--medal-rim:#d8b967;--medal-inset:#302c21;--medal-face:#54492f;--medal-light:#ffdfa0;color:#ffe4a1}
+.node-tree-app #skillNodes>.skill-node.learned b{color:#f4d694}.node-tree-app #skillNodes>.skill-node.learned .node-price{color:#cbb987}
+.node-tree-app .node-medal,.node-tree-app .node-medal path{stroke:none}.node-tree-app .node-medal .medal-selection{display:none;fill:none;stroke:#eff2df;stroke-width:3}.node-tree-app .selected .medal-selection,.node-tree-app .skill-node:focus-visible .medal-selection{display:block}
+.node-tree-app #skillNodes>.skill-node.selected b{color:#fff5d5}.node-tree-app #skillNodes>.skill-node:hover .node-glyph{transform:translateY(-2px)}
+.node-tree-app #skillNodes>.skill-node.branch-muted{opacity:.27}.node-tree-app #skillNodes>.skill-node.branch-muted.learned{opacity:.75}.node-tree-app .tree-map-lines path.branch-muted{opacity:.2}.node-tree-app .tree-map-lines path.branch-muted.learned{opacity:.7}
+
+
+/* Locked, ready, owned and selected each have a separate visual cue. */
+.node-tree-app #skillNodes>.skill-node.locked .skill-core{--medal-rim:#42595e;--medal-inset:#15262a;--medal-face:#202f34;--medal-light:#687f83;color:#829b9f}
+.node-tree-app #skillNodes>.skill-node.locked b{color:#9eb3b5}
+.node-tree-app #skillNodes>.skill-node.locked .node-price{color:#8fa5a8}
+.node-tree-app .node-lock,.node-tree-app .node-learned{display:none}
+.node-tree-app .locked .node-lock,.node-tree-app .talent-locked .node-lock,.node-tree-app .learned .node-learned,.node-tree-app .talent-owned .node-learned{display:block}
+.node-tree-app .node-status-socket{fill:#17282c}
+.node-tree-app .node-lock-art{fill:#91a6a8;fill-rule:evenodd}
+.node-tree-app .node-check-art{fill:#f3d68e}
+.node-tree-app .talent-ready .portrait-medal{--medal-rim:var(--branch-color);--medal-light:#e0ede0;--medal-inset:#35555a;--medal-face:#253a3e;color:#e3ece2}
+.node-tree-app #skillNodes>.skill-node.selected .skill-core{--medal-light:#f6f2d4}
+
+/* Detail is a talent portrait and an honest before/after comparison. */
+.node-tree-app .skill-detail{grid-column:2;grid-row:1;align-self:start;padding:26px 22px 22px;background:#2a3b3f;display:flex;flex-direction:column;justify-content:center;border-radius:0;margin:0;max-height:none;border:2px solid #3a5054}
+.node-tree-app .talent-portrait{display:flex;align-items:center;flex-direction:column;gap:15px;margin:0 0 22px}
+.node-tree-app .portrait-medal{position:relative;display:grid;place-items:center;width:88px;height:94px;color:#d1dfdb;--medal-rim:#718c91;--medal-inset:#15262a;--medal-face:#2b3e43;--medal-light:#a3b8b6}
+.node-tree-app .portrait-medal .node-glyph{width:64px;height:64px}.node-tree-app .portrait-branch{font-size:12px;color:#bdcccc}.node-tree-app .talent-owned .portrait-medal{color:#ffe4a1;--medal-rim:#d8b967;--medal-inset:#302c21;--medal-face:#54492f;--medal-light:#ffdfa0}.node-tree-app .talent-locked .portrait-medal{--medal-rim:#42595e;--medal-inset:#15262a;--medal-face:#202f34;--medal-light:#687f83;color:#829b9f}
+.node-tree-app .skill-detail-heading{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;justify-content:space-between}.node-tree-app .skill-detail-heading h3{font-size:22px;line-height:1.5}.node-tree-app .skill-detail-heading>span{font-size:11px;color:#b7c8c9;white-space:nowrap}.node-tree-app .skill-detail-heading>span.is-learned{color:#f0d18c}
+.node-tree-app .talent-progress{height:4px;background:#1e3035;margin:13px 0 20px;overflow:hidden}.node-tree-app .talent-progress i{display:block;height:100%;background:#e5bb5e}
+.node-tree-app .skill-detail>#selectedSkillEffect{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-weight:400;margin:0 0 18px;font-size:14px;line-height:1.7}
+.node-tree-app #selectedSkillEffect>span{display:flex;flex-direction:column;gap:6px;padding:12px 9px;background:#213236;min-width:0}.node-tree-app #selectedSkillEffect small{font-size:11px;color:#b5c9c9;font-weight:400}.node-tree-app #selectedSkillEffect b{font-size:14px;line-height:1.7;font-weight:400;color:#e3ebe3}.node-tree-app #selectedSkillEffect>span:last-child b{color:#f1d18a}.node-tree-app #selectedSkillEffect>span:only-child{grid-column:1/-1}
+.node-tree-app .skill-buy{min-width:0;width:100%;min-height:50px;font-size:13px;background:#e6ba60!important;border:2px solid #f3d59a!important;color:#243332!important;box-shadow:none!important;border-radius:0;gap:8px;padding:10px 12px}
+.node-tree-app .skill-buy:disabled{background:#354a4e!important;border-color:#496167!important;color:#a7bcbf!important}.node-tree-app .skill-buy:not(:disabled):hover{background:#f4d08a!important}.node-tree-app .skill-buy:not(:disabled):active{transform:translateY(2px)}.node-tree-app .skill-buy strong{font-size:12px;font-weight:400;white-space:nowrap}
+.node-tree-app .skill-detail>p{font-size:12px;line-height:1.9;margin:16px 0 0;color:#c5d3d1;min-height:0}.node-tree-app .skill-detail .skill-requirements{font-size:11px;margin-top:16px;color:#d4c18e}.node-tree-app .skill-detail .skill-requirements.unmet{color:#c0cccc}.node-tree-app .skill-budget{font-size:11px;margin-top:20px;color:#a9bfc0}
+.node-tree-app .just-learned .skill-core{animation:talent-learned .4s ease-out}@keyframes talent-learned{0%{transform:scale(1)}40%{transform:scale(1.15)}100%{transform:scale(1)}}
+.node-tree-app main{grid-template-rows:minmax(0,1fr);padding-top:16px}
+@media(max-width:1000px){.node-tree-app #skillTree{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:12px}.node-tree-app .tree-board{grid-column:1;grid-row:1;padding:8px 12px}.node-tree-app .skill-detail{grid-column:1;grid-row:2;padding:16px 18px;display:grid;grid-template-columns:64px minmax(0,1fr) 190px;gap:8px 18px;align-items:center}.node-tree-app .talent-portrait{grid-column:1;grid-row:1/4;margin:0;gap:0}.node-tree-app .portrait-medal{width:60px;height:64px}.node-tree-app .portrait-medal .node-glyph{width:44px;height:44px}.node-tree-app .portrait-branch{display:none}.node-tree-app .skill-detail-heading{grid-column:2;grid-row:1}.node-tree-app .skill-detail-heading h3{font-size:19px}.node-tree-app .talent-progress{display:none}.node-tree-app .skill-detail>#selectedSkillEffect{grid-column:2;grid-row:2;margin:0;gap:8px}.node-tree-app #selectedSkillEffect>span{padding:5px 9px;gap:2px}.node-tree-app #selectedSkillEffect b{font-size:13px}.node-tree-app .skill-buy{grid-column:3;grid-row:1/3;min-height:48px}.node-tree-app .skill-detail .skill-requirements{grid-column:2/4;grid-row:3;margin:0;font-size:11px}.node-tree-app #selectedSkillDescription{grid-column:1/-1;grid-row:4;margin:0;font-size:12px;line-height:1.65}.node-tree-app .skill-budget{display:none}}
+@media(max-width:650px){.node-tree-app #skillTree{gap:10px}.node-tree-app .tree-board{padding:6px 5px;grid-template-rows:20px minmax(0,1fr)}.node-tree-app #skillCount{font-size:11px}.node-tree-app .skill-detail{padding:12px;grid-template-columns:42px minmax(0,1fr) 105px;gap:7px 10px}.node-tree-app .talent-portrait{grid-column:1;grid-row:1}.node-tree-app .portrait-medal{width:40px;height:43px}.node-tree-app .portrait-medal .node-glyph{width:30px;height:30px}.node-tree-app .skill-detail-heading{grid-column:2/4;gap:3px}.node-tree-app .skill-detail-heading h3{font-size:18px}.node-tree-app .skill-detail-heading>span{font-size:11px}.node-tree-app .skill-detail>#selectedSkillEffect{grid-column:1/3;grid-row:2}.node-tree-app #selectedSkillEffect>span{padding:5px 6px}.node-tree-app #selectedSkillEffect b{font-size:12px}.node-tree-app #selectedSkillEffect small{font-size:11px}.node-tree-app .skill-buy{grid-column:3;grid-row:2;flex-direction:column;min-height:64px;font-size:12px;gap:5px;padding:7px 4px}.node-tree-app .skill-detail .skill-requirements{grid-column:1/-1;grid-row:3;font-size:11px;line-height:1.65}.node-tree-app #selectedSkillDescription{font-size:12px}.node-tree-app .node-glyph{font-size:34px}}
+
+@media(prefers-reduced-motion:reduce){.node-tree-app #skillNodes{will-change:auto}.node-tree-app .just-learned .skill-core{animation:none}.node-tree-app #skillNodes>.skill-node:hover .node-glyph{transform:none}}
+
+/* The tree is a game surface: native text selection and drag ghosts must never appear. */
+.node-tree-app .tree-board,.node-tree-app .tree-board *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.node-tree-app .tree-map-viewport svg,.node-tree-app .tree-map-viewport img{-webkit-user-drag:none}
+.node-tree-app .tree-map-viewport.dragging,.node-tree-app .tree-map-viewport.dragging *{cursor:grabbing!important}
+/* One fixed graph, at every viewport. Pan and zoom never change its topology. */
+(() => {
+  'use strict';
+  const P=PackProgression,L=PackSkillLayout,$=id=>document.getElementById(id),world=$('skillNodes'),board=world.closest('.tree-board'),layout=L.nodes;
+  const colors={root:'#edc56b',energy:'#8bcdbd',blade:'#dba68e',supply:'#a9c5db',fortune:'#d7c58d'};
+  const glyphs={time:'时',capacity:'量',recharge:'回',infinite:'∞',sharp:'斩',range:'域',supply:'速',packBurst:'群',packRain:'雨',fallSlow:'缓',value:'财',goldEvent:'金',tenPull:'抽',hundredPull:'百',spirit:'灵',boss:'丑',pack2:'贰',pack3:'叁',pack4:'肆',pack5:'伍',cardGain:'叠',shinyUnlock:'异',shinyChance:'彩',luck:'幸',infiniteUnlock:'启',experience:'历'};
+  const branchNames={root:'成长起点',energy:'能量天赋',blade:'刀法天赋',supply:'卡包天赋',fortune:'收获天赋'};
+  // Stepped signet frames keep the existing glyphs and encode states without animation.
+  const medal='<svg class="node-medal" viewBox="0 0 64 68" aria-hidden="true"><path class="medal-base" d="M8 4h48v4h4v4h4v48h-4v4h-4v4H8v-4H4v-4H0V12h4V8h4Z"/><path class="medal-rim" d="M8 0h48v4h4v4h4v48h-4v4h-4v4H8v-4H4v-4H0V8h4V4h4Z"/><path class="medal-inset" d="M10 4h44v4h6v48h-6v4H10v-4H4V8h6Z"/><path class="medal-face" d="M12 9h40v4h4v38h-4v4H12v-4H8V13h4Z"/><path class="medal-trim" d="M12 9h40v3H12ZM8 13h3v38H8Z"/><path class="medal-light" d="M8 0h48v4H8ZM0 8h4v48H0Z"/><path class="medal-selection" d="M-5 13V-5h18m38 0h18v18m0 38v18H51m-38 0H-5V51"/><g class="node-lock"><path class="node-status-socket" d="M48 1h15v18H45V4h3Z"/><path class="node-lock-art" d="M50 4h8v3h2v9H48V7h2Zm2 3h4V6h-4Zm1 4v3h2v-3Z"/></g><g class="node-learned"><path class="node-status-socket" d="M48 1h15v18H45V4h3Z"/><path class="node-check-art" d="m48 9 3 3 7-7 3 3-10 10-6-6Z"/></g></svg>';
+  const badge=id=>medal+'<svg class="node-glyph" viewBox="0 0 48 48" aria-hidden="true"><text x="24" y="35" text-anchor="middle">'+glyphs[id]+'</text></svg>';
+  document.body.classList.add('node-tree-app');
+  board.style.setProperty('--tree-width',L.width+'px');board.style.setProperty('--tree-height',L.height+'px');
+  $('skillTree').querySelector('.workshop-heading').hidden=true;board.querySelector('.branch-labels').hidden=true;
+  const viewport=document.createElement('div');viewport.className='tree-map-viewport';viewport.tabIndex=0;viewport.setAttribute('role','group');viewport.setAttribute('aria-label','技能树画布，拖动探索，滚轮或双指缩放');world.replaceWith(viewport);viewport.append(world);
+  const toolbar=document.createElement('div');toolbar.className='tree-map-toolbar';
+  toolbar.append($('skillCount'));board.prepend(toolbar);board.querySelector('.tree-legend').hidden=true;
+  const NS='http://www.w3.org/2000/svg',svg=document.createElementNS(NS,'svg');svg.setAttribute('viewBox','0 0 '+L.width+' '+L.height);svg.setAttribute('aria-hidden','true');svg.classList.add('skill-lines','tree-map-lines');
+  function roundedPath(points){let d='M'+points[0].join(' ');for(let i=1;i<points.length-1;i++){const a=points[i-1],b=points[i],c=points[i+1],r=Math.min(30,Math.hypot(b[0]-a[0],b[1]-a[1])/2,Math.hypot(c[0]-b[0],c[1]-b[1])/2),u=Math.hypot(b[0]-a[0],b[1]-a[1]),v=Math.hypot(c[0]-b[0],c[1]-b[1]);d+=' L'+(b[0]+(a[0]-b[0])*r/u)+' '+(b[1]+(a[1]-b[1])*r/u)+' L'+(b[0]+(c[0]-b[0])*r/v)+' '+(b[1]+(c[1]-b[1])*r/v);}return d+' L'+points.at(-1).join(' ');}
+  const edges=[];
+  for(const skill of P.SKILLS){const [x,y,,branch]=layout[skill.id],node=$('node-'+skill.id);node.dataset.branch=branch;node.style.cssText='left:'+x+'px;top:'+y+'px;--branch-color:'+colors[branch];
+    const core=node.querySelector('.skill-icon');core.classList.add('skill-core');core.innerHTML=badge(skill.id)+'<span class="node-mini-level" aria-hidden="true"></span>';
+    const price=document.createElement('span');price.className='node-price';node.append(price);
+    for(const [parent,required]of skill.requires){const path=document.createElementNS(NS,'path');path.id='edge-'+skill.id+(skill.requires[0][0]===parent?'':'-'+parent);path.dataset.from=parent;path.dataset.to=skill.id;if(!P.skillEnabled(skill.id)||!P.skillEnabled(parent))path.style.display='none';path.setAttribute('vector-effect','non-scaling-stroke');path.setAttribute('d',roundedPath(L.routes[parent+':'+skill.id]));path.style.setProperty('--branch-color',colors[branch]);svg.append(path);edges.push({path,parent,child:skill.id,required});}
+  }
+  world.querySelector('.skill-lines').replaceWith(svg);
+  const detail=document.querySelector('.skill-detail'),portrait=document.createElement('div');
+  portrait.className='talent-portrait';portrait.setAttribute('aria-hidden','true');
+  portrait.innerHTML='<div class="portrait-medal"></div><span class="portrait-branch"></span>';
+  detail.prepend(portrait);
+  const progress=document.createElement('div');progress.className='talent-progress';progress.setAttribute('aria-hidden','true');progress.innerHTML='<i></i>';detail.querySelector('.skill-detail-heading').after(progress);
+  function updatePortrait(id){const skill=P.SKILLS.find(s=>s.id===id),node=$('node-'+id),n=level(id);if(!skill)return;
+    const art=portrait.querySelector('.portrait-medal');if(art.dataset.skill!==id){art.innerHTML=badge(id);art.dataset.skill=id;}
+    portrait.querySelector('.portrait-branch').textContent=branchNames[layout[id][3]];
+    detail.style.setProperty('--branch-color',colors[layout[id][3]]);detail.classList.toggle('talent-owned',n>0);detail.classList.toggle('talent-locked',node.classList.contains('locked'));detail.classList.toggle('talent-ready',n===0&&node.classList.contains('affordable'));
+    detail.classList.toggle('is-repeatable',skill.repeatable===true);progress.querySelector('i').style.width=(skill.repeatable?0:n/skill.max*100)+'%';
+  }
+  let viewBranch='all',scale=1,x=0,y=0,viewFrame=0,appliedScale=null;
+  const previousLevels=new Map();
+  const level=id=>Number($('nodeLevel-'+id).dataset.level??$('nodeLevel-'+id).textContent.match(/Lv\.(\d+)/)?.[1]??0);
+  function refresh(){const selected=P.SKILLS.find(s=>$('node-'+s.id).classList.contains('selected'))?.id,ancestors=new Set();const visit=id=>{if(ancestors.has(id))return;ancestors.add(id);P.SKILLS.find(s=>s.id===id)?.requires.forEach(([p])=>visit(p));};if(selected){visit(selected);updatePortrait(selected);}
+    for(const skill of P.SKILLS){const node=$('node-'+skill.id),n=level(skill.id),cost=!skill.repeatable&&n>=skill.max?'已满级':$('nodeLevel-'+skill.id).dataset.price||P.format(skill.base),price=node.querySelector('.node-price'),badge=node.querySelector('.node-mini-level');if(price.textContent!==cost)price.textContent=cost;const badgeText=skill.repeatable?'×'+P.format(n):n?'Lv.'+n:'';if(badge.textContent!==badgeText)badge.textContent=badgeText;if(previousLevels.has(skill.id)&&n>previousLevels.get(skill.id)){node.classList.add('just-learned');setTimeout(()=>node.classList.remove('just-learned'),500);}previousLevels.set(skill.id,n);node.classList.toggle('on-route',ancestors.has(skill.id));node.classList.toggle('branch-muted',viewBranch!=='all'&&!L.groups[viewBranch].includes(skill.id)&&!ancestors.has(skill.id));}
+    for(const edge of edges){edge.path.classList.toggle('branch-muted',viewBranch!=='all'&&![edge.parent,edge.child].every(id=>L.groups[viewBranch].includes(id)||ancestors.has(id)));edge.path.classList.toggle('available',level(edge.parent)>=edge.required);edge.path.classList.toggle('learned',level(edge.child)>0);edge.path.classList.toggle('selected-route',ancestors.has(edge.parent)&&ancestors.has(edge.child));}
+    const ordered=[...edges].sort((a,b)=>Number(a.path.classList.contains('learned'))-Number(b.path.classList.contains('learned')));if([...svg.children].some((path,i)=>path!==ordered[i].path))ordered.forEach(edge=>svg.append(edge.path));
+  }
+  refresh();
+  // Input can arrive faster than the display. Commit one transform per frame, with no label measurements.
+  function apply(){if(viewFrame)return;viewFrame=requestAnimationFrame(()=>{viewFrame=0;paintView();});}
+  function paintView(){const r=viewport.getBoundingClientRect();if(!r.width||!r.height)return;
+    const bound=(value,room,size)=>{const visible=Math.min(72,room/2,size/2);return Math.max(visible-size,Math.min(room-visible,value));};
+    x=bound(x,r.width,L.width*scale);y=bound(y,r.height,L.height*scale);
+    if(appliedScale!==scale){world.style.setProperty('--tree-scale',scale);world.style.setProperty('--node-scale',Math.min(1,scale/.6));appliedScale=scale;}
+    world.style.transform='translate3d('+x+'px,'+y+'px,0) scale('+scale+')';
+  }
+  function activeBranch(id){viewBranch=id;refresh();}
+  function home(fit=false){const r=viewport.getBoundingClientRect();if(!r.width||!r.height)return;activeBranch('all');scale=Math.max(.18,Math.min((r.width-24)/L.width,(r.height-20)/L.height,1));const responsiveWidth=document.body.classList.contains('portrait-game')?r.width:innerWidth;if(!fit&&responsiveWidth<=1000){scale=responsiveWidth<650?.72:.6;x=r.width/2-layout.time[0]*scale;y=24;}else{x=(r.width-L.width*scale)/2;y=(r.height-L.height*scale)/2;}apply();}
+  function focusBranch(id){if(id==='all'){home(true);return;}const ids=L.groups[id].filter(P.skillEnabled),xs=ids.map(id=>layout[id][0]),ys=ids.map(id=>layout[id][1]),a={x:Math.min(...xs)-95,y:Math.min(...ys)-55},b={x:Math.max(...xs)+95,y:Math.max(...ys)+150},r=viewport.getBoundingClientRect();activeBranch(id);scale=Math.max((document.body.classList.contains('portrait-game')?r.width:innerWidth)<650?.5:.35,Math.min(1,(r.width-24)/(b.x-a.x),(r.height-24)/(b.y-a.y)));x=r.width/2-(a.x+b.x)/2*scale;y=r.height/2-(a.y+b.y)/2*scale;apply();const root={energy:'capacity',blade:'sharp',supply:'supply',fortune:'value'}[id];$('node-'+root).click();}
+  function zoom(factor,cx,cy){const r=viewport.getBoundingClientRect(),next=Math.max(.18,Math.min(1.6,scale*factor));cx??=r.width/2;cy??=r.height/2;x=cx-(cx-x)*next/scale;y=cy-(cy-y)*next/scale;scale=next;apply();}
+  viewport.addEventListener('wheel',event=>{event.preventDefault();const r=viewport.getBoundingClientRect();zoom(Math.exp(-event.deltaY*.0015),event.clientX-r.left,event.clientY-r.top);},{passive:false});
+  // A node press remains a click until it moves 6 CSS pixels. Any part of the map can pan.
+  const pointers=new Map();let previous=null,startPoint=null,dragging=false,suppressClick=false;
+  const sample=()=>{const a=[...pointers.values()];return a.length>1?{x:(a[0].x+a[1].x)/2,y:(a[0].y+a[1].y)/2,d:Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y)}:a[0];};
+  function beginDrag(){dragging=true;suppressClick=true;viewport.classList.add('dragging');viewport.focus({preventScroll:true});for(const id of pointers.keys())viewport.setPointerCapture(id);}
+  viewport.addEventListener('selectstart',event=>event.preventDefault());
+  viewport.addEventListener('dragstart',event=>event.preventDefault());
+  viewport.addEventListener('pointerdown',event=>{
+    if(event.button>0)return;
+    if(!pointers.size){dragging=false;suppressClick=false;startPoint={x:event.clientX,y:event.clientY};
+      const selection=window.getSelection();if(selection&&(viewport.contains(selection.anchorNode)||viewport.contains(selection.focusNode)))selection.removeAllRanges();
+    }
+    pointers.set(event.pointerId,{x:event.clientX,y:event.clientY});previous=sample();
+    // Capture immediately so dragging keeps working outside the viewport. Keep taps on their node.
+    (event.target.closest('.skill-node')||viewport).setPointerCapture(event.pointerId);
+    if(pointers.size>1)beginDrag();else if(!event.target.closest('button'))viewport.focus({preventScroll:true});
+  });
+  window.addEventListener('pointermove',event=>{
+    if(!pointers.has(event.pointerId))return;
+    pointers.set(event.pointerId,{x:event.clientX,y:event.clientY});const now=sample();
+    if(!dragging&&Math.hypot(now.x-startPoint.x,now.y-startPoint.y)<6)return;
+    if(!dragging)beginDrag();
+    if(previous&&now){if(now.d&&previous.d){const r=viewport.getBoundingClientRect();zoom(now.d/Math.max(1,previous.d),now.x-r.left,now.y-r.top);}x+=now.x-previous.x;y+=now.y-previous.y;apply();}
+    previous=now;if(event.cancelable)event.preventDefault();
+  },{passive:false});
+  function release(event){if(event.type==='lostpointercapture'&&event.target!==viewport)return;if(!pointers.has(event.pointerId))return;pointers.delete(event.pointerId);previous=sample();if(!pointers.size){dragging=false;startPoint=null;viewport.classList.remove('dragging');if(event.type!=='pointerup')suppressClick=false;}}
+  window.addEventListener('pointerup',release);window.addEventListener('pointercancel',release);viewport.addEventListener('lostpointercapture',release);
+  viewport.addEventListener('click',event=>{if(suppressClick&&event.detail>0){event.preventDefault();event.stopImmediatePropagation();suppressClick=false;}},true);
+  function cancelGesture(){const ids=[...pointers.keys()];pointers.clear();previous=null;startPoint=null;dragging=false;suppressClick=false;viewport.classList.remove('dragging');for(const id of ids)if(viewport.hasPointerCapture(id))viewport.releasePointerCapture(id);}
+  window.addEventListener('blur',cancelGesture);document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelGesture();});
+  viewport.addEventListener('keydown',event=>{if(event.target!==viewport)return;const moves={ArrowLeft:[40,0],ArrowRight:[-40,0],ArrowUp:[0,40],ArrowDown:[0,-40]};if(moves[event.key]){event.preventDefault();x+=moves[event.key][0];y+=moves[event.key][1];apply();}else if(event.key==='+'||event.key==='='){event.preventDefault();zoom(1.2);}else if(event.key==='-'){event.preventDefault();zoom(1/1.2);}else if(event.key==='Home'){event.preventDefault();home();}});
+  let lastSize=null,lastWindowWidth=innerWidth;new ResizeObserver(()=>{const r=viewport.getBoundingClientRect();if(!r.width||!r.height)return;if(!lastSize||lastWindowWidth!==innerWidth)home();else{x+=(r.width-lastSize.width)/2;y+=(r.height-lastSize.height)/2;apply();}const purchaseId=P.SKILLS.find(s=>s.repeatable&&$('node-'+s.id).classList.contains('selected'))?.id;if(purchaseId&&!$('tenPullResult').hidden){x=r.width/2-layout[purchaseId][0]*scale;y=Math.min(r.height/2,120)-layout[purchaseId][1]*scale;apply();}lastSize={width:r.width,height:r.height};lastWindowWidth=innerWidth;}).observe(viewport);home();
+  globalThis.PackSkillMap={home,zoom,refresh,layout,edges,focusBranch};
+})();
+/* All interactive surfaces share one safe rectangle. The scenery may fill the screen. */
+:root{--os-safe-top:env(safe-area-inset-top,0px);--os-safe-right:env(safe-area-inset-right,0px);--os-safe-bottom:env(safe-area-inset-bottom,0px);--os-safe-left:env(safe-area-inset-left,0px);--view-top:var(--os-safe-top);--view-right:var(--os-safe-right);--view-bottom:var(--os-safe-bottom);--view-left:var(--os-safe-left);--view-height:100dvh;--view-width:100vw;--view-x:0px;--view-y:0px;--safe-height:calc(var(--view-height) - var(--view-top) - var(--view-bottom));--safe-width:calc(var(--view-width) - var(--view-left) - var(--view-right));--safe-center:calc(var(--view-x) + var(--view-left) + var(--safe-width)/2);--nav-height:88px}
+.viewport-inset-probe{position:fixed;visibility:hidden;pointer-events:none;width:0;height:0;overflow:hidden;padding:var(--os-safe-top) var(--os-safe-right) var(--os-safe-bottom) var(--os-safe-left)}
+body.portrait-game{--portrait-width:min(var(--safe-width),560px,max(320px,calc(var(--safe-height)*.64)))}
+body.portrait-game .app{position:relative;left:calc(var(--safe-center) - 50vw);margin-top:calc(var(--view-y) + var(--view-top));height:var(--safe-height);grid-template-rows:var(--nav-height) minmax(0,1fr)}
+.portrait-game .header{height:var(--nav-height)}
+.portrait-game .header-end{padding-right:0}
+.portrait-game .header nav .nav{white-space:nowrap}
+.portrait-game #skillTree{grid-template-rows:minmax(144px,1fr) minmax(0,auto);overflow:auto;overscroll-behavior:contain}
+.portrait-game #skillTree .skill-detail{max-height:45vh;max-height:calc(var(--safe-height)*.45);overflow:auto;overscroll-behavior:contain}
+.portrait-game .round-summary{top:calc(var(--view-y) + var(--view-top) + var(--nav-height));left:var(--safe-center);height:calc(var(--safe-height) - var(--nav-height));max-height:calc(var(--safe-height) - var(--nav-height));overflow:auto}
+.portrait-game .round-summary-grid{min-height:80px}
+.portrait-game .round-settlement .kk-stage-card{width:min(66vw,245px,max(72px,calc((var(--safe-height) - 324px)*.73)))}
+.portrait-game dialog{top:calc(var(--view-y) + var(--view-top));bottom:calc(100dvh - var(--view-y) - var(--view-height) + var(--view-bottom));left:calc(var(--view-x) + var(--view-left));right:calc(100vw - var(--view-x) - var(--view-width) + var(--view-right));max-width:var(--safe-width);max-height:var(--safe-height)}
+.portrait-game dialog.kk-stage{width:var(--safe-width);height:var(--safe-height);margin:auto}
+.portrait-game dialog.kk-stage .kk-stage-content{overflow:auto;justify-content:safe center}
+.portrait-game dialog.kk-stage .kk-stage-card{width:min(68vw,310px,max(72px,calc((var(--safe-height) - 245px)*.73)))}
+.portrait-game dialog.kk-stage.kk-inspect-detail .kk-stage-content{padding-bottom:20px}
+.portrait-game dialog.kk-stage.kk-inspect-detail .kk-stage-card{width:min(340px,calc(var(--safe-width) - 64px),max(72px,calc((var(--safe-height) - var(--inspect-controls) - 142px)*.73)))}
+.portrait-game .kk-launch{padding:calc(var(--view-y) + var(--view-top)) var(--view-right) var(--view-bottom) var(--view-left)}
+.portrait-game .kk-launch-frame{width:var(--portrait-width);height:var(--safe-height);min-height:0}
+.portrait-game .kk-launch-sound{top:calc(var(--view-y) + var(--view-top) + 16px);left:calc(var(--view-x) + var(--view-left) + 16px)}
+.portrait-game .kk-launch-footer{bottom:24px}
+.portrait-game #toast,.portrait-game .kk-toast{bottom:calc(var(--view-bottom) + 24px);max-width:calc(var(--safe-width) - 32px)}
+/* A shared usable viewport for the game, navigation and modal surfaces. */
+(() => {
+  'use strict';
+  const root=document.documentElement,ua=navigator.userAgent||'';
+  const mobile=/Android|iPhone|iPad|iPod/i.test(ua)||(navigator.maxTouchPoints>1&&/Macintosh/.test(ua));
+  const embedded=mobile&&(/\bwv\b|TBS\/|MQQBrowser\/|TapTap/i.test(ua)||(/iPhone|iPad|iPod/.test(ua)&&!/Safari\//.test(ua)));
+  let probe,raf=0,lastKey='',status={};
+  const finite=v=>typeof v==='number'&&Number.isFinite(v);
+  const inset=(v,max)=>finite(v)?Math.max(0,Math.min(max,v)):0;
+  function refresh(){
+    raf=0;
+    const view=globalThis.visualViewport,zoomed=view&&Math.abs(view.scale-1)>.01;
+    // Do not reflow the interface during pinch zoom.
+    if(zoomed)return;
+    const width=view?.width||innerWidth,height=view?.height||innerHeight;
+    if(!(width>0&&height>0))return;
+    if(!probe){probe=document.createElement('div');probe.setAttribute('aria-hidden','true');probe.className='viewport-inset-probe';root.append(probe);}
+    const css=getComputedStyle(probe),os={top:parseFloat(css.paddingTop)||0,right:parseFloat(css.paddingRight)||0,bottom:parseFloat(css.paddingBottom)||0,left:parseFloat(css.paddingLeft)||0};
+    let info=null;
+    // Optional native API. Plain H5 does not require or load a mini-game SDK.
+    try{info=globalThis.tap?.getWindowInfo?.();}catch{}
+    const native=info&&finite(info.windowWidth)&&finite(info.windowHeight)&&info.windowWidth>0&&info.windowHeight>0&&Math.abs(info.windowWidth-width)<3&&Math.abs(info.windowHeight-height)<3;
+    const area=native&&info.safeArea,portrait=width<=height;
+    // Native safeArea is in portrait screen coordinates; screenTop prevents double padding.
+    const nativeArea=portrait&&area&&['top','right','bottom','left'].every(k=>finite(area[k]))&&finite(info.screenHeight)&&finite(info.screenWidth)&&area.right>area.left&&area.bottom>area.top;
+    const screenTop=native&&finite(info.screenTop)?Math.max(0,info.screenTop):0;
+    const topKnown=nativeArea||(native&&finite(info.statusBarHeight));
+    const physicalTop=nativeArea?area.top:topKnown?info.statusBarHeight:0;
+    const host=embedded||!!native;
+    const fallbackTop=embedded&&!topKnown&&!os.top?48:0;
+    const top=Math.max(os.top,topKnown?inset(physicalTop-screenTop,height/3):fallbackTop);
+    // Keep primary tabs below the host's top controls. If the host already cropped
+    // this band, screenTop subtracts it; do not infer a particular phone model.
+    const hostBand=host?Math.max(0,44-Math.max(0,screenTop-physicalTop)):0;
+    const bottom=Math.max(os.bottom,nativeArea?inset(screenTop+height-area.bottom,height/3):embedded?24:0);
+    const sideFallback=embedded&&!portrait&&!os.left&&!os.right?48:0;
+    const left=Math.max(os.left,nativeArea?inset(area.left,width/3):sideFallback);
+    const right=Math.max(os.right,nativeArea?inset(info.screenWidth-area.right,width/3):sideFallback);
+    const values={top:top+hostBand,bottom,left,right,width,height,x:view?.offsetLeft||0,y:view?.offsetTop||0};
+    const key=JSON.stringify(values);if(key===lastKey)return;lastKey=key;
+    for(const [name,value]of Object.entries(values))root.style.setProperty('--view-'+name,value+'px');
+    status={...values,embedded,source:nativeArea?'native':Object.values(os).some(Boolean)?'css':embedded?'webview-fallback':'viewport'};
+    root.dispatchEvent(new CustomEvent('kaika:viewport',{bubbles:true,detail:status}));
+  }
+  function schedule(){if(!raf)raf=requestAnimationFrame(refresh);}
+  globalThis.addEventListener('resize',schedule);
+  globalThis.addEventListener('orientationchange',schedule);
+  globalThis.addEventListener('pageshow',schedule);
+  globalThis.visualViewport?.addEventListener('resize',schedule);
+  globalThis.visualViewport?.addEventListener('scroll',schedule);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)schedule();});
+  globalThis.PackViewport={refresh:schedule,get status(){return {...status};}};
+  refresh();
+})();
