@@ -2,6 +2,8 @@ const track = document.querySelector('.slides');
 const controls = document.querySelector('.controls');
 const dots = [...controls.querySelectorAll('.dot')];
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
+const screening = document.querySelector('.screening');
+const player = screening.querySelector('video');
 let timer;
 let drag;
 let visible = true;
@@ -14,7 +16,7 @@ function go(index) {
 }
 function schedule() {
   clearTimeout(timer);
-  if (visible && !document.hidden && !motion.matches && !drag && !track.parentElement.contains(document.activeElement)) {
+  if (!screening.open && visible && !document.hidden && !motion.matches && !drag && !track.parentElement.contains(document.activeElement)) {
     timer = setTimeout(() => go(current + 1), 8500);
   }
 }
@@ -63,3 +65,22 @@ showcase.addEventListener('focusout', () => requestAnimationFrame(schedule));
 document.addEventListener('visibilitychange',schedule);
 motion.addEventListener('change',schedule);
 new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; schedule(); }).observe(track);
+
+document.querySelectorAll('.watch').forEach(link => {
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    clearTimeout(timer);
+    document.querySelector('#screening-title').textContent = link.dataset.game + ' · 实机视频';
+    player.src = link.href;
+    screening.showModal();
+    player.play().catch(() => {});
+  });
+});
+screening.querySelector('button').onclick = () => screening.close();
+screening.addEventListener('close', () => {
+  player.pause();
+  player.removeAttribute('src');
+  player.load();
+  schedule();
+});

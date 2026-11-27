@@ -34,3 +34,13 @@ h2 { margin: 0 0 20px; font-size: clamp(22px,3vw,34px); }
 .dot::before { content: ""; display: inline-block; width: 8px; height: 8px; border: 1px solid white; border-radius: 50%; vertical-align: middle; }
 .dot[aria-pressed=true]::before { background: white; }
 .copy { padding-bottom: 18px; }
+.watch { display: inline-flex; gap: .45em; align-items: center; font-weight: 600; }
+.copy .watch { margin-left: .55em; padding: .8em 1.1em; border: 1px solid #fff9; border-radius: 2em; background: #070a1677; }
+.game-card .watch { padding: .8em 0; }
+.watch:hover { color: #bff6ff; }
+.screening { width: min(1050px, 94vw, 148vh); max-width: 100%; padding: 0; color: white; background: #08090e; border: 1px solid #fff4; border-radius: 12px; }
+.screening::backdrop { background: #04050be8; }
+.screening-bar { position: static; padding: .7rem 1rem; }
+.screening-bar strong { font-size: 1rem; letter-spacing: 0; }
+.screening-bar button { font: inherit; color: inherit; background: transparent; border: 0; padding: .4em; cursor: pointer; }
+.screening video { width: 100%; aspect-ratio: 16/9; display: block; background: black; }

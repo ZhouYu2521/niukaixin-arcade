@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#070b15">
   <title>牛开心游戏厅 · 游戏库</title>
-  <link rel="stylesheet" href="./style.css?v=featured-slider">
-  <script defer src="./app.js?v=featured-slider"></script>
+  <link rel="stylesheet" href="./style.css?v=gameplay-video">
+  <script defer src="./app.js?v=gameplay-video"></script>
 </head>
 <body>
   <header><strong>牛开心游戏厅</strong><a href="#library">游戏库 ↓</a></header>
@@ -18,11 +18,13 @@
       <div class="copy">
         <h1 id="title">霓虹斩击</h1>
         <a class="play" href="./games/neon-slash/?intro=1">开始游戏 <span aria-hidden="true">↗</span></a>
+          <a class="watch" href="./media/neon.mp4" data-game="霓虹斩击" aria-label="观看《霓虹斩击》实机视频"><span aria-hidden="true">▷</span> 实机视频</a>
       </div>
       </article>
       <article class="feature trainer-feature" aria-labelledby="trainer-title">
         <div class="copy"><h2 id="trainer-title">赌狗训练师</h2>
           <a class="play" href="./games/trainer/">开始游戏 <span aria-hidden="true">↗</span></a>
+          <a class="watch" href="./media/trainer.mp4" data-game="赌狗训练师" aria-label="观看《赌狗训练师》实机视频"><span aria-hidden="true">▷</span> 实机视频</a>
         </div>
       </article>
       </div>
@@ -36,15 +38,23 @@
     <section class="library" id="library" aria-labelledby="library-title">
       <h2 id="library-title">游戏库</h2>
       <div class="posters">
-        <a class="poster trainer" href="./games/trainer/" aria-label="游玩赌狗训练师">
+        <div class="game-card"><a class="poster trainer" href="./games/trainer/" aria-label="游玩赌狗训练师">
           <img src="./games/trainer/ui/title.png" loading="lazy" alt="赌狗训练师">
         </a>
-      <a class="poster" href="./games/neon-slash/?intro=1" aria-label="游玩霓虹斩击">
+          <a class="watch" href="./media/trainer.mp4" data-game="赌狗训练师" aria-label="观看《赌狗训练师》实机视频"><span aria-hidden="true">▷</span> 实机视频</a>
+        </div>
+      <div class="game-card"><a class="poster" href="./games/neon-slash/?intro=1" aria-label="游玩霓虹斩击">
         <img src="./games/neon-slash/assets/share/ronin.png" loading="lazy" alt="">
         <strong>霓虹斩击</strong>
       </a>
+          <a class="watch" href="./media/neon.mp4" data-game="霓虹斩击" aria-label="观看《霓虹斩击》实机视频"><span aria-hidden="true">▷</span> 实机视频</a>
+        </div>
       </div>
     </section>
   </main>
+  <dialog class="screening" aria-labelledby="screening-title">
+    <header class="screening-bar"><strong id="screening-title"></strong><button type="button" aria-label="关闭视频">关闭 ×</button></header>
+    <video controls playsinline preload="none"></video>
+  </dialog>
 </body>
 </html>
