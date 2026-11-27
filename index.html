@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#070b15">
   <title>牛开心游戏厅 · 游戏库</title>
-  <link rel="stylesheet" href="./style.css?v=auto-preview">
+  <link rel="stylesheet" href="./style.css?v=side-arrows">
   <script defer src="./app.js?v=auto-preview"></script>
   <script type="module" src="./likes.js?v=1"></script>
 </head>
@@ -37,11 +37,13 @@
       </article>
       </div>
       <div class="controls" hidden>
-        <button class="prev" aria-label="上一款游戏">‹</button>
-        <button class="dot" aria-label="展示霓虹斩击" aria-pressed="true"></button>
-        <button class="dot" aria-label="展示赌狗训练师" aria-pressed="false"></button>
-        <button class="dot" aria-label="展示开了个开" aria-pressed="false"></button>
-        <button class="next" aria-label="下一款游戏">›</button>
+        <button class="prev" aria-label="上一款游戏"></button>
+        <div class="pagination">
+          <button class="dot" aria-label="展示霓虹斩击" aria-pressed="true"></button>
+          <button class="dot" aria-label="展示赌狗训练师" aria-pressed="false"></button>
+          <button class="dot" aria-label="展示开了个开" aria-pressed="false"></button>
+        </div>
+        <button class="next" aria-label="下一款游戏"></button>
       </div>
     </section>
     <section class="library" id="library" aria-labelledby="library-title">
